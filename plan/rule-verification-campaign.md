@@ -39,3 +39,11 @@ case IDs, current report state, independent blockers, next actions and source
 locations. Generate it with the same runtime environment variables used for the
 verification campaign. Snapshot files are historical triage, not permanent
 support claims; rerun the exporter after cases/reports/runtimes change.
+
+## Stage 2 result
+
+Installed the checksum-pinned StarRocks 4.0.14 FE runtime and compiled its native
+adapter. All 88 existing cases passed the common isolated-worker verifier with
+real target changes. The bundled report replaces the earlier skipped evidence;
+remaining StarRocks entries are not promoted. Runtime files stay in the local
+cache, outside version control.
