@@ -91,6 +91,17 @@ public final class Server implements AutoCloseable {
           reply(x, result.path("valid").asBoolean() ? 200 : 422, result);
           return;
         }
+        if (path.startsWith("/api/rule-sources/") && method.equals("GET")) {
+          reply(
+              x,
+              200,
+              AssistantSources.instance().get(path.substring("/api/rule-sources/".length())));
+          return;
+        }
+        if (path.startsWith("/api/rules/") && method.equals("GET")) {
+          reply(x, 200, RuleBrowser.detail(database(x), path.substring("/api/rules/".length())));
+          return;
+        }
         if (path.startsWith("/api/assistant/sources/") && method.equals("GET")) {
           reply(
               x,

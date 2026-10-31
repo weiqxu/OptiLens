@@ -25,15 +25,16 @@ const assert = require('node:assert/strict');
           await expect(option).toHaveJSProperty('disabled', false);
           await expect(option).not.toContainText('Not installed');
         } else {
-          await expect(option).toHaveJSProperty('disabled', true);
+          await expect(option).toHaveJSProperty('disabled', path !== '/rules');
           await expect(option).toContainText('Not installed');
-          assert.equal(
-            await option.evaluate((e) => getComputedStyle(e).color),
-            'rgb(101, 118, 131)',
-          );
+          if (path !== '/rules')
+            assert.equal(
+              await option.evaluate((e) => getComputedStyle(e).color),
+              'rgb(101, 118, 131)',
+            );
         }
       }
-      if (catalog.databases.filter((d) => d.available).length === 1) {
+      if (path !== '/rules' && catalog.databases.filter((d) => d.available).length === 1) {
         await select.focus();
         await page.keyboard.press('ArrowDown');
         await page.keyboard.press('Enter');

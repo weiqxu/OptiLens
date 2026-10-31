@@ -1,0 +1,350 @@
+{
+  "formatVersion": 1,
+  "patterns": [
+    {
+      "id": "constant-projection",
+      "rules": [
+        "CoreRules.PROJECT_REDUCE_EXPRESSIONS",
+        "StarRocks.FoldConstantsRule"
+      ],
+      "title": "Fold a constant expression",
+      "note": "Schematic exact-integer example. Native types, casts and operator shapes may differ. This diagram is not execution evidence.",
+      "evidence": "illustrative",
+      "before": {
+        "scope": "full-plan",
+        "rootId": "p",
+        "nodes": [
+          {
+            "id": "p",
+            "type": "Project",
+            "inputs": [
+              "s"
+            ],
+            "attributes": {
+              "threshold": "10 * 20"
+            },
+            "fields": []
+          },
+          {
+            "id": "s",
+            "type": "Input",
+            "inputs": [],
+            "attributes": {},
+            "fields": []
+          }
+        ],
+        "raw": "Illustrative structure; not an optimizer snapshot."
+      },
+      "after": {
+        "scope": "full-plan",
+        "rootId": "p",
+        "nodes": [
+          {
+            "id": "p",
+            "type": "Project",
+            "inputs": [
+              "s"
+            ],
+            "attributes": {
+              "threshold": "200"
+            },
+            "fields": []
+          },
+          {
+            "id": "s",
+            "type": "Input",
+            "inputs": [],
+            "attributes": {},
+            "fields": []
+          }
+        ],
+        "raw": "Illustrative structure; not an optimizer snapshot."
+      }
+    },
+    {
+      "id": "filter-merge",
+      "rules": [
+        "CoreRules.FILTER_MERGE",
+        "StarRocks.MergeTwoFiltersRule"
+      ],
+      "title": "Combine adjacent filters",
+      "note": "Assumes predicates are safe to combine. Native matching and expression semantics still require source review or an actual run.",
+      "evidence": "illustrative",
+      "before": {
+        "scope": "full-plan",
+        "rootId": "p",
+        "nodes": [
+          {
+            "id": "p",
+            "type": "Filter",
+            "inputs": [
+              "q"
+            ],
+            "attributes": {
+              "condition": "p"
+            },
+            "fields": []
+          },
+          {
+            "id": "q",
+            "type": "Filter",
+            "inputs": [
+              "s"
+            ],
+            "attributes": {
+              "condition": "q"
+            },
+            "fields": []
+          },
+          {
+            "id": "s",
+            "type": "Input",
+            "inputs": [],
+            "attributes": {},
+            "fields": []
+          }
+        ],
+        "raw": "Illustrative structure; not an optimizer snapshot."
+      },
+      "after": {
+        "scope": "full-plan",
+        "rootId": "p",
+        "nodes": [
+          {
+            "id": "p",
+            "type": "Filter",
+            "inputs": [
+              "s"
+            ],
+            "attributes": {
+              "condition": "p AND q"
+            },
+            "fields": []
+          },
+          {
+            "id": "s",
+            "type": "Input",
+            "inputs": [],
+            "attributes": {},
+            "fields": []
+          }
+        ],
+        "raw": "Illustrative structure; not an optimizer snapshot."
+      }
+    },
+    {
+      "id": "filter-project",
+      "rules": [
+        "CoreRules.FILTER_PROJECT_TRANSPOSE"
+      ],
+      "title": "Move a filter through a projection",
+      "note": "Illustrates field remapping through a deterministic projection. Volatile expressions, errors and other restrictions require checking the native implementation.",
+      "evidence": "illustrative",
+      "before": {
+        "scope": "full-plan",
+        "rootId": "f",
+        "nodes": [
+          {
+            "id": "f",
+            "type": "Filter",
+            "inputs": [
+              "p"
+            ],
+            "attributes": {
+              "condition": "next_id > 10"
+            },
+            "fields": []
+          },
+          {
+            "id": "p",
+            "type": "Project",
+            "inputs": [
+              "s"
+            ],
+            "attributes": {
+              "next_id": "id + 1"
+            },
+            "fields": []
+          },
+          {
+            "id": "s",
+            "type": "Input",
+            "inputs": [],
+            "attributes": {},
+            "fields": []
+          }
+        ],
+        "raw": "Illustrative structure; not an optimizer snapshot."
+      },
+      "after": {
+        "scope": "full-plan",
+        "rootId": "p",
+        "nodes": [
+          {
+            "id": "p",
+            "type": "Project",
+            "inputs": [
+              "f"
+            ],
+            "attributes": {
+              "next_id": "id + 1"
+            },
+            "fields": []
+          },
+          {
+            "id": "f",
+            "type": "Filter",
+            "inputs": [
+              "s"
+            ],
+            "attributes": {
+              "condition": "id + 1 > 10"
+            },
+            "fields": []
+          },
+          {
+            "id": "s",
+            "type": "Input",
+            "inputs": [],
+            "attributes": {},
+            "fields": []
+          }
+        ],
+        "raw": "Illustrative structure; not an optimizer snapshot."
+      }
+    },
+    {
+      "id": "join-commute",
+      "rules": [
+        "CoreRules.JOIN_COMMUTE",
+        "Trafodion.JoinCommutativityRule"
+      ],
+      "title": "Exchange inner join inputs",
+      "note": "Inner join only. Restore the original output column order; outer joins require different reasoning. Native eligibility and cost selection are not shown.",
+      "evidence": "illustrative",
+      "before": {
+        "scope": "full-plan",
+        "rootId": "j",
+        "nodes": [
+          {
+            "id": "j",
+            "type": "Inner join",
+            "inputs": [
+              "l",
+              "r"
+            ],
+            "attributes": {
+              "condition": "L.id = R.id"
+            },
+            "fields": []
+          },
+          {
+            "id": "l",
+            "type": "Input L",
+            "inputs": [],
+            "attributes": {},
+            "fields": []
+          },
+          {
+            "id": "r",
+            "type": "Input R",
+            "inputs": [],
+            "attributes": {},
+            "fields": []
+          }
+        ],
+        "raw": "Illustrative structure; not an optimizer snapshot."
+      },
+      "after": {
+        "scope": "full-plan",
+        "rootId": "p",
+        "nodes": [
+          {
+            "id": "p",
+            "type": "Project",
+            "inputs": [
+              "j"
+            ],
+            "attributes": {
+              "output": "Original column order"
+            },
+            "fields": []
+          },
+          {
+            "id": "j",
+            "type": "Inner join",
+            "inputs": [
+              "r",
+              "l"
+            ],
+            "attributes": {
+              "condition": "R.id = L.id"
+            },
+            "fields": []
+          },
+          {
+            "id": "r",
+            "type": "Input R",
+            "inputs": [],
+            "attributes": {},
+            "fields": []
+          },
+          {
+            "id": "l",
+            "type": "Input L",
+            "inputs": [],
+            "attributes": {},
+            "fields": []
+          }
+        ],
+        "raw": "Illustrative structure; not an optimizer snapshot."
+      }
+    },
+    {
+      "id": "single-union",
+      "rules": [
+        "CoreRules.UNION_REMOVE"
+      ],
+      "title": "Remove a single-input UNION ALL",
+      "note": "The schematic input has exactly one branch and preserves duplicate rows. SQL conversion may not produce this shape.",
+      "evidence": "illustrative",
+      "before": {
+        "scope": "full-plan",
+        "rootId": "u",
+        "nodes": [
+          {
+            "id": "u",
+            "type": "Union ALL",
+            "inputs": [
+              "s"
+            ],
+            "attributes": {},
+            "fields": []
+          },
+          {
+            "id": "s",
+            "type": "Input",
+            "inputs": [],
+            "attributes": {},
+            "fields": []
+          }
+        ],
+        "raw": "Illustrative structure; not an optimizer snapshot."
+      },
+      "after": {
+        "scope": "full-plan",
+        "rootId": "s",
+        "nodes": [
+          {
+            "id": "s",
+            "type": "Input",
+            "inputs": [],
+            "attributes": {},
+            "fields": []
+          }
+        ],
+        "raw": "Illustrative structure; not an optimizer snapshot."
+      }
+    }
+  ]
+}

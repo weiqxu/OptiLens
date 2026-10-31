@@ -16,7 +16,8 @@
     "test:database-options": "node tests/database-options.cjs",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "test:example-verification": "node tests/example-verification.cjs"
+    "test:example-verification": "node tests/example-verification.cjs",
+    "test:offline-rules": "node tests/offline-rules.cjs"
   },
   "devDependencies": {
     "@playwright/test": "1.51.1",

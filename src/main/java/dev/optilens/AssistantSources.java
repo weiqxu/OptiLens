@@ -43,7 +43,12 @@ public final class AssistantSources {
   }
 
   private AssistantSources() {
-    try (var raw = getClass().getResourceAsStream("/assistant/sources.zip")) {
+    loadArchive("/assistant/sources.zip");
+    loadArchive("/rule-browser/trafodion-sources.zip");
+  }
+
+  private void loadArchive(String resource) {
+    try (var raw = getClass().getResourceAsStream(resource)) {
       if (raw == null) return;
       var entries = new HashMap<String, byte[]>();
       try (var zip = new ZipInputStream(raw)) {
@@ -53,17 +58,49 @@ public final class AssistantSources {
       }
       for (var node : Json.MAPPER.readTree(entries.get("index.json"))) {
         File f = Json.MAPPER.treeToValue(node, File.class);
-        byte[] bytes = entries.get("files/" + f.id() + ".java");
-        if (!digest(bytes).equals(f.sha256()))
-          throw new IllegalStateException("Source checksum mismatch");
+        String suffix = f.path().substring(f.path().lastIndexOf('.'));
+        byte[] bytes = entries.get("files/" + f.id() + suffix);
+        if (bytes == null || !digest(bytes).equals(f.sha256()) || files.containsKey(f.id()))
+          throw new IllegalStateException("Source identity or checksum mismatch");
         files.put(
             f.id(),
             new Content(
                 f, Arrays.asList(new String(bytes, StandardCharsets.UTF_8).split("\n", -1))));
       }
     } catch (Exception e) {
-      throw new IllegalStateException("Unable to read the bundled source index", e);
+      throw new IllegalStateException("Unable to read bundled sources: " + resource, e);
     }
+  }
+
+  public int lineCount(String fileId) {
+    Input.require(files.containsKey(fileId), "Unknown source file");
+    return files.get(fileId).lines.size();
+  }
+
+  public int focusLine(String fileId, Model.RuleCard rule) {
+    Content c = files.get(fileId);
+    Input.require(c != null, "Unknown source file");
+    String source = rule.source().split("#", 2)[0];
+    if (source.endsWith(c.file.path()) && rule.source().contains("#L")) {
+      try {
+        int line =
+            Integer.parseInt(
+                rule.source().substring(rule.source().lastIndexOf("#L") + 2).split("-", 2)[0]);
+        if (line >= 1 && line <= c.lines.size()) return line;
+      } catch (NumberFormatException ignored) {
+      }
+    }
+    var tokens =
+        List.of(
+            rule.id().substring(rule.id().lastIndexOf('.') + 1),
+            c.file.className().substring(c.file.className().lastIndexOf('.') + 1));
+    for (String token : tokens) {
+      var pattern =
+          java.util.regex.Pattern.compile("\\b" + java.util.regex.Pattern.quote(token) + "\\b");
+      for (int i = 0; i < c.lines.size(); i++)
+        if (pattern.matcher(c.lines.get(i)).find()) return Math.max(1, i - 5);
+    }
+    return 1;
   }
 
   public static String digest(byte[] data) {
@@ -111,7 +148,7 @@ public final class AssistantSources {
             .filter(
                 c ->
                     c.file.database.equals(database)
-                        && (rule.source().endsWith(c.file.path)
+                        && (rule.source().split("#", 2)[0].endsWith(c.file.path)
                             || rule.implementations().stream()
                                 .anyMatch(
                                     name ->

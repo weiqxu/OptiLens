@@ -43,3 +43,11 @@ test('availability is recomputed on reload and missing metadata fails closed', (
     false,
   );
 });
+
+test('browsing keeps missing runtimes selectable while preserving installation labels', () => {
+  const database = { id: 'starrocks', title: 'StarRocks', version: '4.0.14', available: false };
+  const [option] = databaseOptions([database], createOption, { browsing: true });
+  assert.equal(option.disabled, false);
+  assert.match(option.label, /Not installed/);
+  assert.equal(databaseOptions([database], createOption)[0].disabled, true);
+});

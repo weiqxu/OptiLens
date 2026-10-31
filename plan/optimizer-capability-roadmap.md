@@ -68,6 +68,13 @@ copying a `verified` flag into capability JSON.
 
 ## Milestone 1: browse every catalog entry without a runtime
 
+Implementation note (2026-10-31): the first offline browsing increment is
+implemented in [Offline Rule Explorer](offline-rule-browser.md). It separates
+browsing and execution eligibility, indexes pinned sources for all current
+catalog entries, and adds five explicitly illustrative patterns. Comprehensive
+explanations, semantic dependency mapping and capability inventory audits remain
+subsequent work; no capability-completeness claim is made.
+
 Deliver an offline-capable Rule Explorer. Query Lab and Plan Lab keep execution
 restrictions; the explorer lists uninstalled databases as selectable, with an
 explicit runtime label. Source fragments bundled with OptiLens are available

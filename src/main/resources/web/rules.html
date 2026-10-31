@@ -23,8 +23,11 @@
       <section class="explorer-intro">
         <div>
           <div class="eyebrow">RULE EXPLORER</div>
-          <h1>One rule. See the transformation.</h1>
-          <p>Choose a database, explore its rules, and inspect a real before-and-after example.</p>
+          <h1>Explore rules, sources and evidence.</h1>
+          <p>
+            Browse every catalog without installing a runtime. Inspect pinned source, illustrative
+            patterns and verified experiments separately.
+          </p>
         </div>
         <label class="database-picker" for="explorer-database"
           >Database<select id="explorer-database" disabled>
@@ -36,11 +39,11 @@
       <p>
         <a
           id="verification-link"
-          href="/api/starrocks/verification"
+          href="/api/examples/verification?database=calcite"
           target="_blank"
           rel="noopener"
           hidden
-          >Complete StarRocks verification report ↗</a
+          >Case verification report ↗</a
         >
       </p>
       <section id="rule-explorer" class="explorer-layout">
@@ -89,6 +92,67 @@
                 ><a id="open-lab" class="secondary">Try in Query lab →</a>
               </div>
             </header>
+            <section class="rule-facts" aria-label="Rule evidence and execution readiness">
+              <div>
+                <h3>Catalog entry</h3>
+                <p id="detail-entry"></p>
+                <p id="detail-version" class="small muted"></p>
+              </div>
+              <div>
+                <h3>Example evidence</h3>
+                <p id="detail-evidence"></p>
+                <p id="detail-evidence-note" class="small muted"></p>
+              </div>
+              <div>
+                <h3>Execution readiness</h3>
+                <p id="detail-runtime"></p>
+                <p id="detail-execution" class="small muted"></p>
+              </div>
+            </section>
+            <details id="source-section" class="evidence" open>
+              <summary>Pinned source · available without a runtime</summary>
+              <p id="source-status" class="small muted" role="status">
+                Select a rule to inspect its source.
+              </p>
+              <div id="source-controls" hidden>
+                <label>Source file<select id="source-file"></select></label>
+                <p id="source-identity" class="small muted"></p>
+                <div class="source-navigation">
+                  <button id="source-previous" class="secondary">Previous lines</button
+                  ><span id="source-lines" class="small"></span
+                  ><button id="source-next" class="secondary">Next lines</button>
+                </div>
+                <pre id="source-code" tabindex="0" aria-label="Pinned rule source"></pre>
+              </div>
+            </details>
+            <details class="evidence">
+              <summary>Upstream test references</summary>
+              <p id="upstream-test-note" class="small muted">
+                No upstream test references indexed for this rule. This does not mean the upstream
+                project has no tests.
+              </p>
+              <ul id="upstream-tests"></ul>
+            </details>
+            <details id="illustration-section" class="evidence">
+              <summary>Illustrative transformation · not execution evidence</summary>
+              <p id="illustration-status" class="small muted">
+                No illustrative pattern has been documented for this entry.
+              </p>
+              <div id="illustration-content" hidden>
+                <h3 id="illustration-title"></h3>
+                <p id="illustration-note" class="small muted"></p>
+                <div class="plan-pair">
+                  <div>
+                    <h4>Before · schematic</h4>
+                    <div id="illustration-before" class="graph-scroll"></div>
+                  </div>
+                  <div>
+                    <h4>After · schematic</h4>
+                    <div id="illustration-after" class="graph-scroll"></div>
+                  </div>
+                </div>
+              </div>
+            </details>
             <section id="no-example" class="example-unavailable" hidden>
               <span class="empty-symbol">◇</span>
               <h3 id="no-example-title"></h3>

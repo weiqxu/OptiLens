@@ -347,3 +347,40 @@
     align-items: center;
   }
 }
+
+.rule-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+.rule-facts h3 {
+  font-size: 13px;
+}
+.rule-facts p {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.source-navigation {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0;
+  flex-wrap: wrap;
+}
+#source-file {
+  width: 100%;
+}
+#source-code {
+  max-height: 420px;
+  overflow: auto;
+  font-size: 12px;
+  white-space: pre;
+}
+#source-identity,
+#upstream-tests {
+  overflow-wrap: anywhere;
+}
+#illustration-content .graph-scroll {
+  max-height: 350px;
+}

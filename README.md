@@ -55,7 +55,7 @@ Results leave the original draft intact. **Use result as input** starts another 
 
 ## Rule Explorer: learn from an example
 
-Open **Rule Explorer**, choose a database, and search the rule list. Select a rule with a verified example to run it and inspect the actual transformation. Use **Try in Query lab** or **Try in Plan Lab** to edit the example and experiment further.
+Open **Rule Explorer**, choose a database, and search the rule list. Browsing is available even when a database runtime is not installed: inspect pinned source excerpts, prerequisites, test references and separately labelled illustrative patterns. Installing a runtime is required to run native examples. Select a rule with a verified example to run it and inspect the actual transformation. Use **Try in Query lab** or **Try in Plan Lab** to edit the example and experiment further.
 
 ![Rule Explorer showing a selected rule and its real transformation](docs/screenshots/rule-explorer.png)
 
