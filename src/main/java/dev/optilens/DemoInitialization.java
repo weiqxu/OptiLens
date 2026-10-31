@@ -7,7 +7,7 @@ import java.util.*;
 /** Explicit, bounded prerequisites applied before input construction, never rule evidence. */
 public final class DemoInitialization {
   private static final Set<String> STARROCKS_VARIABLES =
-      Set.of("enable_rewrite_or_to_union_all_join", "enable_cbo_derive_range_join_predicate");
+      Set.of("enable_rewrite_or_to_union_all_join", "cbo_derive_range_join_predicate");
 
   public static Initialization get(Request request) {
     return request.options() == null ? null : request.options().initialization();

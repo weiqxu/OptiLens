@@ -45,7 +45,7 @@ final class NativeSession {
                 switch (name) {
                   case "enable_rewrite_or_to_union_all_join" ->
                       connection.getSessionVariable().setEnabledRewriteOrToUnionAllJoin(value);
-                  case "enable_cbo_derive_range_join_predicate" ->
+                  case "cbo_derive_range_join_predicate" ->
                       connection.getSessionVariable().setCboDeriveRangeJoinPredicate(value);
                   default ->
                       throw new IllegalArgumentException("Unsupported session variable: " + name);

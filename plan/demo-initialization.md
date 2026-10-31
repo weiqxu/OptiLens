@@ -55,7 +55,7 @@ The worker sets the actual native session variable before input construction.
 The allowlist is:
 
 - `enable_rewrite_or_to_union_all_join`
-- `enable_cbo_derive_range_join_predicate`
+- `cbo_derive_range_join_predicate`
 
 Each value may explicitly be true or false. Enabling a flag does not guarantee
 a match: the rule's operator, expression, metadata and planner-phase prerequisites

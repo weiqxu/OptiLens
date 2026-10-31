@@ -129,6 +129,25 @@ public final class NativeChecks {
             .findFirst()
             .orElseThrow()
             .input();
+    var rangeEnabled =
+        new Request(
+            null,
+            initialized.schema(),
+            List.of(),
+            "starrocks",
+            new Options(
+                false,
+                2,
+                new Initialization(null, Map.of("cbo_derive_range_join_predicate", true))),
+            "plan",
+            initialized.plan(),
+            null);
+    require(
+        new NativeSession(rangeEnabled)
+            .connection
+            .getSessionVariable()
+            .enableCboDeriveRangeJoinPredicate(),
+        "The canonical range-join session variable was not initialized");
     boolean defaultOrJoin =
         new NativeSession(initialized.schema())
             .connection

@@ -83,6 +83,22 @@ class DemoInitializationTest {
                 request(
                     "starrocks",
                     List.of(),
+                    new Initialization(null, Map.of("cbo_derive_range_join_predicate", true)))));
+    assertThrows(
+        IllegalArgumentException.class,
+        () ->
+            Input.validate(
+                request(
+                    "starrocks",
+                    List.of(),
+                    new Initialization(
+                        null, Map.of("enable_cbo_derive_range_join_predicate", true)))));
+    assertDoesNotThrow(
+        () ->
+            Input.validate(
+                request(
+                    "starrocks",
+                    List.of(),
                     new Initialization(
                         null, Map.of("enable_rewrite_or_to_union_all_join", false)))));
   }
