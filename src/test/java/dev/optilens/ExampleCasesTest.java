@@ -11,7 +11,7 @@ class ExampleCasesTest {
   void migratedCasesHaveValidInputsAndPreserveLibraryCounts() {
     assertTrue(ExampleCases.all("calcite").size() >= 158);
     assertEquals(88, ExampleCases.all("starrocks").size());
-    assertEquals(3, ExampleCases.all("trafodion").size());
+    assertEquals(20, ExampleCases.all("trafodion").size());
     for (String db : List.of("calcite", "starrocks", "trafodion")) {
       var ids = new HashSet<String>();
       for (var c : ExampleCases.all(db)) {

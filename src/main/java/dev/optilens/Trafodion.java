@@ -12,6 +12,38 @@ public final class Trafodion {
   private static final List<RuleCard> RULES =
       List.of(Json.MAPPER.convertValue(DATA.get("rules"), RuleCard[].class));
 
+  /** Encode typed native literals without changing the public editable plan document. */
+  public static com.fasterxml.jackson.databind.JsonNode nativeInput(Request request) {
+    com.fasterxml.jackson.databind.JsonNode input = Json.MAPPER.valueToTree(request);
+    if ("plan".equals(request.inputMode())) {
+      for (var node : input.path("plan").path("nodes")) {
+        if (!"Values".equals(node.path("op").asText())) continue;
+        var attributes = (com.fasterxml.jackson.databind.node.ObjectNode) node.path("attributes");
+        var rows = attributes.putArray("nativeRows");
+        for (var row : attributes.path("rows")) {
+          var encoded = rows.addArray();
+          for (int i = 0; i < row.size(); i++) {
+            var literal =
+                (com.fasterxml.jackson.databind.node.ObjectNode)
+                    attributes.path("columns").get(i).deepCopy();
+            literal.put("kind", "literal");
+            literal.set("value", row.get(i));
+            encoded.add(literal);
+          }
+        }
+      }
+      annotateLiterals(input.path("plan"));
+    }
+    return input;
+  }
+
+  private static void annotateLiterals(com.fasterxml.jackson.databind.JsonNode value) {
+    if (value.isObject() && "literal".equals(value.path("kind").asText()))
+      ((com.fasterxml.jackson.databind.node.ObjectNode) value)
+          .put("valueIsNull", value.path("value").isNull());
+    if (value.isContainerNode()) value.elements().forEachRemaining(Trafodion::annotateLiterals);
+  }
+
   private static com.fasterxml.jackson.databind.JsonNode load() {
     try (var in = Trafodion.class.getResourceAsStream("/trafodion-catalog.json")) {
       if (in == null) throw new IllegalStateException("Missing Trafodion rule inventory");

@@ -86,9 +86,7 @@ public final class TrafodionWorker {
               .map(id -> Map.of("id", id, "name", Trafodion.rule(id).title()))
               .toList();
       var envelope = Json.MAPPER.createObjectNode();
-      var nativeInput =
-          (com.fasterxml.jackson.databind.node.ObjectNode) Json.MAPPER.valueToTree(request);
-      if ("plan".equals(request.inputMode())) annotate(nativeInput.path("plan"));
+      var nativeInput = Trafodion.nativeInput(request);
       envelope.set("request", nativeInput);
       envelope.set("observedRules", Json.MAPPER.valueToTree(observed));
       envelope.put("action", validation ? "validate" : "step");
@@ -135,13 +133,6 @@ public final class TrafodionWorker {
           Files.deleteIfExists(file);
       }
     }
-  }
-
-  private static void annotate(JsonNode value) {
-    if (value.isObject() && "literal".equals(value.path("kind").asText()))
-      ((com.fasterxml.jackson.databind.node.ObjectNode) value)
-          .put("valueIsNull", value.path("value").isNull());
-    if (value.isContainerNode()) value.elements().forEachRemaining(TrafodionWorker::annotate);
   }
 
   public static Run decodeExperiment(Request request, JsonNode data, String commit, String version)

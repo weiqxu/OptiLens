@@ -1,0 +1,2323 @@
+{
+  "formatVersion": 1,
+  "note": "Historical native probes, not verification grants or absence-of-support claims. SQL observations used the full native search. Manual probes ran one target rule. A zero attempt count can mean the rule already had a witness.",
+  "provenance": {
+    "protocolVersion": 1,
+    "engine": "trafodion",
+    "sourceCommit": "f1bb021befd8ff98451f00b01e1a1d54fe282990",
+    "inputModes": [
+      "sql",
+      "plan"
+    ],
+    "sourceRoot": "/home/weiqxu/src/Trafodion-Lite",
+    "binary": "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/trafodion-lite-optimizer",
+    "binarySha256": "7a474c82551efd9a980ba202be9ed4c5c935d8410042fbb662c3de2721c3a2ce",
+    "libraries": {
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libtdm_sqlcli_globals.so": "07d0217ff42f980afaa5876e236c7dabe9f697e0fecdf740481f909c056d62cf",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libudr_predef.so": "43910e513c664f37881556e681523d87a901b0bf7b669f8f15f9624a79701e61",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/liblmcomp.so": "2ab60dbbc4d998feba9afcd71274f2d6de1715811d95388d73040ab5c5b182b1",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libqmscommon.so": "84a2c9a85625b9d045e34d7213c779292c05da9e428d2294645d2f69c2cb8118",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libarkcmplib.so": "789de045110c86bc9ea97a44fd62e53c85980f14ef9fc186293e3f2154a7301c",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libarkcmp_dll.so": "6535ee80e90dfa4627c42012ee7925928a67f2d207c46c765e74d919e6825e90",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libeh.so": "37d6e958bdb6043bb5afb9a2027107d246aac7b1a566a80fd805737469cde10b",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libtdm_sqlexp.so": "04bc96410f63d0bcacf18e66c56af0d9a323224ad9823e3b6ae8766585981866",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libsmdio.so": "303662f266ec840e7d6a5fcd524472076a20a14e54d72fa8600dacd8f80a3e99",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/liboptimizer.so": "2b7e2cd312b1d49ae02dc075f91fbc1702745770fa8d3365385624e44c3e7f6b",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libporting_layer.so": "09af39a8e3e98bb681d2c6ef1c2f1a9f68a5e00f6f70284e26fe7ed7caeaa355",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libsort.so": "9373ab35c644c6a9a7e82a2daeb82bd6d50882060b7a8e6dc1221b83195cbe09",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libcommon.so": "3811ef831e95259ccc8de0a6b787fa562e5dd24a392e354fd15d01905edb155b",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libparser.so": "19f14c307681debbb9291cbb7ef1dd49ea7d62a959b30ff9938f450c6f937c21",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libtdm_sqlerrormsg.so": "8050c384470701f9c0163ab4dec81a4dcb5f8b88e48838d67ba1a6b3f53fc5d0",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libsqlmsg.so": "978a07ec3d049a31351197320b8c21ffd55da5e01531449f7923a3ffaad9ada0",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libtdm_sqlshare.so": "43bd93494ce62cc826fa67b5397f5cc9585f59534473c81db4d9a791bb456e9d",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libtdm_sqlmxevents.so": "364c260c58ec4d174cd49d38e70312a8f0b20bd47837ce39e47c4515d6beeae3",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libclitest.so": "2d20ffd11c489de61d5b4ed3e5cdbe56ac1ac3812650b0768ea1db0143ad11a5",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libtdm_sqlmxmsg_intl.so": "f2e1c5b93c3f909cba8a54a9f89c8aded75dba65fb2adab0331a8afa8fb2e3f3",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libsqlcomp.so": "a492ceb93ad06615f42eaadd1a14b2fb99c04532db35a597fe6997e5ce81ab91",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libgenerator.so": "da592a3d2ee25e44823d518e0efb739ad3995b12fc4b53afcf209078c6731da4",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libcomexe.so": "8f0065d88a6e7095683edcb1e64e05f2206bcb6c76fbac327d38d7d8b070b250",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libustat.so": "c652150ffa91672f396d3722ceb027a83f8582e18c4a5ba31f2ef4966b99555a",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libsqlcat.so": "e9981ea6e52aeb6dd23125767822c341cbded3dabf29bce9be655245c0ebf818",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libsqlcilib.so": "cc2dbe1fe6015c78beb23b1e2a2ed499fb4528c454b40f7010ea66f57026a5ab",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libexecutor.so": "228df8f15abb77b41b209036f069d48d1d4e7938d2a65ccc7f1c1ddf024728ec",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libtdm_sqllangman.so": "ad16d75930796348cfca9378856a340a25e97b8cf76af662b7f747ff1100c60a",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libcli.so": "9e2dd29ffb4b50580e14414870c2a8334987b45d37138a73ad7a539b73e44c36",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libtdm_sqlexport.so": "1ffbe6f7540a9ed4eede67aecef758764e2e14367335c0ac661c325227905630",
+      "/home/weiqxu/src/Trafodion-Lite/core/sql/lib/linux/64bit/debug/libtdm_sqlcli.so": "5fb5e7b83c268d5c237ece4df6158d626271aec19106567ee527feb48c189cc8",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libtrafconfig.so": "0a6514fa5643bbff741973b3079d97320294be152e4e6eedbd15862be514a7ce",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libtdm_tfds.so": "7ae567e86dca3b8219914c827ff560880d0eefb42c4743df5bca2f996f703b26",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/opt/hpmpi/lib/linux_amd64/libmtmpi.so": "f6ea612b945654442785798d6d6c3909e82305e158ee9046c3a27fae7306c778",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libstfs.so": "e91b6b3d823a7dd44bb7e7c152d45629ef86f14c80a2624070a42b6acc6c0726",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libsxatmlib.so": "e373e75a8c8d0aa8377e7bd04c72c5fa632f307e2dc9342ee9171065679d8dd3",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libsbsautil.so": "d5dfd03e78c7a54bc0f55109dbafa0d7c1f1acace4bdd7b6c4dc1f61c48d1b49",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libsqcert.so": "4767c730fe1aa931b9b907f8aa4f71cf2bbfca8abc404023b75b876ba1061413",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libevlsq.so": "4db9560953ebadff2f643fa5ae34117081ae8db5acb630f5e441110239b5eaaf",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libsbutil.so": "ffb2feb34fec3e8dda43fcfe5088052554c9ea2cf3378b2e5bde9fd0382265dc",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libtdm_tmflib.so": "80c124b634938ef2201e4422e59c233ca25533a3091563e7932760f8f8267ccf",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libthrift-0.19.0.so": "696d2dec94dd69c8e51a0ef8f401f1c62e12601b0a5447bc24175ffe96143716",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libsm.so": "1dd9c5926913a43ed51120f4af93103eada1164ae2e7f45f91c3c00a844a4355",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libtdm_security.so": "f1821399b4bf34d8fabbf2984d4887f4851d210a68973648825a5f29c4e85013",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libsbms.so": "c5927968a78e046d3fee33e7d68c6db47de41bdda68a49e0bfbdeb33bcaf8706",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libsblogalt.so": "942f3bf7bf45f90d642486467e0681f4881c6e92d6debe7272fec0884d1e1940",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libwin.so": "f18cceb26a87201a1fec48a29cafff1ff0c1fa835991bb6029e9d11545df710a",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libsqstatesb.so": "b0d5e283eae3e4809fe5374ab02bcbe0c432c2760a498bbce7ba777c2278c120",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libevlsqms.so": "32332d011ede8f7c8f7a0870d16d456afdcbf9383265bdc28213aedcd47d2949",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libsbfs.so": "f98d2522c7a6d9e80c708303544ddd5f4f644e32b7b4b05710852f6e94109363",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libstmlib.so": "a27f581a98c837121ad480f1257546da3e8c848e7776598b2da97ab03997d8bd",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/liblog4cxx.so.15.1.0": "7b8826bb9a888007c564a9cae8a78aaecac95a7609d401e760e8d89a585fc13b",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libdummy.so": "9a13d7dbf4a1495ed45809ea9d438d6b75ed61c6f97a76e55faee5e2bed9fce1",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libtdm_measenty.so": "78f5f8f0e99b2aca41a204c13e17e0f83b9dcfa82b1a9b0d9f98004a728d8869",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libtdm_tmfuser.so": "3eb06143f9956ee525b427f567c2899911eafdb2bd2ccda17b07894734b76bd3",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libsqauth.so": "9c09ebec8b601ac222f19f385b4d833ca0d12faebdf2ecb775d78d176b9dac40",
+      "/home/weiqxu/src/Trafodion-Lite/core/sqf/export/lib64d/libxarm.so": "b9847121e953efcdc3d4b84c8e9bede383f3b8805bf16234a4babe4f9dca8880"
+    },
+    "bridgeSha256": "d52f91b011b5efa76725ccc8ad1826bf1de93c7be8700e87d8c0d2e7f653db39",
+    "buildSha256": "d55dfd1be34004897b1722764e5bb2a55c3c7218aafaa6b4a564404b457f9ec6"
+  },
+  "manualRequestCount": 1168,
+  "sqlAttempts": [
+    {
+      "sql": "SELECT * FROM a",
+      "error": null,
+      "truncated": false,
+      "rules": [
+        "Trafodion.ExchangeEnforcerRule",
+        "Trafodion.HbaseScanRule"
+      ]
+    },
+    {
+      "sql": "SELECT id FROM a WHERE v > 10",
+      "error": null,
+      "truncated": false,
+      "rules": []
+    },
+    {
+      "sql": "SELECT a.id, b.v FROM a JOIN b ON a.id=b.id",
+      "error": null,
+      "truncated": false,
+      "rules": [
+        "Trafodion.MergeJoinRule",
+        "Trafodion.SortEnforcerRule"
+      ]
+    },
+    {
+      "sql": "SELECT a.id, b.v FROM a LEFT JOIN b ON a.id=b.id",
+      "error": null,
+      "truncated": false,
+      "rules": []
+    },
+    {
+      "sql": "SELECT a.id, b.v FROM a FULL JOIN b ON a.id=b.id",
+      "error": null,
+      "truncated": false,
+      "rules": []
+    },
+    {
+      "sql": "SELECT a.id,b.v,c.name FROM a JOIN b ON a.id=b.id JOIN c ON b.id=c.id",
+      "error": null,
+      "truncated": false,
+      "rules": [
+        "Trafodion.MJEnumRule",
+        "Trafodion.MJStarJoinIIRule"
+      ]
+    },
+    {
+      "sql": "SELECT id,COUNT(*),SUM(v) FROM a GROUP BY id",
+      "error": null,
+      "truncated": false,
+      "rules": [
+        "Trafodion.GroupBySplitRule",
+        "Trafodion.HashGroupByRule",
+        "Trafodion.SortGroupByRule"
+      ]
+    },
+    {
+      "sql": "SELECT SUM(v),AVG(v),MIN(id),MAX(id) FROM a",
+      "error": null,
+      "truncated": false,
+      "rules": [
+        "Trafodion.AggregateRule"
+      ]
+    },
+    {
+      "sql": "SELECT DISTINCT id FROM a",
+      "error": null,
+      "truncated": false,
+      "rules": []
+    },
+    {
+      "sql": "SELECT id FROM a ORDER BY v",
+      "error": null,
+      "truncated": false,
+      "rules": []
+    },
+    {
+      "sql": "SELECT id FROM a ORDER BY id FETCH FIRST 5 ROWS ONLY",
+      "error": "Native parse failed; SQLCODE -15001",
+      "truncated": false,
+      "rules": []
+    },
+    {
+      "sql": "SELECT id FROM a UNION ALL SELECT id FROM b",
+      "error": null,
+      "truncated": false,
+      "rules": [
+        "Trafodion.UnionRule"
+      ]
+    },
+    {
+      "sql": "SELECT id FROM a UNION SELECT id FROM b",
+      "error": null,
+      "truncated": false,
+      "rules": []
+    },
+    {
+      "sql": "SELECT a.id FROM a WHERE EXISTS (SELECT 1 FROM b WHERE b.id=a.id)",
+      "error": null,
+      "truncated": false,
+      "rules": []
+    },
+    {
+      "sql": "SELECT a.id FROM a WHERE NOT EXISTS (SELECT 1 FROM b WHERE b.id=a.id)",
+      "error": null,
+      "truncated": false,
+      "rules": []
+    },
+    {
+      "sql": "SELECT a.id FROM a WHERE id IN (SELECT id FROM b)",
+      "error": null,
+      "truncated": false,
+      "rules": []
+    },
+    {
+      "sql": "SELECT a.id,SUM(b.v) FROM a JOIN b ON a.id=b.id GROUP BY a.id",
+      "error": null,
+      "truncated": false,
+      "rules": []
+    },
+    {
+      "sql": "SELECT id FROM a WHERE id=1 OR id=2 OR id=3",
+      "error": null,
+      "truncated": false,
+      "rules": []
+    },
+    {
+      "sql": "SELECT a.id FROM a JOIN (SELECT id FROM b GROUP BY id) b ON a.id=b.id",
+      "error": null,
+      "truncated": false,
+      "rules": []
+    },
+    {
+      "sql": "SELECT id FROM (SELECT id,v FROM a UNION ALL SELECT id,v FROM b) u WHERE v > 1",
+      "error": null,
+      "truncated": false,
+      "rules": []
+    },
+    {
+      "sql": "SELECT id FROM a GROUP BY id HAVING COUNT(*) > 1",
+      "error": null,
+      "truncated": false,
+      "rules": []
+    },
+    {
+      "sql": "SELECT id,ROW_NUMBER() OVER (ORDER BY id) AS rn FROM a",
+      "error": null,
+      "truncated": false,
+      "rules": []
+    },
+    {
+      "sql": "VALUES (1),(2)",
+      "error": null,
+      "truncated": false,
+      "rules": []
+    }
+  ],
+  "entries": [
+    {
+      "id": "Trafodion.FileScanRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.FileScanRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.HbaseScanRule",
+      "manualAttempts": 0,
+      "candidateObservations": 0,
+      "errorSamples": [],
+      "noCandidateFixtures": [],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.HashJoinRule",
+      "manualAttempts": 0,
+      "candidateObservations": 0,
+      "errorSamples": [],
+      "noCandidateFixtures": [],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.MergeJoinRule",
+      "manualAttempts": 0,
+      "candidateObservations": 0,
+      "errorSamples": [],
+      "noCandidateFixtures": [],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.NestedJoinRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.NestedJoinRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.NestedJoinFlowRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.NestedJoinFlowRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.HashGroupByRule",
+      "manualAttempts": 0,
+      "candidateObservations": 0,
+      "errorSamples": [],
+      "noCandidateFixtures": [],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.SortGroupByRule",
+      "manualAttempts": 0,
+      "candidateObservations": 0,
+      "errorSamples": [],
+      "noCandidateFixtures": [],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.AggregateRule",
+      "manualAttempts": 0,
+      "candidateObservations": 0,
+      "errorSamples": [],
+      "noCandidateFixtures": [],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PhysShortCutGroupByRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PhysShortCutGroupByRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.UnionRule",
+      "manualAttempts": 0,
+      "candidateObservations": 0,
+      "errorSamples": [],
+      "noCandidateFixtures": [],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.HbaseDeleteRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.HbaseDeleteRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.HbaseUpdateRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.HbaseUpdateRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.HiveInsertRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.HiveInsertRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.HbaseInsertRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.HbaseInsertRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.HbaseDeleteCursorRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.HbaseDeleteCursorRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.HbaseUpdateCursorRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.HbaseUpdateCursorRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PhysicalMapValueIdsRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PhysicalMapValueIdsRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PhysicalRelRootRule",
+      "manualAttempts": 23,
+      "candidateObservations": 1,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PhysicalRelRootRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PhysicalTupleRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PhysicalTupleRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PhysicalTupleListRule",
+      "manualAttempts": 23,
+      "candidateObservations": 1,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PhysicalTupleListRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.SortEnforcerRule",
+      "manualAttempts": 0,
+      "candidateObservations": 0,
+      "errorSamples": [],
+      "noCandidateFixtures": [],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.ExchangeEnforcerRule",
+      "manualAttempts": 0,
+      "candidateObservations": 0,
+      "errorSamples": [],
+      "noCandidateFixtures": [],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PhysicalExplainRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PhysicalExplainRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PhysicalHiveMDRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PhysicalHiveMDRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PhysicalTransposeRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PhysicalTransposeRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PhysicalPackRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PhysicalPackRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PhysicalUnPackRowsRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PhysicalUnPackRowsRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PhysCompoundStmtRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PhysCompoundStmtRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PhysicalSequenceRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PhysicalSequenceRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PhysicalSampleRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PhysicalSampleRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PhysicalSPProxyFuncRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PhysicalSPProxyFuncRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PhysicalExtractSourceRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PhysicalExtractSourceRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PhysicalIsolatedScalarUDFRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PhysicalIsolatedScalarUDFRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PhysicalTMUDFRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PhysicalTMUDFRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PhysicalFastExtractRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PhysicalFastExtractRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.MJStarJoinIRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.MJStarJoinIRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.MJStarJoinIIRule",
+      "manualAttempts": 0,
+      "candidateObservations": 0,
+      "errorSamples": [],
+      "noCandidateFixtures": [],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.MVQRRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.MVQRRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.MVQRScanRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.MVQRScanRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.MJExpandRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.MJExpandRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.MJEnumRule",
+      "manualAttempts": 0,
+      "candidateObservations": 0,
+      "errorSamples": [],
+      "noCandidateFixtures": [],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.JoinCommutativityRule",
+      "manualAttempts": 0,
+      "candidateObservations": 0,
+      "errorSamples": [],
+      "noCandidateFixtures": [],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.JoinLeftShiftRule",
+      "manualAttempts": 10,
+      "candidateObservations": 1,
+      "errorSamples": [],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.IndexJoinRule1",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.IndexJoinRule1",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.IndexJoinRule2",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.IndexJoinRule2",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.OrOptimizationRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.OrOptimizationRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.RoutineJoinToTSJRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.RoutineJoinToTSJRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.JoinToTSJRule",
+      "manualAttempts": 11,
+      "candidateObservations": 1,
+      "errorSamples": [],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.TSJFlowRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.TSJFlowRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.TSJUDRRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.TSJUDRRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.TSJRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.TSJRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.FilterRule0",
+      "manualAttempts": 2,
+      "candidateObservations": 1,
+      "errorSamples": [],
+      "noCandidateFixtures": [
+        "scan"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.FilterRule1",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.FilterRule1",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.FilterRule2",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.FilterRule2",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.GroupByEliminationRule",
+      "manualAttempts": 18,
+      "candidateObservations": 1,
+      "errorSamples": [],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.GroupByMVQRRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.GroupByMVQRRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.GroupBySplitRule",
+      "manualAttempts": 0,
+      "candidateObservations": 0,
+      "errorSamples": [],
+      "noCandidateFixtures": [],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.AggrDistinctEliminationRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.AggrDistinctEliminationRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.GroupByTernarySplitRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.GroupByTernarySplitRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.GroupByOnJoinRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.GroupByOnJoinRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.PartialGroupByOnTSJRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.PartialGroupByOnTSJRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.ShortCutGroupByRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.ShortCutGroupByRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.CommonSubExprRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.CommonSubExprRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.SampleScanRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.SampleScanRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    },
+    {
+      "id": "Trafodion.JoinToBushyTreeRule",
+      "manualAttempts": 23,
+      "candidateObservations": 0,
+      "errorSamples": [
+        {
+          "fixture": "sort",
+          "rule": "Trafodion.JoinToBushyTreeRule",
+          "error": "native-exit--6",
+          "candidates": 0,
+          "truncated": false
+        }
+      ],
+      "noCandidateFixtures": [
+        "scan",
+        "filter",
+        "project",
+        "join-INNER",
+        "join-LEFT",
+        "join-RIGHT",
+        "join-FULL",
+        "join-SEMI",
+        "join-ANTI",
+        "join-left-nested",
+        "join-right-nested",
+        "agg",
+        "agg-global",
+        "agg-count",
+        "agg-join",
+        "join-agg-left",
+        "join-agg-right",
+        "agg-agg",
+        "union",
+        "exchange",
+        "sort-exchange",
+        "values"
+      ],
+      "note": "Probe only; the common verifier report is authoritative. Earlier successful rules were skipped in later fixtures."
+    }
+  ]
+}

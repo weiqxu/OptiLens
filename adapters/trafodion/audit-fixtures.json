@@ -1,0 +1,4364 @@
+{
+  "sql-1": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT * FROM a",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-2": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT id FROM a WHERE v > 10",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-3": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT a.id, b.v FROM a JOIN b ON a.id=b.id",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-4": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT a.id, b.v FROM a LEFT JOIN b ON a.id=b.id",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-5": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT a.id, b.v FROM a FULL JOIN b ON a.id=b.id",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-6": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT a.id,b.v,c.name FROM a JOIN b ON a.id=b.id JOIN c ON b.id=c.id",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-7": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT id,COUNT(*),SUM(v) FROM a GROUP BY id",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-8": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT SUM(v),AVG(v),MIN(id),MAX(id) FROM a",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-9": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT DISTINCT id FROM a",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-10": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT id FROM a ORDER BY v",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-11": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT id FROM a ORDER BY id FETCH FIRST 5 ROWS ONLY",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-12": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT id FROM a UNION ALL SELECT id FROM b",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-13": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT id FROM a UNION SELECT id FROM b",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-14": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT a.id FROM a WHERE EXISTS (SELECT 1 FROM b WHERE b.id=a.id)",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-15": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT a.id FROM a WHERE NOT EXISTS (SELECT 1 FROM b WHERE b.id=a.id)",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-16": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT a.id FROM a WHERE id IN (SELECT id FROM b)",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-17": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT a.id,SUM(b.v) FROM a JOIN b ON a.id=b.id GROUP BY a.id",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-18": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT id FROM a WHERE id=1 OR id=2 OR id=3",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-19": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT a.id FROM a JOIN (SELECT id FROM b GROUP BY id) b ON a.id=b.id",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-20": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT id FROM (SELECT id,v FROM a UNION ALL SELECT id,v FROM b) u WHERE v > 1",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-21": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT id FROM a GROUP BY id HAVING COUNT(*) > 1",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-22": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "SELECT id,ROW_NUMBER() OVER (ORDER BY id) AS rn FROM a",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "sql-23": {
+    "database": "trafodion",
+    "inputMode": "sql",
+    "sql": "VALUES (1),(2)",
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 80
+    }
+  },
+  "scan": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        }
+      ]
+    }
+  },
+  "filter": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n2",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "Filter",
+          "inputs": [
+            "n1"
+          ],
+          "attributes": {
+            "condition": {
+              "kind": "call",
+              "op": ">",
+              "args": [
+                {
+                  "kind": "ref",
+                  "input": 0,
+                  "index": 1
+                },
+                {
+                  "kind": "literal",
+                  "type": "INTEGER",
+                  "value": 1,
+                  "nullable": false,
+                  "valueIsNull": false
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "project": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n2",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "Project",
+          "inputs": [
+            "n1"
+          ],
+          "attributes": {
+            "projects": [
+              {
+                "name": "x",
+                "expr": {
+                  "kind": "call",
+                  "op": "+",
+                  "args": [
+                    {
+                      "kind": "ref",
+                      "input": 0,
+                      "index": 0
+                    },
+                    {
+                      "kind": "literal",
+                      "type": "INTEGER",
+                      "value": 1,
+                      "nullable": false,
+                      "valueIsNull": false
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "join-INNER": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n3",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "b"
+          }
+        },
+        {
+          "id": "n3",
+          "op": "Join",
+          "inputs": [
+            "n1",
+            "n2"
+          ],
+          "attributes": {
+            "joinType": "INNER",
+            "condition": {
+              "kind": "call",
+              "op": "=",
+              "args": [
+                {
+                  "kind": "ref",
+                  "input": 0,
+                  "index": 0
+                },
+                {
+                  "kind": "ref",
+                  "input": 1,
+                  "index": 0
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "join-LEFT": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n3",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "b"
+          }
+        },
+        {
+          "id": "n3",
+          "op": "Join",
+          "inputs": [
+            "n1",
+            "n2"
+          ],
+          "attributes": {
+            "joinType": "LEFT",
+            "condition": {
+              "kind": "call",
+              "op": "=",
+              "args": [
+                {
+                  "kind": "ref",
+                  "input": 0,
+                  "index": 0
+                },
+                {
+                  "kind": "ref",
+                  "input": 1,
+                  "index": 0
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "join-RIGHT": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n3",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "b"
+          }
+        },
+        {
+          "id": "n3",
+          "op": "Join",
+          "inputs": [
+            "n1",
+            "n2"
+          ],
+          "attributes": {
+            "joinType": "RIGHT",
+            "condition": {
+              "kind": "call",
+              "op": "=",
+              "args": [
+                {
+                  "kind": "ref",
+                  "input": 0,
+                  "index": 0
+                },
+                {
+                  "kind": "ref",
+                  "input": 1,
+                  "index": 0
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "join-FULL": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n3",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "b"
+          }
+        },
+        {
+          "id": "n3",
+          "op": "Join",
+          "inputs": [
+            "n1",
+            "n2"
+          ],
+          "attributes": {
+            "joinType": "FULL",
+            "condition": {
+              "kind": "call",
+              "op": "=",
+              "args": [
+                {
+                  "kind": "ref",
+                  "input": 0,
+                  "index": 0
+                },
+                {
+                  "kind": "ref",
+                  "input": 1,
+                  "index": 0
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "join-SEMI": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n3",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "b"
+          }
+        },
+        {
+          "id": "n3",
+          "op": "Join",
+          "inputs": [
+            "n1",
+            "n2"
+          ],
+          "attributes": {
+            "joinType": "SEMI",
+            "condition": {
+              "kind": "call",
+              "op": "=",
+              "args": [
+                {
+                  "kind": "ref",
+                  "input": 0,
+                  "index": 0
+                },
+                {
+                  "kind": "ref",
+                  "input": 1,
+                  "index": 0
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "join-ANTI": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n3",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "b"
+          }
+        },
+        {
+          "id": "n3",
+          "op": "Join",
+          "inputs": [
+            "n1",
+            "n2"
+          ],
+          "attributes": {
+            "joinType": "ANTI",
+            "condition": {
+              "kind": "call",
+              "op": "=",
+              "args": [
+                {
+                  "kind": "ref",
+                  "input": 0,
+                  "index": 0
+                },
+                {
+                  "kind": "ref",
+                  "input": 1,
+                  "index": 0
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "join-left-nested": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n5",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "b"
+          }
+        },
+        {
+          "id": "n3",
+          "op": "Join",
+          "inputs": [
+            "n1",
+            "n2"
+          ],
+          "attributes": {
+            "joinType": "INNER",
+            "condition": {
+              "kind": "call",
+              "op": "=",
+              "args": [
+                {
+                  "kind": "ref",
+                  "input": 0,
+                  "index": 0
+                },
+                {
+                  "kind": "ref",
+                  "input": 1,
+                  "index": 0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "n4",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "c"
+          }
+        },
+        {
+          "id": "n5",
+          "op": "Join",
+          "inputs": [
+            "n3",
+            "n4"
+          ],
+          "attributes": {
+            "joinType": "INNER",
+            "condition": {
+              "kind": "call",
+              "op": "=",
+              "args": [
+                {
+                  "kind": "ref",
+                  "input": 0,
+                  "index": 0
+                },
+                {
+                  "kind": "ref",
+                  "input": 1,
+                  "index": 0
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "join-right-nested": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n5",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "c"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n3",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "b"
+          }
+        },
+        {
+          "id": "n4",
+          "op": "Join",
+          "inputs": [
+            "n2",
+            "n3"
+          ],
+          "attributes": {
+            "joinType": "INNER",
+            "condition": {
+              "kind": "call",
+              "op": "=",
+              "args": [
+                {
+                  "kind": "ref",
+                  "input": 0,
+                  "index": 0
+                },
+                {
+                  "kind": "ref",
+                  "input": 1,
+                  "index": 0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "n5",
+          "op": "Join",
+          "inputs": [
+            "n1",
+            "n4"
+          ],
+          "attributes": {
+            "joinType": "INNER",
+            "condition": {
+              "kind": "call",
+              "op": "=",
+              "args": [
+                {
+                  "kind": "ref",
+                  "input": 0,
+                  "index": 0
+                },
+                {
+                  "kind": "ref",
+                  "input": 1,
+                  "index": 0
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "agg": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n2",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "Aggregate",
+          "inputs": [
+            "n1"
+          ],
+          "attributes": {
+            "groupKeys": [
+              0
+            ],
+            "calls": [
+              {
+                "function": "SUM",
+                "args": [
+                  1
+                ],
+                "name": "total",
+                "distinct": false
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "agg-global": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n2",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "Aggregate",
+          "inputs": [
+            "n1"
+          ],
+          "attributes": {
+            "groupKeys": [],
+            "calls": [
+              {
+                "function": "SUM",
+                "args": [
+                  1
+                ],
+                "name": "total",
+                "distinct": false
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "agg-count": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n2",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "Aggregate",
+          "inputs": [
+            "n1"
+          ],
+          "attributes": {
+            "groupKeys": [],
+            "calls": [
+              {
+                "function": "COUNT",
+                "args": [
+                  0
+                ],
+                "name": "total",
+                "distinct": false
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "agg-join": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n4",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "b"
+          }
+        },
+        {
+          "id": "n3",
+          "op": "Join",
+          "inputs": [
+            "n1",
+            "n2"
+          ],
+          "attributes": {
+            "joinType": "INNER",
+            "condition": {
+              "kind": "call",
+              "op": "=",
+              "args": [
+                {
+                  "kind": "ref",
+                  "input": 0,
+                  "index": 0
+                },
+                {
+                  "kind": "ref",
+                  "input": 1,
+                  "index": 0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "n4",
+          "op": "Aggregate",
+          "inputs": [
+            "n3"
+          ],
+          "attributes": {
+            "groupKeys": [
+              0
+            ],
+            "calls": [
+              {
+                "function": "SUM",
+                "args": [
+                  4
+                ],
+                "name": "total",
+                "distinct": false
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "join-agg-left": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n4",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "Aggregate",
+          "inputs": [
+            "n1"
+          ],
+          "attributes": {
+            "groupKeys": [
+              0
+            ],
+            "calls": [
+              {
+                "function": "SUM",
+                "args": [
+                  1
+                ],
+                "name": "total",
+                "distinct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "n3",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "b"
+          }
+        },
+        {
+          "id": "n4",
+          "op": "Join",
+          "inputs": [
+            "n2",
+            "n3"
+          ],
+          "attributes": {
+            "joinType": "INNER",
+            "condition": {
+              "kind": "call",
+              "op": "=",
+              "args": [
+                {
+                  "kind": "ref",
+                  "input": 0,
+                  "index": 0
+                },
+                {
+                  "kind": "ref",
+                  "input": 1,
+                  "index": 0
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "join-agg-right": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n4",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "b"
+          }
+        },
+        {
+          "id": "n3",
+          "op": "Aggregate",
+          "inputs": [
+            "n2"
+          ],
+          "attributes": {
+            "groupKeys": [
+              0
+            ],
+            "calls": [
+              {
+                "function": "SUM",
+                "args": [
+                  1
+                ],
+                "name": "total",
+                "distinct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "n4",
+          "op": "Join",
+          "inputs": [
+            "n1",
+            "n3"
+          ],
+          "attributes": {
+            "joinType": "INNER",
+            "condition": {
+              "kind": "call",
+              "op": "=",
+              "args": [
+                {
+                  "kind": "ref",
+                  "input": 0,
+                  "index": 0
+                },
+                {
+                  "kind": "ref",
+                  "input": 1,
+                  "index": 0
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "agg-agg": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n3",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "Aggregate",
+          "inputs": [
+            "n1"
+          ],
+          "attributes": {
+            "groupKeys": [
+              0
+            ],
+            "calls": [
+              {
+                "function": "SUM",
+                "args": [
+                  1
+                ],
+                "name": "total",
+                "distinct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "n3",
+          "op": "Aggregate",
+          "inputs": [
+            "n2"
+          ],
+          "attributes": {
+            "groupKeys": [
+              0
+            ],
+            "calls": [
+              {
+                "function": "SUM",
+                "args": [
+                  1
+                ],
+                "name": "total",
+                "distinct": false
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "union": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n3",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "b"
+          }
+        },
+        {
+          "id": "n3",
+          "op": "Union",
+          "inputs": [
+            "n1",
+            "n2"
+          ],
+          "attributes": {
+            "all": true
+          }
+        }
+      ]
+    }
+  },
+  "sort": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n2",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "Sort",
+          "inputs": [
+            "n1"
+          ],
+          "attributes": {
+            "keys": [
+              {
+                "index": 0,
+                "direction": "ASC",
+                "nulls": "LAST"
+              }
+            ],
+            "offset": 0,
+            "fetch": 5
+          }
+        }
+      ]
+    }
+  },
+  "exchange": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n2",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "Exchange",
+          "inputs": [
+            "n1"
+          ],
+          "attributes": {
+            "distribution": {
+              "type": "HASH",
+              "keys": [
+                0
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "sort-exchange": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n2",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "TableScan",
+          "inputs": [],
+          "attributes": {
+            "table": "a"
+          }
+        },
+        {
+          "id": "n2",
+          "op": "SortExchange",
+          "inputs": [
+            "n1"
+          ],
+          "attributes": {
+            "distribution": {
+              "type": "HASH",
+              "keys": [
+                0
+              ]
+            },
+            "keys": [
+              {
+                "index": 0,
+                "direction": "ASC",
+                "nulls": "LAST"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "values": {
+    "database": "trafodion",
+    "inputMode": "plan",
+    "sql": null,
+    "schema": [
+      {
+        "name": "a",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "b",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      },
+      {
+        "name": "c",
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false
+          },
+          {
+            "name": "v",
+            "type": "INTEGER",
+            "nullable": true
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR",
+            "nullable": true
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "options": {
+      "matchLimit": 8
+    },
+    "plan": {
+      "planVersion": 1,
+      "rootId": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "op": "Values",
+          "inputs": [],
+          "attributes": {
+            "columns": [
+              {
+                "name": "v",
+                "type": "INTEGER",
+                "nullable": false
+              }
+            ],
+            "rows": [
+              [
+                1
+              ],
+              [
+                2
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

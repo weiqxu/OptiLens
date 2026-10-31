@@ -2,36 +2,206 @@
   "formatVersion" : 1,
   "validatorVersion" : 1,
   "database" : "trafodion",
-  "adapterHash" : "4db3cb6e45062b440f44849f60f2c4ba7334a8e6cfb50de962b64db5ad345623",
+  "adapterHash" : "52fe858a1af605f911c93067b936521850389a4129e67d82d26c2f5c0e9f2fab",
   "results" : [ {
     "caseId" : "Trafodion.HashJoinRule",
     "caseHash" : "e16976f6ec98183a20aa7cca6c6aed9e3b0324a1c7aa890f59edbef6621f6832",
     "status" : "passed",
     "reason" : "Observed 2 real target-rule changes",
     "engineVersion" : "lite-ecbf9e035d1c",
-    "buildId" : "f1bb021befd8-6b5e1a104d28",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
     "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
     "changes" : 2,
-    "completedAt" : "2026-10-30T03:06:17.933204403Z"
+    "completedAt" : "2026-10-31T09:25:20.468080660Z"
   }, {
     "caseId" : "Trafodion.JoinCommutativityRule",
     "caseHash" : "6d935b7cc60866614d2405b2cbe33b264c119fbec8e0741c9814493867c0511d",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "lite-ecbf9e035d1c",
-    "buildId" : "f1bb021befd8-6b5e1a104d28",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
     "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
     "changes" : 1,
-    "completedAt" : "2026-10-30T03:06:17.933449529Z"
+    "completedAt" : "2026-10-31T09:25:20.466582660Z"
   }, {
     "caseId" : "Trafodion.JoinCommutativityRule.replay",
     "caseHash" : "3f442d1653d6bd363424b9c10966d503b7d6992213a4ce4ad83edbab686fd189",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "lite-ecbf9e035d1c",
-    "buildId" : "f1bb021befd8-6b5e1a104d28",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
     "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
     "changes" : 1,
-    "completedAt" : "2026-10-30T03:06:21.443049517Z"
+    "completedAt" : "2026-10-31T09:25:26.005285931Z"
+  }, {
+    "caseId" : "Trafodion.ExchangeEnforcerRule",
+    "caseHash" : "8ed0d2bab7906fc25fcd8fa99b928eeee82ce744a7fd7069da2b7d9532a06637",
+    "status" : "passed",
+    "reason" : "Observed 1 real target-rule changes",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
+    "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
+    "changes" : 1,
+    "completedAt" : "2026-10-31T09:25:22.127955445Z"
+  }, {
+    "caseId" : "Trafodion.HbaseScanRule",
+    "caseHash" : "e334c55b9451b886c7be70fc47e5a53d4bdd5e64a693db4b10201e960c92e892",
+    "status" : "passed",
+    "reason" : "Observed 1 real target-rule changes",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
+    "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
+    "changes" : 1,
+    "completedAt" : "2026-10-31T09:25:23.895647753Z"
+  }, {
+    "caseId" : "Trafodion.MergeJoinRule",
+    "caseHash" : "2b0c313f64009839f5ade83263c3c74a068e15905d7b4a6c872d31b8d7edb9a4",
+    "status" : "passed",
+    "reason" : "Observed 2 real target-rule changes",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
+    "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
+    "changes" : 2,
+    "completedAt" : "2026-10-31T09:25:25.087619640Z"
+  }, {
+    "caseId" : "Trafodion.SortEnforcerRule",
+    "caseHash" : "560b8cb8ecd0dec9c42dd9f193d9dd6b85f9f581cc4e75b94b674130a46f0b6d",
+    "status" : "passed",
+    "reason" : "Observed 3 real target-rule changes",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
+    "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
+    "changes" : 3,
+    "completedAt" : "2026-10-31T09:25:26.354490026Z"
+  }, {
+    "caseId" : "Trafodion.MJEnumRule",
+    "caseHash" : "17e9215d4d2a86d13afcc190a2cce9584d2c58d1e74eb005b02b0798b7f7c894",
+    "status" : "passed",
+    "reason" : "Observed 3 real target-rule changes",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
+    "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
+    "changes" : 3,
+    "completedAt" : "2026-10-31T09:25:27.381508866Z"
+  }, {
+    "caseId" : "Trafodion.MJStarJoinIIRule",
+    "caseHash" : "e0bee28d2b340879b70e1940f81ff6040bee207fb2e6783a7251a73945135059",
+    "status" : "passed",
+    "reason" : "Observed 1 real target-rule changes",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
+    "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
+    "changes" : 1,
+    "completedAt" : "2026-10-31T09:25:27.721184531Z"
+  }, {
+    "caseId" : "Trafodion.GroupBySplitRule",
+    "caseHash" : "f27340082523b5495f82ac7ee168d49e14cd60e70e3de1aa645a4f6bdfc1a6c7",
+    "status" : "passed",
+    "reason" : "Observed 1 real target-rule changes",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
+    "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
+    "changes" : 1,
+    "completedAt" : "2026-10-31T09:25:28.754107096Z"
+  }, {
+    "caseId" : "Trafodion.HashGroupByRule",
+    "caseHash" : "a20b87f11ec73d72920eadff3fe8d12169756c117f638e5ab40ca2ae4ea7e839",
+    "status" : "passed",
+    "reason" : "Observed 2 real target-rule changes",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
+    "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
+    "changes" : 2,
+    "completedAt" : "2026-10-31T09:25:29.061698906Z"
+  }, {
+    "caseId" : "Trafodion.SortGroupByRule",
+    "caseHash" : "8c0cf95b10241bc4b615759e38e1f51b747a0925a8fe8d9300208a96c907639b",
+    "status" : "passed",
+    "reason" : "Observed 1 real target-rule changes",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
+    "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
+    "changes" : 1,
+    "completedAt" : "2026-10-31T09:25:29.662887832Z"
+  }, {
+    "caseId" : "Trafodion.AggregateRule",
+    "caseHash" : "3e6f14b38cbbfcb54f955b1333ab289f02dad7c2a52f71561b5d6cb50e0c9742",
+    "status" : "passed",
+    "reason" : "Observed 2 real target-rule changes",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
+    "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
+    "changes" : 2,
+    "completedAt" : "2026-10-31T09:25:29.969143502Z"
+  }, {
+    "caseId" : "Trafodion.UnionRule",
+    "caseHash" : "7811ea65f58fa970ef83ab17a3fd6739ad95ed31caf77f64d6c88b1b098c30aa",
+    "status" : "passed",
+    "reason" : "Observed 1 real target-rule changes",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
+    "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
+    "changes" : 1,
+    "completedAt" : "2026-10-31T09:25:30.848248447Z"
+  }, {
+    "caseId" : "Trafodion.FilterRule0",
+    "caseHash" : "7bc7e6c08b55e069c80ad8c737f02fe3f924fa8c833d64d602576ea62173cc09",
+    "status" : "passed",
+    "reason" : "Observed 1 real target-rule changes",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
+    "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
+    "changes" : 1,
+    "completedAt" : "2026-10-31T09:25:31.358978160Z"
+  }, {
+    "caseId" : "Trafodion.JoinLeftShiftRule",
+    "caseHash" : "df2a52938bbb02279e411599706817ef877d8e12e0ed37ba89e0c12d5791e00b",
+    "status" : "passed",
+    "reason" : "Observed 1 real target-rule changes",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
+    "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
+    "changes" : 1,
+    "completedAt" : "2026-10-31T09:25:32.019571086Z"
+  }, {
+    "caseId" : "Trafodion.JoinToTSJRule",
+    "caseHash" : "0a3aa497f4f485077b8adb578b35064d967d97eb86ae5360c15f43a3a181c217",
+    "status" : "passed",
+    "reason" : "Observed 1 real target-rule changes",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
+    "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
+    "changes" : 1,
+    "completedAt" : "2026-10-31T09:25:32.549862853Z"
+  }, {
+    "caseId" : "Trafodion.GroupByEliminationRule",
+    "caseHash" : "e55d9c1ea48310621c37c7a5d4e79b402a6c3eb2b15e3ab6f9f171d298422b7e",
+    "status" : "passed",
+    "reason" : "Observed 1 real target-rule changes",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
+    "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
+    "changes" : 1,
+    "completedAt" : "2026-10-31T09:25:33.283937768Z"
+  }, {
+    "caseId" : "Trafodion.PhysicalRelRootRule",
+    "caseHash" : "f6d5470c03c23e21da32615d772b20daa356f7c5bd27a075422602f97ece740a",
+    "status" : "passed",
+    "reason" : "Observed 1 real target-rule changes",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
+    "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
+    "changes" : 1,
+    "completedAt" : "2026-10-31T09:25:33.735765277Z"
+  }, {
+    "caseId" : "Trafodion.PhysicalTupleListRule",
+    "caseHash" : "4c7152162042e7da980790394bd1b262478003662cfb39e5fc175d3ef33f7c07",
+    "status" : "passed",
+    "reason" : "Observed 1 real target-rule changes",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "buildId" : "f1bb021befd8-d55dfd1be340",
+    "sourceCommit" : "f1bb021befd8ff98451f00b01e1a1d54fe282990",
+    "changes" : 1,
+    "completedAt" : "2026-10-31T09:25:34.398137702Z"
   } ]
 }

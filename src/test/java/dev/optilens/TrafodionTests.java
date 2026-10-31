@@ -6,6 +6,41 @@ import org.junit.jupiter.api.Test;
 
 class TrafodionTests {
   @Test
+  void valuesBridgePreservesTypesNullsEmptyRowsAndOriginalDocument() throws Exception {
+    var request =
+        Json.MAPPER.readValue(
+            """
+        {"database":"trafodion","inputMode":"plan","rules":[],"schema":[],
+         "plan":{"planVersion":1,"rootId":"v","nodes":[
+           {"id":"v","op":"Values","inputs":[],"attributes":{
+             "columns":[{"name":"x","type":"DECIMAL","precision":9,"scale":2,"nullable":true}],
+             "rows":[[null],[12.34]]}}]}}
+        """,
+            Model.Request.class);
+    var encoded = Trafodion.nativeInput(request);
+    var rows = encoded.path("plan").path("nodes").get(0).path("attributes").path("nativeRows");
+    assertTrue(rows.get(0).get(0).path("valueIsNull").asBoolean());
+    assertFalse(rows.get(1).get(0).path("valueIsNull").asBoolean());
+    assertEquals(9, rows.get(1).get(0).path("precision").asInt());
+    assertEquals(2, rows.get(1).get(0).path("scale").asInt());
+    assertEquals("12.34", rows.get(1).get(0).path("value").asText());
+    assertFalse(Json.MAPPER.valueToTree(request).toString().contains("nativeRows"));
+    var empty = Json.MAPPER.valueToTree(request);
+    ((com.fasterxml.jackson.databind.node.ArrayNode)
+            empty.path("plan").path("nodes").get(0).path("attributes").path("rows"))
+        .removeAll();
+    var emptyInput = Json.MAPPER.treeToValue(empty, Model.Request.class);
+    assertTrue(
+        Trafodion.nativeInput(emptyInput)
+            .path("plan")
+            .path("nodes")
+            .get(0)
+            .path("attributes")
+            .path("nativeRows")
+            .isEmpty());
+  }
+
+  @Test
   void inventoryHasStableUniqueIdsAndNoInventedVerification() {
     assertEquals(66, Trafodion.rules().size());
     assertEquals(66, Trafodion.rules().stream().map(Model.RuleCard::id).distinct().count());
@@ -20,12 +55,13 @@ class TrafodionTests {
                                     + Trafodion.COMMIT
                                     + "/core/sql/optimizer/.*#L[0-9]+")));
     assertTrue(
-        Trafodion.examples().get("examples") instanceof java.util.List<?> list && list.size() == 2);
+        Trafodion.examples().get("examples") instanceof java.util.List<?> list
+            && list.size() == 19);
     Trafodion.sqlExamples().forEach(e -> Input.validate(e.input()));
     Trafodion.ruleExamples().forEach(e -> Input.validate(e.input()));
     assertEquals(66, Trafodion.coverage().size());
     assertTrue(
-        Trafodion.coverage().stream().filter(c -> c.status().equals("verified")).count() <= 2);
+        Trafodion.coverage().stream().filter(c -> c.status().equals("verified")).count() <= 19);
   }
 
   @Test

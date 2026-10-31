@@ -57,3 +57,27 @@ events are observable even when the planner retains the logical root. These are
 compile-only candidate proofs, not executable-plan or cost-improvement claims.
 The allowlist is explicit; conversions lacking a genuine witness remain disabled.
 The two Bindables set-op IDs are aliases, not two different transformations.
+
+## Stage 4 result
+
+Trafodion now has 20 passing cases for 19 distinct rule IDs (previously 3 cases
+for 2 rules), including the existing multi-step replay case. Eleven new SQL
+witnesses observe the full native optimizer; six manual witnesses observe only
+the selected native rule. The Values witnesses exposed a missing bridge encoding;
+raw editable rows are now translated to typed native literals, retaining NULL,
+precision and scale. The original plan document is unchanged.
+
+The native campaign tried 23 SQL shapes and 1,168 independent manual requests.
+`src/main/resources/verification/trafodion-campaign-audit.json` retains per-rule
+probe outcomes and build provenance. Probes alone never grant verification.
+`adapters/trafodion/audit-fixtures.json` retains all 46 inputs. Reproduce a probe:
+
+```sh
+OPTILENS_TRAFODION_HOME=/path/to/runtime python3 adapters/trafodion/audit.py \
+  --fixture values --rule Trafodion.PhysicalTupleListRule --output target/native-probe.json
+```
+
+Omit filters to probe the whole corpus/catalog. No-candidate results and errors
+are scoped to these inputs and environment, not proof that an engine lacks a
+transformation. SQL rules are observed within full search; manual rules run
+independently. Candidate generation does not certify compatibility or adoption.

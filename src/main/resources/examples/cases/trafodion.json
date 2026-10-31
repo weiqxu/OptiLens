@@ -1,234 +1,1576 @@
 {
-  "formatVersion": 1,
-  "cases": [
-    {
-      "id": "Trafodion.HashJoinRule",
-      "targetRule": "Trafodion.HashJoinRule",
-      "title": "Hash join implementation rule",
-      "note": "Observed changed native candidates for this query in adapters/trafodion/test-native.py. Full native search remains enabled; rerun to confirm on your installed build.",
-      "engineVersion": "lite-ecbf9e035d1c",
-      "sourceCommit": "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
-      "input": {
-        "sql": "SELECT c.id, o.total FROM customers c JOIN orders o ON c.id = o.customer_id WHERE o.total > 100",
-        "schema": [
-          {
-            "name": "customers",
-            "columns": [
-              {
-                "name": "id",
-                "type": "INTEGER",
-                "nullable": false
-              },
-              {
-                "name": "name",
-                "type": "VARCHAR",
-                "nullable": true
-              }
-            ]
-          },
-          {
-            "name": "orders",
-            "columns": [
-              {
-                "name": "customer_id",
-                "type": "INTEGER",
-                "nullable": false
-              },
-              {
-                "name": "total",
-                "type": "INTEGER",
-                "nullable": true
-              }
-            ]
-          }
-        ],
-        "rules": [
-          "Trafodion.HashJoinRule"
-        ],
-        "database": "trafodion",
-        "options": null,
-        "inputMode": "sql",
-        "plan": null,
-        "scopeNodeId": null
-      },
-      "expectation": {
-        "kind": "target-change",
-        "stageIndex": 0,
-        "minimumChanges": 1
-      },
-      "choices": []
+  "formatVersion" : 1,
+  "cases" : [ {
+    "id" : "Trafodion.HashJoinRule",
+    "targetRule" : "Trafodion.HashJoinRule",
+    "title" : "Hash join implementation rule",
+    "note" : "Observed changed native candidates for this query in adapters/trafodion/test-native.py. Full native search remains enabled; rerun to confirm on your installed build.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "sql" : "SELECT c.id, o.total FROM customers c JOIN orders o ON c.id = o.customer_id WHERE o.total > 100",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "total",
+          "type" : "INTEGER",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.HashJoinRule" ],
+      "database" : "trafodion",
+      "options" : null,
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
     },
-    {
-      "id": "Trafodion.JoinCommutativityRule",
-      "targetRule": "Trafodion.JoinCommutativityRule",
-      "title": "Join commutativity",
-      "note": "Observed changed native candidates for this query in adapters/trafodion/test-native.py. Full native search remains enabled; rerun to confirm on your installed build.",
-      "engineVersion": "lite-ecbf9e035d1c",
-      "sourceCommit": "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
-      "input": {
-        "sql": "SELECT c.id, o.total FROM customers c JOIN orders o ON c.id = o.customer_id WHERE o.total > 100",
-        "schema": [
-          {
-            "name": "customers",
-            "columns": [
-              {
-                "name": "id",
-                "type": "INTEGER",
-                "nullable": false
-              },
-              {
-                "name": "name",
-                "type": "VARCHAR",
-                "nullable": true
-              }
-            ]
-          },
-          {
-            "name": "orders",
-            "columns": [
-              {
-                "name": "customer_id",
-                "type": "INTEGER",
-                "nullable": false
-              },
-              {
-                "name": "total",
-                "type": "INTEGER",
-                "nullable": true
-              }
-            ]
-          }
-        ],
-        "rules": [
-          "Trafodion.JoinCommutativityRule"
-        ],
-        "database": "trafodion",
-        "options": null,
-        "inputMode": "sql",
-        "plan": null,
-        "scopeNodeId": null
-      },
-      "expectation": {
-        "kind": "target-change",
-        "stageIndex": 0,
-        "minimumChanges": 1
-      },
-      "choices": []
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
     },
-    {
-      "id": "Trafodion.JoinCommutativityRule.replay",
-      "targetRule": "Trafodion.JoinCommutativityRule",
-      "title": "Swap a native join twice",
-      "note": "Explicitly choose both candidates in fresh native workers and verify replay. No other rule search runs.",
-      "engineVersion": "lite-ecbf9e035d1c",
-      "sourceCommit": "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
-      "input": {
-        "sql": null,
-        "schema": [
-          {
-            "name": "customers",
-            "columns": [
-              {
-                "name": "id",
-                "type": "INTEGER",
-                "nullable": false
-              },
-              {
-                "name": "name",
-                "type": "VARCHAR",
-                "nullable": true
-              }
-            ]
-          },
-          {
-            "name": "orders",
-            "columns": [
-              {
-                "name": "customer_id",
-                "type": "INTEGER",
-                "nullable": false
-              },
-              {
-                "name": "total",
-                "type": "INTEGER",
-                "nullable": true
-              }
-            ]
+    "choices" : [ ]
+  }, {
+    "id" : "Trafodion.JoinCommutativityRule",
+    "targetRule" : "Trafodion.JoinCommutativityRule",
+    "title" : "Join commutativity",
+    "note" : "Observed changed native candidates for this query in adapters/trafodion/test-native.py. Full native search remains enabled; rerun to confirm on your installed build.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "sql" : "SELECT c.id, o.total FROM customers c JOIN orders o ON c.id = o.customer_id WHERE o.total > 100",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "total",
+          "type" : "INTEGER",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.JoinCommutativityRule" ],
+      "database" : "trafodion",
+      "options" : null,
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Trafodion.JoinCommutativityRule.replay",
+    "targetRule" : "Trafodion.JoinCommutativityRule",
+    "title" : "Swap a native join twice",
+    "note" : "Explicitly choose both candidates in fresh native workers and verify replay. No other rule search runs.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "sql" : null,
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "total",
+          "type" : "INTEGER",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.JoinCommutativityRule", "Trafodion.JoinCommutativityRule" ],
+      "database" : "trafodion",
+      "options" : null,
+      "inputMode" : "plan",
+      "plan" : {
+        "planVersion" : 1,
+        "rootId" : "join",
+        "nodes" : [ {
+          "id" : "left",
+          "op" : "TableScan",
+          "inputs" : [ ],
+          "attributes" : {
+            "table" : "customers"
           }
-        ],
-        "rules": [
-          "Trafodion.JoinCommutativityRule",
-          "Trafodion.JoinCommutativityRule"
-        ],
-        "database": "trafodion",
-        "options": null,
-        "inputMode": "plan",
-        "plan": {
-          "planVersion": 1,
-          "rootId": "join",
-          "nodes": [
-            {
-              "id": "left",
-              "op": "TableScan",
-              "inputs": [],
-              "attributes": {
-                "table": "customers"
-              }
-            },
-            {
-              "id": "right",
-              "op": "TableScan",
-              "inputs": [],
-              "attributes": {
-                "table": "orders"
-              }
-            },
-            {
-              "id": "join",
-              "op": "Join",
-              "inputs": [
-                "left",
-                "right"
-              ],
-              "attributes": {
-                "joinType": "INNER",
-                "condition": {
-                  "kind": "call",
-                  "op": "=",
-                  "args": [
-                    {
-                      "kind": "ref",
-                      "input": 0,
-                      "index": 0
-                    },
-                    {
-                      "kind": "ref",
-                      "input": 1,
-                      "index": 0
-                    }
-                  ]
-                }
-              }
+        }, {
+          "id" : "right",
+          "op" : "TableScan",
+          "inputs" : [ ],
+          "attributes" : {
+            "table" : "orders"
+          }
+        }, {
+          "id" : "join",
+          "op" : "Join",
+          "inputs" : [ "left", "right" ],
+          "attributes" : {
+            "joinType" : "INNER",
+            "condition" : {
+              "kind" : "call",
+              "op" : "=",
+              "args" : [ {
+                "kind" : "ref",
+                "input" : 0,
+                "index" : 0
+              }, {
+                "kind" : "ref",
+                "input" : 1,
+                "index" : 0
+              } ]
             }
-          ]
-        },
-        "scopeNodeId": null
+          }
+        } ]
       },
-      "expectation": {
-        "kind": "target-change",
-        "stageIndex": 1,
-        "minimumChanges": 1
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ {
+      "ordinal" : 0,
+      "fingerprint" : null
+    }, {
+      "ordinal" : 0,
+      "fingerprint" : null
+    } ]
+  }, {
+    "id" : "Trafodion.ExchangeEnforcerRule",
+    "targetRule" : "Trafodion.ExchangeEnforcerRule",
+    "title" : "ExchangeEnforcerRule native witness",
+    "note" : "Observed native target-rule change during full SQL optimization. Other native rules remain enabled; this case observes the selected rule only.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "database" : "trafodion",
+      "inputMode" : "sql",
+      "sql" : "SELECT * FROM a",
+      "schema" : [ {
+        "name" : "a",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "b",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "c",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.ExchangeEnforcerRule" ],
+      "options" : {
+        "matchLimit" : 80
+      }
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Trafodion.HbaseScanRule",
+    "targetRule" : "Trafodion.HbaseScanRule",
+    "title" : "HbaseScanRule native witness",
+    "note" : "Observed native target-rule change during full SQL optimization. Other native rules remain enabled; this case observes the selected rule only.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "database" : "trafodion",
+      "inputMode" : "sql",
+      "sql" : "SELECT * FROM a",
+      "schema" : [ {
+        "name" : "a",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "b",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "c",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.HbaseScanRule" ],
+      "options" : {
+        "matchLimit" : 80
+      }
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Trafodion.MergeJoinRule",
+    "targetRule" : "Trafodion.MergeJoinRule",
+    "title" : "MergeJoinRule native witness",
+    "note" : "Observed native target-rule change during full SQL optimization. Other native rules remain enabled; this case observes the selected rule only.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "database" : "trafodion",
+      "inputMode" : "sql",
+      "sql" : "SELECT a.id, b.v FROM a JOIN b ON a.id=b.id",
+      "schema" : [ {
+        "name" : "a",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "b",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "c",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.MergeJoinRule" ],
+      "options" : {
+        "matchLimit" : 80
+      }
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Trafodion.SortEnforcerRule",
+    "targetRule" : "Trafodion.SortEnforcerRule",
+    "title" : "SortEnforcerRule native witness",
+    "note" : "Observed native target-rule change during full SQL optimization. Other native rules remain enabled; this case observes the selected rule only.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "database" : "trafodion",
+      "inputMode" : "sql",
+      "sql" : "SELECT a.id, b.v FROM a JOIN b ON a.id=b.id",
+      "schema" : [ {
+        "name" : "a",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "b",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "c",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.SortEnforcerRule" ],
+      "options" : {
+        "matchLimit" : 80
+      }
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Trafodion.MJEnumRule",
+    "targetRule" : "Trafodion.MJEnumRule",
+    "title" : "MJEnumRule native witness",
+    "note" : "Observed native target-rule change during full SQL optimization. Other native rules remain enabled; this case observes the selected rule only.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "database" : "trafodion",
+      "inputMode" : "sql",
+      "sql" : "SELECT a.id,b.v,c.name FROM a JOIN b ON a.id=b.id JOIN c ON b.id=c.id",
+      "schema" : [ {
+        "name" : "a",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "b",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "c",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.MJEnumRule" ],
+      "options" : {
+        "matchLimit" : 80
+      }
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Trafodion.MJStarJoinIIRule",
+    "targetRule" : "Trafodion.MJStarJoinIIRule",
+    "title" : "MJStarJoinIIRule native witness",
+    "note" : "Observed native target-rule change during full SQL optimization. Other native rules remain enabled; this case observes the selected rule only.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "database" : "trafodion",
+      "inputMode" : "sql",
+      "sql" : "SELECT a.id,b.v,c.name FROM a JOIN b ON a.id=b.id JOIN c ON b.id=c.id",
+      "schema" : [ {
+        "name" : "a",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "b",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "c",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.MJStarJoinIIRule" ],
+      "options" : {
+        "matchLimit" : 80
+      }
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Trafodion.GroupBySplitRule",
+    "targetRule" : "Trafodion.GroupBySplitRule",
+    "title" : "GroupBySplitRule native witness",
+    "note" : "Observed native target-rule change during full SQL optimization. Other native rules remain enabled; this case observes the selected rule only.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "database" : "trafodion",
+      "inputMode" : "sql",
+      "sql" : "SELECT id,COUNT(*),SUM(v) FROM a GROUP BY id",
+      "schema" : [ {
+        "name" : "a",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "b",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "c",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.GroupBySplitRule" ],
+      "options" : {
+        "matchLimit" : 80
+      }
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Trafodion.HashGroupByRule",
+    "targetRule" : "Trafodion.HashGroupByRule",
+    "title" : "HashGroupByRule native witness",
+    "note" : "Observed native target-rule change during full SQL optimization. Other native rules remain enabled; this case observes the selected rule only.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "database" : "trafodion",
+      "inputMode" : "sql",
+      "sql" : "SELECT id,COUNT(*),SUM(v) FROM a GROUP BY id",
+      "schema" : [ {
+        "name" : "a",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "b",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "c",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.HashGroupByRule" ],
+      "options" : {
+        "matchLimit" : 80
+      }
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Trafodion.SortGroupByRule",
+    "targetRule" : "Trafodion.SortGroupByRule",
+    "title" : "SortGroupByRule native witness",
+    "note" : "Observed native target-rule change during full SQL optimization. Other native rules remain enabled; this case observes the selected rule only.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "database" : "trafodion",
+      "inputMode" : "sql",
+      "sql" : "SELECT id,COUNT(*),SUM(v) FROM a GROUP BY id",
+      "schema" : [ {
+        "name" : "a",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "b",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "c",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.SortGroupByRule" ],
+      "options" : {
+        "matchLimit" : 80
+      }
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Trafodion.AggregateRule",
+    "targetRule" : "Trafodion.AggregateRule",
+    "title" : "AggregateRule native witness",
+    "note" : "Observed native target-rule change during full SQL optimization. Other native rules remain enabled; this case observes the selected rule only.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "database" : "trafodion",
+      "inputMode" : "sql",
+      "sql" : "SELECT SUM(v),AVG(v),MIN(id),MAX(id) FROM a",
+      "schema" : [ {
+        "name" : "a",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "b",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "c",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.AggregateRule" ],
+      "options" : {
+        "matchLimit" : 80
+      }
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Trafodion.UnionRule",
+    "targetRule" : "Trafodion.UnionRule",
+    "title" : "UnionRule native witness",
+    "note" : "Observed native target-rule change during full SQL optimization. Other native rules remain enabled; this case observes the selected rule only.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "database" : "trafodion",
+      "inputMode" : "sql",
+      "sql" : "SELECT id FROM a UNION ALL SELECT id FROM b",
+      "schema" : [ {
+        "name" : "a",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "b",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "c",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.UnionRule" ],
+      "options" : {
+        "matchLimit" : 80
+      }
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Trafodion.FilterRule0",
+    "targetRule" : "Trafodion.FilterRule0",
+    "title" : "FilterRule0 native witness",
+    "note" : "Observed native candidate generation from a directly constructed plan. Candidate generation does not imply adoption, output compatibility, or lower cost.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "database" : "trafodion",
+      "inputMode" : "plan",
+      "sql" : null,
+      "schema" : [ {
+        "name" : "a",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "b",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "c",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.FilterRule0" ],
+      "options" : {
+        "matchLimit" : 8
       },
-      "choices": [
-        {
-          "ordinal": 0,
-          "fingerprint": null
-        },
-        {
-          "ordinal": 0,
-          "fingerprint": null
-        }
-      ]
-    }
-  ]
+      "plan" : {
+        "planVersion" : 1,
+        "rootId" : "n2",
+        "nodes" : [ {
+          "id" : "n1",
+          "op" : "TableScan",
+          "inputs" : [ ],
+          "attributes" : {
+            "table" : "a"
+          }
+        }, {
+          "id" : "n2",
+          "op" : "Filter",
+          "inputs" : [ "n1" ],
+          "attributes" : {
+            "condition" : {
+              "kind" : "call",
+              "op" : ">",
+              "args" : [ {
+                "kind" : "ref",
+                "input" : 0,
+                "index" : 1
+              }, {
+                "kind" : "literal",
+                "type" : "INTEGER",
+                "value" : 1,
+                "nullable" : false,
+                "valueIsNull" : false
+              } ]
+            }
+          }
+        } ]
+      }
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Trafodion.JoinLeftShiftRule",
+    "targetRule" : "Trafodion.JoinLeftShiftRule",
+    "title" : "JoinLeftShiftRule native witness",
+    "note" : "Observed native candidate generation from a directly constructed plan. Candidate generation does not imply adoption, output compatibility, or lower cost.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "database" : "trafodion",
+      "inputMode" : "plan",
+      "sql" : null,
+      "schema" : [ {
+        "name" : "a",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "b",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "c",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.JoinLeftShiftRule" ],
+      "options" : {
+        "matchLimit" : 8
+      },
+      "plan" : {
+        "planVersion" : 1,
+        "rootId" : "n5",
+        "nodes" : [ {
+          "id" : "n1",
+          "op" : "TableScan",
+          "inputs" : [ ],
+          "attributes" : {
+            "table" : "a"
+          }
+        }, {
+          "id" : "n2",
+          "op" : "TableScan",
+          "inputs" : [ ],
+          "attributes" : {
+            "table" : "b"
+          }
+        }, {
+          "id" : "n3",
+          "op" : "Join",
+          "inputs" : [ "n1", "n2" ],
+          "attributes" : {
+            "joinType" : "INNER",
+            "condition" : {
+              "kind" : "call",
+              "op" : "=",
+              "args" : [ {
+                "kind" : "ref",
+                "input" : 0,
+                "index" : 0
+              }, {
+                "kind" : "ref",
+                "input" : 1,
+                "index" : 0
+              } ]
+            }
+          }
+        }, {
+          "id" : "n4",
+          "op" : "TableScan",
+          "inputs" : [ ],
+          "attributes" : {
+            "table" : "c"
+          }
+        }, {
+          "id" : "n5",
+          "op" : "Join",
+          "inputs" : [ "n3", "n4" ],
+          "attributes" : {
+            "joinType" : "INNER",
+            "condition" : {
+              "kind" : "call",
+              "op" : "=",
+              "args" : [ {
+                "kind" : "ref",
+                "input" : 0,
+                "index" : 0
+              }, {
+                "kind" : "ref",
+                "input" : 1,
+                "index" : 0
+              } ]
+            }
+          }
+        } ]
+      }
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Trafodion.JoinToTSJRule",
+    "targetRule" : "Trafodion.JoinToTSJRule",
+    "title" : "JoinToTSJRule native witness",
+    "note" : "Observed native candidate generation from a directly constructed plan. Candidate generation does not imply adoption, output compatibility, or lower cost.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "database" : "trafodion",
+      "inputMode" : "plan",
+      "sql" : null,
+      "schema" : [ {
+        "name" : "a",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "b",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "c",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.JoinToTSJRule" ],
+      "options" : {
+        "matchLimit" : 8
+      },
+      "plan" : {
+        "planVersion" : 1,
+        "rootId" : "n5",
+        "nodes" : [ {
+          "id" : "n1",
+          "op" : "TableScan",
+          "inputs" : [ ],
+          "attributes" : {
+            "table" : "c"
+          }
+        }, {
+          "id" : "n2",
+          "op" : "TableScan",
+          "inputs" : [ ],
+          "attributes" : {
+            "table" : "a"
+          }
+        }, {
+          "id" : "n3",
+          "op" : "TableScan",
+          "inputs" : [ ],
+          "attributes" : {
+            "table" : "b"
+          }
+        }, {
+          "id" : "n4",
+          "op" : "Join",
+          "inputs" : [ "n2", "n3" ],
+          "attributes" : {
+            "joinType" : "INNER",
+            "condition" : {
+              "kind" : "call",
+              "op" : "=",
+              "args" : [ {
+                "kind" : "ref",
+                "input" : 0,
+                "index" : 0
+              }, {
+                "kind" : "ref",
+                "input" : 1,
+                "index" : 0
+              } ]
+            }
+          }
+        }, {
+          "id" : "n5",
+          "op" : "Join",
+          "inputs" : [ "n1", "n4" ],
+          "attributes" : {
+            "joinType" : "INNER",
+            "condition" : {
+              "kind" : "call",
+              "op" : "=",
+              "args" : [ {
+                "kind" : "ref",
+                "input" : 0,
+                "index" : 0
+              }, {
+                "kind" : "ref",
+                "input" : 1,
+                "index" : 0
+              } ]
+            }
+          }
+        } ]
+      }
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Trafodion.GroupByEliminationRule",
+    "targetRule" : "Trafodion.GroupByEliminationRule",
+    "title" : "GroupByEliminationRule native witness",
+    "note" : "Observed native candidate generation from a directly constructed plan. Candidate generation does not imply adoption, output compatibility, or lower cost.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "database" : "trafodion",
+      "inputMode" : "plan",
+      "sql" : null,
+      "schema" : [ {
+        "name" : "a",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "b",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "c",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.GroupByEliminationRule" ],
+      "options" : {
+        "matchLimit" : 8
+      },
+      "plan" : {
+        "planVersion" : 1,
+        "rootId" : "n3",
+        "nodes" : [ {
+          "id" : "n1",
+          "op" : "TableScan",
+          "inputs" : [ ],
+          "attributes" : {
+            "table" : "a"
+          }
+        }, {
+          "id" : "n2",
+          "op" : "Aggregate",
+          "inputs" : [ "n1" ],
+          "attributes" : {
+            "groupKeys" : [ 0 ],
+            "calls" : [ {
+              "function" : "SUM",
+              "args" : [ 1 ],
+              "name" : "total",
+              "distinct" : false
+            } ]
+          }
+        }, {
+          "id" : "n3",
+          "op" : "Aggregate",
+          "inputs" : [ "n2" ],
+          "attributes" : {
+            "groupKeys" : [ 0 ],
+            "calls" : [ {
+              "function" : "SUM",
+              "args" : [ 1 ],
+              "name" : "total",
+              "distinct" : false
+            } ]
+          }
+        } ]
+      }
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Trafodion.PhysicalRelRootRule",
+    "targetRule" : "Trafodion.PhysicalRelRootRule",
+    "title" : "PhysicalRelRootRule native witness",
+    "note" : "Observed native candidate generation from a directly constructed plan. Candidate generation does not imply adoption, output compatibility, or lower cost.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "database" : "trafodion",
+      "inputMode" : "plan",
+      "sql" : null,
+      "schema" : [ {
+        "name" : "a",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "b",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "c",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.PhysicalRelRootRule" ],
+      "options" : {
+        "matchLimit" : 8
+      },
+      "plan" : {
+        "planVersion" : 1,
+        "rootId" : "n1",
+        "nodes" : [ {
+          "id" : "n1",
+          "op" : "Values",
+          "inputs" : [ ],
+          "attributes" : {
+            "columns" : [ {
+              "name" : "v",
+              "type" : "INTEGER",
+              "nullable" : false
+            } ],
+            "rows" : [ [ 1 ], [ 2 ] ]
+          }
+        } ]
+      }
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Trafodion.PhysicalTupleListRule",
+    "targetRule" : "Trafodion.PhysicalTupleListRule",
+    "title" : "PhysicalTupleListRule native witness",
+    "note" : "Observed native candidate generation from a directly constructed plan. Candidate generation does not imply adoption, output compatibility, or lower cost.",
+    "engineVersion" : "lite-ecbf9e035d1c",
+    "sourceCommit" : "ecbf9e035d1c7fd5bd36caf73c27840b2dc6c478",
+    "input" : {
+      "database" : "trafodion",
+      "inputMode" : "plan",
+      "sql" : null,
+      "schema" : [ {
+        "name" : "a",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "b",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "c",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "v",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Trafodion.PhysicalTupleListRule" ],
+      "options" : {
+        "matchLimit" : 8
+      },
+      "plan" : {
+        "planVersion" : 1,
+        "rootId" : "n1",
+        "nodes" : [ {
+          "id" : "n1",
+          "op" : "Values",
+          "inputs" : [ ],
+          "attributes" : {
+            "columns" : [ {
+              "name" : "v",
+              "type" : "INTEGER",
+              "nullable" : false
+            } ],
+            "rows" : [ [ 1 ], [ 2 ] ]
+          }
+        } ]
+      }
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  } ]
 }
