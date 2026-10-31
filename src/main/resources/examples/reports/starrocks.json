@@ -2,906 +2,916 @@
   "formatVersion" : 1,
   "validatorVersion" : 1,
   "database" : "starrocks",
-  "adapterHash" : "52fe858a1af605f911c93067b936521850389a4129e67d82d26c2f5c0e9f2fab",
+  "adapterHash" : "5cae4811b25d2bfc3d7d825b0584727a7ec26e24396d7302f56bcba0c97962eb",
   "results" : [ {
     "caseId" : "StarRocks.ExtractCommonPredicateRule",
-    "caseHash" : "8afc5848fae73580469d694a0fb3495fbabe0d83d932cc38893d12d0ff67a549",
+    "caseHash" : "16b95352bf2c5c09caedbd603ff2a5cf9c26e9f892927e17f531a6a6016fdd8d",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:27:56.318710944Z"
+    "completedAt" : "2026-10-31T12:24:57.374101467Z"
   }, {
     "caseId" : "StarRocks.FoldConstantsRule",
-    "caseHash" : "943a4d0e00e87874aba8c665508ec969c1aeccee28f3bd2aeed25ff20856f3e0",
+    "caseHash" : "41efa099f0016caa9b9771a6322f95a9146cc1693c55782bce80c9b35996acec",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:27:56.376958415Z"
+    "completedAt" : "2026-10-31T12:24:57.474563972Z"
   }, {
     "caseId" : "StarRocks.MvNormalizePredicateRule",
-    "caseHash" : "ca48d3c3cd945aa15cf886316d81a68f7876eceffb09cfceac3a8f8b522a88fd",
+    "caseHash" : "bd113eb827f55c8e85aceeeefb4a0cbf5343a5a7d5dfc73243cb46e55918b201",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:02.581620408Z"
+    "completedAt" : "2026-10-31T12:25:01.134542035Z"
   }, {
     "caseId" : "StarRocks.NormalizePredicateRule",
-    "caseHash" : "42210b83a4db69e2a777ce6516e571c70b4556a94e9b8c354817f051cbed7200",
+    "caseHash" : "a75efc69055fdbbe162d7367fedc66dbb67e0b957cf5755a222eb6e04cdda887",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:02.586715496Z"
+    "completedAt" : "2026-10-31T12:25:00.983129828Z"
   }, {
     "caseId" : "StarRocks.PruneTediousPredicateRule",
-    "caseHash" : "314210926ef938527e91be432a129e7848ccac9d2ca02d316ea104a03e5994b5",
+    "caseHash" : "dcb1616d56b811f71bd86dcb18e15167fc6b43b58e1856bd79a5315c56024906",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:06.891724153Z"
+    "completedAt" : "2026-10-31T12:25:05.224153607Z"
   }, {
     "caseId" : "StarRocks.ReduceCastRule",
-    "caseHash" : "be0513a866fab23c1bd2db9cbcdefce9c232220b8515e6eef2ffca99f1c498e1",
+    "caseHash" : "765a0200b9fff9311a656fa8402f0c607bd5700865546928d5ba666950425058",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:06.849040052Z"
+    "completedAt" : "2026-10-31T12:25:05.273554209Z"
   }, {
     "caseId" : "StarRocks.SimplifiedPredicateRule",
-    "caseHash" : "311a3288baae66995fe2e2c2d8595e2fc135364384b23ec7a72e1b014c4aa169",
+    "caseHash" : "4826bd1a986e460ef823002ebcdeb749ad30c8ae86b9c029587c58a382e24f3b",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:11.172457120Z"
+    "completedAt" : "2026-10-31T12:25:08.531174248Z"
   }, {
     "caseId" : "StarRocks.SimplifiedScanColumnRule",
-    "caseHash" : "a9fad0e59a5484461255f2838ab4a772a443396b9f9dbd66006fe296a6d6da9e",
+    "caseHash" : "68a3fed8bac003eb00678db3f5af0804ef4faf77be9e7842778473a1b69f9992",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:11.549321397Z"
+    "completedAt" : "2026-10-31T12:25:08.783574460Z"
   }, {
     "caseId" : "StarRocks.CTEAnchorImplementationRule",
-    "caseHash" : "b7a72d6c1d7b95e556e2cc409f879f2c4ca1ccb18817021cd8e8cc16cd154a7f",
+    "caseHash" : "f71f24fa0e11d5d6a39b803e4d516276309e90981fb2ff61b14c73b70a5b2ddd",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:16.120787831Z"
+    "completedAt" : "2026-10-31T12:25:12.896455652Z"
   }, {
     "caseId" : "StarRocks.CTEAnchorToNoCTEImplementationRule",
-    "caseHash" : "d10c5bd1033db0fe956cf60b0615bd03eccb9dc3a84787110da776899a036683",
+    "caseHash" : "5d7f681fdf6f32c7e719f588c009d904924580d92c3860560cb63065e94f2c4d",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:16.542677405Z"
+    "completedAt" : "2026-10-31T12:25:13.073243560Z"
   }, {
     "caseId" : "StarRocks.CTEConsumeInlineImplementationRule",
-    "caseHash" : "14affb07e7c85abe5ee5935e29a48cad0d7246c41a0bc6204dd5d479d7662f79",
+    "caseHash" : "7a5e7d31128b9b0874efd77a4a860b08501a4374ce8aa8159a383274fe088aee",
     "status" : "passed",
     "reason" : "Observed 2 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 2,
-    "completedAt" : "2026-10-31T09:28:20.908282638Z"
+    "completedAt" : "2026-10-31T12:25:16.363866706Z"
   }, {
     "caseId" : "StarRocks.CTEConsumerReuseImplementationRule",
-    "caseHash" : "a8c7f3af0c5a658528585028d3d171aef539e1a45f1d71a877f998397c8685bd",
+    "caseHash" : "76dacb52a536c35b443608623919c6af6272f87ee831fa7ecc15dec4978a40bc",
     "status" : "passed",
     "reason" : "Observed 2 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 2,
-    "completedAt" : "2026-10-31T09:28:21.288098116Z"
+    "completedAt" : "2026-10-31T12:25:16.609521311Z"
   }, {
     "caseId" : "StarRocks.CTEProduceImplementationRule",
-    "caseHash" : "b97149dda3a2541c8e6c7ae17cc683cc3140bda9500898bf9c0e2c9129432dc8",
+    "caseHash" : "fb2e803cf665a07ee1333cd45ac46bb1e31a30c7e2209651705de33bf5af8430",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:26.228873676Z"
+    "completedAt" : "2026-10-31T12:25:20.402554589Z"
   }, {
     "caseId" : "StarRocks.ExceptImplementationRule",
-    "caseHash" : "c42e2861b7eb0b5dc399728e1ebd0ac0fc288c78e57c2f27de879e58e75dabe3",
+    "caseHash" : "3b01ebbc4ddfa15175de9f5f43f11e8ecfdf5228e3da5f86fec7a0f747c65e9c",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:26.332850557Z"
+    "completedAt" : "2026-10-31T12:25:20.472747591Z"
   }, {
     "caseId" : "StarRocks.FilterImplementationRule",
-    "caseHash" : "3c08eb5351dd113eaf27cf70844bf4ef7b73ec6f3e4f98beea6c9d6bae8a2e73",
+    "caseHash" : "b7cefac4aa95ae8d58bfd00f5abb71ba8738695318367cecbe0d34091ccdba1f",
     "status" : "passed",
     "reason" : "Observed 2 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 2,
-    "completedAt" : "2026-10-31T09:28:30.258293152Z"
+    "completedAt" : "2026-10-31T12:25:24.289306673Z"
   }, {
     "caseId" : "StarRocks.HashAggImplementationRule",
-    "caseHash" : "c3da0b1b4a8f3bc497e8a8caac74d6bf4ab31385557ecb0da8158f4fb1630fc4",
+    "caseHash" : "156d484a13845b5fb436d0ebebff7d79d32ff08bc2dc936cf0d9b04bad9ce261",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:30.256676854Z"
+    "completedAt" : "2026-10-31T12:25:24.233597871Z"
   }, {
     "caseId" : "StarRocks.HashJoinImplementationRule",
-    "caseHash" : "0b223801d3cc59047f1c2d05240eaa2c2d19a93d7c03347f970d30fa5e74f529",
+    "caseHash" : "3467a8a60c770d22f04c82b08a7d7b7c761f17030bf8862696022c40fe393aea",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:33.949611950Z"
+    "completedAt" : "2026-10-31T12:25:27.995343630Z"
   }, {
     "caseId" : "StarRocks.IntersectImplementationRule",
-    "caseHash" : "f84805b70e2cf5443d73523f3567f64077b04fff71191eab2609cb4a29241945",
+    "caseHash" : "60916ed11d7c1a1f7802bd0c4c511d0e104df0281c0838e6ef05db5526d087ba",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:33.974570811Z"
+    "completedAt" : "2026-10-31T12:25:28.124871035Z"
   }, {
     "caseId" : "StarRocks.MergeJoinImplementationRule",
-    "caseHash" : "7bb898903acc9cc0eb3d5e85a9b7ef95422dcc0888b1db7d807dde2d0edd1784",
+    "caseHash" : "8a39bc7f5e57b5823564ec2e6fe7e4dfa7e9917f49fdf9ba352afe52c0f3b37d",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:38.173979122Z"
+    "completedAt" : "2026-10-31T12:25:32.487460991Z"
   }, {
     "caseId" : "StarRocks.NestLoopJoinImplementationRule",
-    "caseHash" : "049f36565802b1ccd23cc1af0840cbd1db6ccf7ba752189ccae739029cafbb08",
+    "caseHash" : "f99f97777a9c5b89e4a60eb47af04cb6419f2a2ade3cd60814b115a585f76beb",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:37.972678729Z"
+    "completedAt" : "2026-10-31T12:25:32.589080187Z"
   }, {
     "caseId" : "StarRocks.OlapScanImplementationRule",
-    "caseHash" : "a538b054c98d2d7e10a8777f5ef1bc3c8b4af17ab0254b88696b54c18af0aabf",
+    "caseHash" : "95403886e2734ed3395da4962b498bfd272f275d7a8d4767848246e87dd174fb",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:43.162635739Z"
+    "completedAt" : "2026-10-31T12:25:36.146247654Z"
   }, {
     "caseId" : "StarRocks.ProjectImplementationRule",
-    "caseHash" : "df049ede51d1ab42728bdaeb62d740712f4ea292f43a37222a5e7adb1a951a9d",
+    "caseHash" : "b713416657442dc8ab5867c7070aff4e9e15a699f61d1b6b66efe0e8a8f94bc1",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:43.186218698Z"
+    "completedAt" : "2026-10-31T12:25:36.146232354Z"
   }, {
     "caseId" : "StarRocks.RepeatImplementationRule",
-    "caseHash" : "1d6f8b2cb2c2e57d0402691306e697cc32dcef1260d8bfeeed443455d67dc608",
+    "caseHash" : "6a52372657c177ea0c3a9f3577708180cce6adac5c18eb83bccc5194210cffad",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:49.801572763Z"
+    "completedAt" : "2026-10-31T12:25:40.988861701Z"
   }, {
     "caseId" : "StarRocks.TopNImplementationRule",
-    "caseHash" : "9c32227058879a414c83e04fd1a4829637b82274695dce918478879ec4a103b4",
+    "caseHash" : "bb19a53d14ba0789d76293b3eb8bce246769c31ae6bf98043e234b286e0e0c92",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:49.293690236Z"
+    "completedAt" : "2026-10-31T12:25:40.787737126Z"
   }, {
     "caseId" : "StarRocks.UnionImplementationRule",
-    "caseHash" : "1299b4ffedad442e303db261ac90f2ecba476fa38c7125eac3a12a2530ec59c5",
+    "caseHash" : "32794b0e3962928bb0cfee208a2ea2b11cb30695f5440bf588b7df4fccf41f01",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:28:55.149524324Z"
+    "completedAt" : "2026-10-31T12:25:44.345707888Z"
   }, {
     "caseId" : "StarRocks.ValuesImplementationRule",
-    "caseHash" : "cc45a9c632438bbb38b5adf7d674e9ece193de3c303c9591b7566ab57b3e391c",
+    "caseHash" : "53c236584242d123ed1114b883d2df6a6366818902753ece3785a58f36a68cdd",
     "status" : "passed",
     "reason" : "Observed 2 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 2,
-    "completedAt" : "2026-10-31T09:28:55.605216720Z"
+    "completedAt" : "2026-10-31T12:25:44.345691688Z"
   }, {
     "caseId" : "StarRocks.WindowImplementationRule",
-    "caseHash" : "44740241881091b096f8acb03bf04394edcf61d068450463ad64bd6d03a3b252",
+    "caseHash" : "f6e0341baa720e54558cbef40e7b1518b10ca7216656aac3015a65e1187f4659",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:05.797902171Z"
+    "completedAt" : "2026-10-31T12:25:48.258361810Z"
   }, {
     "caseId" : "StarRocks.ArrayDistinctAfterAggRule",
-    "caseHash" : "e78f42957f74828192e1777d63ec371ed4baf7b0d8f8b8167ee36b4aee121d37",
+    "caseHash" : "a7259b91553d97546f29556bb82b65e78b146359504135243f30cf420b32e95d",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:06.488443299Z"
+    "completedAt" : "2026-10-31T12:25:48.307289906Z"
   }, {
     "caseId" : "StarRocks.EliminateAggFunctionRule",
-    "caseHash" : "2b334e53817ae4739cc3396ec1401327d18614d2f810f025b2ac4b54f9a2b84d",
+    "caseHash" : "3567b55f24870244ddca2f678d2c98db864fc3c1d4f84a20f6071bbe3ba95f81",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:18.527727508Z"
+    "completedAt" : "2026-10-31T12:25:52.174744691Z"
   }, {
     "caseId" : "StarRocks.EliminateAggRule",
-    "caseHash" : "63c41cbbd9d61f7b96dacdfe3c0fc4c08c30083fa945a731b5341a7a75fc86a4",
+    "caseHash" : "5ca6ab69b7813b89ef79db9df75a8c1d71d561ddc5942bb015866d3b109835da",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:18.934182905Z"
+    "completedAt" : "2026-10-31T12:25:52.246569285Z"
   }, {
     "caseId" : "StarRocks.EliminateGroupByConstantRule",
-    "caseHash" : "24b287ded6166f1d9de21c5080a80467741baea1ef21f7bd4abae609c27f8f0a",
+    "caseHash" : "d948d5148ad5247b1ebd402f5a2ab2fc0cb27ad5f12041d3e4dbe6d4fca286c6",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:30.723684631Z"
+    "completedAt" : "2026-10-31T12:25:55.484963721Z"
   }, {
     "caseId" : "StarRocks.EliminateJoinWithConstantRule",
-    "caseHash" : "4845fc69c86d73dabda462b15eef88643c7134e915e013c3ece852bbdce37d11",
+    "caseHash" : "614c28709bbc568aedbd7b5f573f5f7b82edc5c79ffafe232bc3dd9cc4478516",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:31.673843845Z"
+    "completedAt" : "2026-10-31T12:25:55.627764309Z"
   }, {
     "caseId" : "StarRocks.EliminateLimitZeroRule",
-    "caseHash" : "cf4b870aa65460fc854bfd7547a3c203960cac39dab9f1919b2256f7281dfaa4",
+    "caseHash" : "6b7737be73423812b664230129b96ad5bb75dda4937b08264296e15483f26c71",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:42.354681094Z"
+    "completedAt" : "2026-10-31T12:25:59.599670202Z"
   }, {
     "caseId" : "StarRocks.InlineOneCTEConsumeRule",
-    "caseHash" : "94b5ac6b177ed7a1221c3377e027893eeb6e466a75a105bb4d6d99032a4101f7",
+    "caseHash" : "ecf25d7daca6670d0134ec7a5cc717f3730967981926e6181729ed7224d24c46",
     "status" : "passed",
     "reason" : "Observed 2 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 2,
-    "completedAt" : "2026-10-31T09:29:42.827567351Z"
+    "completedAt" : "2026-10-31T12:25:59.966613684Z"
   }, {
     "caseId" : "StarRocks.JoinAssociativityRule",
-    "caseHash" : "8cd98eec9ea15e46127d2b9b2be41835a8f49942eaaac0f216b1c76dcde03042",
+    "caseHash" : "333b53afb84e3e0ee117315103fd118100821af46ed53acdb0e895d25f84ca89",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:54.277429917Z"
+    "completedAt" : "2026-10-31T12:26:03.163634732Z"
   }, {
     "caseId" : "StarRocks.JoinCommutativityRule",
-    "caseHash" : "c224a6531ea1ba9d004d49bd3c4bdf05b53bb77af9be9f750c6eca7711a4f38f",
+    "caseHash" : "1826f291cf31bb91a4b7515929e5a96568731f4cf92466f08e60ee2a8f6b7633",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:54.758566800Z"
+    "completedAt" : "2026-10-31T12:26:03.379106121Z"
   }, {
     "caseId" : "StarRocks.JoinCommutativityWithoutInnerRule",
-    "caseHash" : "34a71f214486991d764afd958bcf063f2f12b5c378e2709c67c12b0ce34c0154",
+    "caseHash" : "bca06d6662a015adb1c5d90fd6e08c365c98313c16d4ce9b7f726be4ce8e0d21",
     "status" : "passed",
     "reason" : "Observed 2 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 2,
-    "completedAt" : "2026-10-31T09:30:02.871670056Z"
+    "completedAt" : "2026-10-31T12:26:07.152610024Z"
   }, {
     "caseId" : "StarRocks.JoinLeftAsscomRule",
-    "caseHash" : "2b7b206c506af58ea937f3bdca462e026083d004eaf54011c49e412035a6ed74",
+    "caseHash" : "1215b5042a39273599b6d7a3c161e3210f68b0844b1f2b5344beafb71edde262",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:03.188227063Z"
+    "completedAt" : "2026-10-31T12:26:07.390353411Z"
   }, {
     "caseId" : "StarRocks.MergeLimitDirectRule",
-    "caseHash" : "65f8ba2474368e10a279862617ed0202f2114d32fe3e907fec336a78a2e56418",
+    "caseHash" : "87cf347341ca14e150c2669d4b3e2f18881abbad3c6c29c601914375f6f8c952",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:10.341416605Z"
+    "completedAt" : "2026-10-31T12:26:10.738609932Z"
   }, {
     "caseId" : "StarRocks.MergeLimitWithLimitRule",
-    "caseHash" : "1ff7ca373d9fc6ae2421842761583959b1e3e8fb3c2122b904d3a11c164fa25c",
+    "caseHash" : "24f539c78bf3b46705691194a7255f04793ced8d21a4a9d39de6fb8b7e6b2244",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:10.705501837Z"
+    "completedAt" : "2026-10-31T12:26:11.201561107Z"
   }, {
     "caseId" : "StarRocks.MergeLimitWithSortRule",
-    "caseHash" : "9a465a5f43e178d32798537d8afbc18c259969e26ee32f797b109321f7448b29",
+    "caseHash" : "46fbcfa82622c154f3655ec472da8d7900a028bcbcfcee4222c0cbdf733cda61",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:17.678675880Z"
+    "completedAt" : "2026-10-31T12:26:14.199300526Z"
   }, {
     "caseId" : "StarRocks.MergeProjectWithChildRule",
-    "caseHash" : "8d1f0a01fd3f33d87350abf2066e1b67254d6abf02859dbc4175413a2e88caec",
+    "caseHash" : "e1e3a6e99eefd7208fca7962daf1aa62d8f24802118b5d935f84160fe0dba679",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:17.586376101Z"
+    "completedAt" : "2026-10-31T12:26:14.586724324Z"
   }, {
     "caseId" : "StarRocks.MergeTwoFiltersRule",
-    "caseHash" : "d38dc6a1a8b37c0026d5af5b30766d2b6b044940400ddafa117993a7c991d6e3",
+    "caseHash" : "b621d99d7de757ec7434437c6578a6e38b0e4221cbf85924aab34213b59f9514",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:25.585080423Z"
+    "completedAt" : "2026-10-31T12:26:18.388043524Z"
   }, {
     "caseId" : "StarRocks.MergeTwoProjectRule",
-    "caseHash" : "f4031d9e9f79e09b297dc2422b82384eec84b4c8f67ea553ca6ac1831f15693c",
+    "caseHash" : "5201b679ef28e4d652fce82aef4d6b1349e8b9244f5e2e8baf77ae38115257e2",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:25.901215809Z"
+    "completedAt" : "2026-10-31T12:26:18.675186649Z"
   }, {
     "caseId" : "StarRocks.OuterJoinEliminationRule",
-    "caseHash" : "3205bf98c19e9f92e3b72477e1855802678c9ef3d32e5f5ae87ce2b4e2019cff",
+    "caseHash" : "4ee9a26ccfcad226246ee4e4f0c39e014ba25a856e57449be39fcd6f47208209",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:33.281986861Z"
+    "completedAt" : "2026-10-31T12:26:22.048144389Z"
   }, {
     "caseId" : "StarRocks.PartitionPruneRule",
-    "caseHash" : "981ab9ee44b22be299c3d8b22f6e51da77df2f891cbeca48a1431760c66ef14e",
+    "caseHash" : "418972bc9062ff75a57a3d59d9396ee370af48cbfe202870c1ca292c60a03e54",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:33.437477029Z"
+    "completedAt" : "2026-10-31T12:26:22.586993726Z"
   }, {
     "caseId" : "StarRocks.PruneCTEProduceRule",
-    "caseHash" : "89c15d4288edd5eb2ee79bea59d0b8fb2acd8caf37e960979f4ab464a5fc53bb",
+    "caseHash" : "5229eea43a83ad958d184626d0363f99414486720b57ee896796fce43b25293f",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:40.697765716Z"
+    "completedAt" : "2026-10-31T12:26:26.740826170Z"
   }, {
     "caseId" : "StarRocks.PruneEmptyDirectRule",
-    "caseHash" : "35ba01412bb9d22ec7d6f6e060db99166f57184c5b967ebadcc564610f1c70e6",
+    "caseHash" : "bb0f72ca1e3f322590ba81049d8a1ea78934df6fc347dfa3efd56f40b543dc44",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:40.527670743Z"
+    "completedAt" : "2026-10-31T12:26:27.205130730Z"
   }, {
     "caseId" : "StarRocks.PruneEmptyExceptRule",
-    "caseHash" : "8cc34db0ad9562b141f98b7f5dc418756378f9c495af71e46fd5b90a5919536e",
+    "caseHash" : "cc3ba65d70afa9b42023d46a73fc6c6134610c1f320e996fc027fbaed2c9fa6b",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:47.553957290Z"
+    "completedAt" : "2026-10-31T12:26:31.085669953Z"
   }, {
     "caseId" : "StarRocks.PruneEmptyIntersectRule",
-    "caseHash" : "3e97a924030d27408473170c5ace6b96119ab2e779060ab4ba7c36b32f51dc4d",
+    "caseHash" : "6f3b19b9b8d06792e5605a2133d6f11b8d77e00e08b3a94eaf59b7b7dfa0f549",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:47.921923513Z"
+    "completedAt" : "2026-10-31T12:26:31.598463051Z"
   }, {
     "caseId" : "StarRocks.PruneEmptyJoinRule",
-    "caseHash" : "c076ce806a982e06058611fb339fdf0f067fdae0a373bdcb90fff39552c853bf",
+    "caseHash" : "fb17374550e0dfe2266a9e38d6edfb7f954c7fccc9f567809b7a87786a06e25e",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:57.513064881Z"
+    "completedAt" : "2026-10-31T12:26:35.355964342Z"
   }, {
     "caseId" : "StarRocks.PruneEmptyUnionRule",
-    "caseHash" : "d144c86af274426d2b825376f70cf2c00252b31193202fbb159f8b98ee5b8b54",
+    "caseHash" : "9761007c0dd3d289bf624c8391773fd2e441246fad8be4912b206aaba805dfad",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:58.108184872Z"
+    "completedAt" : "2026-10-31T12:26:35.939889340Z"
   }, {
     "caseId" : "StarRocks.PruneGroupByKeysRule",
-    "caseHash" : "ffe540a128486f2edc0a9960965bd078a9bd8b2a0e2f043338a76c481f19c450",
+    "caseHash" : "7e33c7adf32e3ead5c8ddb6070aa56873f4ca77ef06bb34b52e710924958d8e6",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:05.174750656Z"
+    "completedAt" : "2026-10-31T12:26:39.697214688Z"
   }, {
     "caseId" : "StarRocks.PruneProjectColumnsRule",
-    "caseHash" : "5720d9f3a79e3277e6fc8eff185b0f61467ce01d68b28fd3f48bbf2de1e8ff8b",
+    "caseHash" : "1b625f0a909263e98278f451311da0133ccec7db7bc58cf308af77d97d6e6a65",
     "status" : "passed",
     "reason" : "Observed 2 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 2,
-    "completedAt" : "2026-10-31T09:31:05.651090353Z"
+    "completedAt" : "2026-10-31T12:26:40.206403351Z"
   }, {
     "caseId" : "StarRocks.PruneProjectEmptyRule",
-    "caseHash" : "b0eeffa6db50d8f80f08bf40e1aaa175ec1cd90e991ef0e38e3d7e6ba604d973",
+    "caseHash" : "74f88135378ce835c3a2a266a80e7c1f55d188db3436e8ca815cb7f95a31ea9c",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:13.548060532Z"
+    "completedAt" : "2026-10-31T12:26:43.234608432Z"
   }, {
     "caseId" : "StarRocks.PruneProjectRule",
-    "caseHash" : "f990d5bf47fc9e4b3953bfbee107c2a953682f0db729c3430a64357d5f7dda46",
+    "caseHash" : "6feedca3dbe362c127763e8b925d41fc6350656fa93e2135145c36e8c872c80b",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:13.829675749Z"
+    "completedAt" : "2026-10-31T12:26:44.194925562Z"
   }, {
     "caseId" : "StarRocks.PruneScanColumnRule",
-    "caseHash" : "7e4791fd00983c53fafda39115935165344a61766fce902c10d05b884101dc0b",
+    "caseHash" : "b976346cf95c51fda298f70fcd666738971a8c7b032ac664081a3e37086d2831",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:20.739447773Z"
+    "completedAt" : "2026-10-31T12:26:47.977801504Z"
   }, {
     "caseId" : "StarRocks.PruneTrueFilterRule",
-    "caseHash" : "28d665cf0a0c78c5f326c1b7d58139408a9b42f464829a72281bf18eb28d48b3",
+    "caseHash" : "a7087ee86cc5bc05dd3a63766b57a7ef42259047b57339ca6d7e26e148d68062",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:21.243518702Z"
+    "completedAt" : "2026-10-31T12:26:49.165672592Z"
   }, {
     "caseId" : "StarRocks.PushDownApplyLeftProjectRule",
-    "caseHash" : "7cb08213049515a6bdc4aff80c8ac09f75da689483734c9301d72c22755bc04f",
+    "caseHash" : "96bbd29698ae53c43bcadd967cc0345023449922ebbbb0a75587ba715e70bd61",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:29.036310058Z"
+    "completedAt" : "2026-10-31T12:26:52.972800334Z"
   }, {
     "caseId" : "StarRocks.PushDownApplyProjectRule",
-    "caseHash" : "d8b599385949af8df47a1c74ed16e455d46702de8e3b0c9d100abf9c9ce00055",
+    "caseHash" : "81a4ede9732606304501b59c31a487dda235e2c4376056f6eb05774818f5c0b4",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:29.606409010Z"
+    "completedAt" : "2026-10-31T12:26:54.035744139Z"
   }, {
     "caseId" : "StarRocks.PushDownJoinOnClauseRule",
-    "caseHash" : "d3563eafba503d06b2941b6e734fa5332cf6865357442965aa7040d84a2fa3b8",
+    "caseHash" : "c3bae33543d53aba996d47b2f946ff4de8d88968e06773ce4004a95a2cd23778",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:37.172284719Z"
+    "completedAt" : "2026-10-31T12:26:57.338348842Z"
   }, {
     "caseId" : "StarRocks.PushDownJoinOnExpressionToChildProject",
-    "caseHash" : "303f4515318121778af4ab4a46226eb0482e658790d450903328722561436d95",
+    "caseHash" : "8e72ad2a940e5290638cd71bc374dd0154f756d9fe0655ca7c718b8fee40e6c2",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:37.595489712Z"
+    "completedAt" : "2026-10-31T12:26:58.223389863Z"
   }, {
     "caseId" : "StarRocks.PushDownLimitDirectRule",
-    "caseHash" : "7ced5bd160f0a4857e245701d25a1d8cfe3bead8bbadf8f165d616609e067098",
+    "caseHash" : "b29c5190afc476e50e623a09633ef6da340a483fb31438f6e2d975255f572c89",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:44.437950167Z"
+    "completedAt" : "2026-10-31T12:27:01.329377834Z"
   }, {
     "caseId" : "StarRocks.PushDownLimitJoinRule",
-    "caseHash" : "722b4430f4d37066beb2886cf65be6e267642dadc70417c53b303dcf7a9c7b31",
+    "caseHash" : "c12d2c242cbdf57414f3754584be09051ba70d4bab3b7bf50e22fca147bcd6af",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:45.195560706Z"
+    "completedAt" : "2026-10-31T12:27:02.161522399Z"
   }, {
     "caseId" : "StarRocks.PushDownLimitUnionRule",
-    "caseHash" : "0b494c3ba01e90fbca5b599e16bd15dc59c31622b9dd56a2b25427ed35da0011",
+    "caseHash" : "16c22f35df5a6086f9a7ef2e453e8da938fa328e372c9bcd44175316845ce9b8",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:50.944811074Z"
+    "completedAt" : "2026-10-31T12:27:05.722237248Z"
   }, {
     "caseId" : "StarRocks.PushDownPredicateAggRule",
-    "caseHash" : "73e95deef30ca5d43b892c2e68e16e3d0d7bca7438a7f962626c35c1e531a35e",
+    "caseHash" : "656c8aea3f47c0fae8d043089c014b2778524915d73c7929264833568b9d9376",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:52.030579407Z"
+    "completedAt" : "2026-10-31T12:27:06.402202519Z"
   }, {
     "caseId" : "StarRocks.PushDownPredicateExceptRule",
-    "caseHash" : "df22f4ca3e852375d3f671c006d9afc0d4ce3bb98c4d09836ee843711a784189",
+    "caseHash" : "e557f99de31d3f7a0534ecbea8843ca7579e61e60ba36a6c2f46e9c1cda84c26",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:59.839241175Z"
+    "completedAt" : "2026-10-31T12:27:09.238283063Z"
   }, {
     "caseId" : "StarRocks.PushDownPredicateIntersectRule",
-    "caseHash" : "4b1eac40aa05e28917bb95def86c16a981ec33678d9bf77fef277a6e8041a042",
+    "caseHash" : "a67a5f2516e0dc14ad88f3ec74af21dcef46c1b055b4bfee727b4046c8ff88b6",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:01.390170683Z"
+    "completedAt" : "2026-10-31T12:27:10.113059178Z"
   }, {
     "caseId" : "StarRocks.PushDownPredicateJoinRule",
-    "caseHash" : "c615c0dd26ceb6acd0ccdb302df13490b8b3403630c07125ae816f6b80be4668",
+    "caseHash" : "2c77aa53cd3b3e7d3965475408cb842dba6644f5892723149738348ff21a7549",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:08.663183098Z"
+    "completedAt" : "2026-10-31T12:27:13.333530900Z"
   }, {
     "caseId" : "StarRocks.PushDownPredicateProjectRule",
-    "caseHash" : "59d13da250c0f17ac77f9af9ad0b39debe0063350f56bbc1cc2050d57562249a",
+    "caseHash" : "0135dd827c90c777cb63168a56a692f21b06d934714bdacc6ae6d309e17fb82f",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:09.596511621Z"
+    "completedAt" : "2026-10-31T12:27:14.403609141Z"
   }, {
     "caseId" : "StarRocks.PushDownPredicateScanRule",
-    "caseHash" : "36727c7bec4cc2d3aaa03f995b5af1699003658e6e2c4c1046e13b3c6add46fd",
+    "caseHash" : "37c3faa892b3e627aff1d8bb271250499645172257092a0521c4fa7e36d61d0c",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:15.975289358Z"
+    "completedAt" : "2026-10-31T12:27:17.448771729Z"
   }, {
     "caseId" : "StarRocks.PushDownPredicateUnionRule",
-    "caseHash" : "e88a33baf87110bb0e629d8bcdd6d176067d729a28b99678aba15e35bf7faa63",
+    "caseHash" : "5a0fc628e99ac521fdf307761eaed591404e6c6e77278c66c121b8f2f16fc3f5",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:16.836507885Z"
+    "completedAt" : "2026-10-31T12:27:18.091739819Z"
   }, {
     "caseId" : "StarRocks.QuantifiedApply2JoinRule",
-    "caseHash" : "115c10e6c0ba17d506471a3cd301f74c631d5d0be2d81033a5371e3f41ab2e55",
+    "caseHash" : "a3f9fe2994c6cfc7e97d7e5fa850f5b4c1c76f9759688140bd77d600a374117c",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:24.228729262Z"
+    "completedAt" : "2026-10-31T12:27:21.362196486Z"
   }, {
     "caseId" : "StarRocks.ReorderIntersectRule",
-    "caseHash" : "e10b10797cf7f4fe3722d65bb9ce14654fed6320cd8eb3aac714b19692d6d210",
+    "caseHash" : "ccc02ed2395561219a7e8cc8010173c0bd6bdf849aae792b3eb81ebb70cd99fe",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:24.842489387Z"
+    "completedAt" : "2026-10-31T12:27:21.952832061Z"
   }, {
     "caseId" : "StarRocks.RewriteCountIfFunction",
-    "caseHash" : "a47bc7510b366261489aa8c95a88c828a2d34c257dce9c6f8c22a530a5a22f55",
+    "caseHash" : "2e979856447044b9ba6d2b3097a1ea2b7a00c9424204bd5387dd72d46b3719aa",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:32.376832498Z"
+    "completedAt" : "2026-10-31T12:27:25.705260116Z"
   }, {
     "caseId" : "StarRocks.RewriteDuplicateAggregateFnRule",
-    "caseHash" : "7df568fc6d20b6dc64a6775e2c031c5b2d6a61e025a79535848e17675c0bf3cb",
+    "caseHash" : "4c8c6acf8b8332a50e8d07ae48840fde0c77bb067abb4ecadd4158d11a1e5dda",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:33.062498055Z"
+    "completedAt" : "2026-10-31T12:27:25.945996343Z"
   }, {
     "caseId" : "StarRocks.RewriteGroupingSetsByCTERule",
-    "caseHash" : "f5d2eb20494d19db1607e3c2f823cbe4ab1491a477d7403deeca099c2dce6a84",
+    "caseHash" : "ec5d0184be60f98a3a72399e4de5019e8ed8a0d78c4280913991cbe75aeeb7e6",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:40.750409727Z"
+    "completedAt" : "2026-10-31T12:27:29.416289534Z"
   }, {
     "caseId" : "StarRocks.RewriteMultiDistinctRule",
-    "caseHash" : "e9a82de17636b3e890444c3b37821e242b1746f6f7c793ec6714667c8799e700",
+    "caseHash" : "e287bb738f07de7d16d93064fc084b0acba0e3964ef9e6e1b648cdb7ff3d49c1",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:41.112800597Z"
+    "completedAt" : "2026-10-31T12:27:29.683000064Z"
   }, {
     "caseId" : "StarRocks.RewriteSimpleAggToMetaScanRule",
-    "caseHash" : "c2ce5c21d7bc58de8f823eb1d4bcf16a1defd884de463e27eba226d2dab834eb",
+    "caseHash" : "6e3a41dd86f42eb308eb002936178f1014737c9f005cf1ed0b46840b8536a867",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:48.262648419Z"
+    "completedAt" : "2026-10-31T12:27:33.790537194Z"
   }, {
     "caseId" : "StarRocks.RewriteSumByAssociativeRule",
-    "caseHash" : "363c3bd0c91aa7b73c79a246d6d6519d177082fa02f883e67f92f5b90ab413c6",
+    "caseHash" : "2dbe92353501bbd7a0bff1f8abc51c1e6966ae15ea285fd7c9188296ce82237f",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:49.463205632Z"
+    "completedAt" : "2026-10-31T12:27:34.205297671Z"
   }, {
     "caseId" : "StarRocks.ScalarApply2JoinRule",
-    "caseHash" : "5806a26bf0dced05a6908b3cf1bc53d6b5c3ba85363574e0ed05218a15ae3d52",
+    "caseHash" : "20935ce01373c81e3633f4f878cbd5526a8f403cd787e23e638a0457a3fcd1d3",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:55.755821204Z"
+    "completedAt" : "2026-10-31T12:27:37.580570862Z"
   }, {
     "caseId" : "StarRocks.SeparateProjectRule",
-    "caseHash" : "713b0476fedc20c78e11969d623692bc3bffa1f7ff3b81aff081c36efbf16026",
+    "caseHash" : "c60ec02cba7a7be33cec9d75950d5f03b24647370e2a533a3e3d2c85c0b519f7",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:56.575348685Z"
+    "completedAt" : "2026-10-31T12:27:37.765076462Z"
   }, {
     "caseId" : "StarRocks.SplitLimitRule",
-    "caseHash" : "856eab0889787afe8a0b9eeeb16af6080f32de8b80f4df535a94aff9fe624fd8",
+    "caseHash" : "a87a814ec2c4f058b3c5628e4049c5bb706bfd993bd56fc38395407df5be3a3d",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:04.209344482Z"
+    "completedAt" : "2026-10-31T12:27:41.575644631Z"
   }, {
     "caseId" : "StarRocks.SplitMultiPhaseAggRule",
-    "caseHash" : "bd83bf931964e5fd8d8f1b2b00d4fe1fcfdf43309ae54c76aa49c42744788e9a",
+    "caseHash" : "4c0159047d3a59bce3df13a340695b2cde31935882308f5b2d0b263346fd6d85",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:05.070765288Z"
+    "completedAt" : "2026-10-31T12:27:41.752046498Z"
   }, {
     "caseId" : "StarRocks.SplitTopNRule",
-    "caseHash" : "888eed284b7f14e98941d468df522d7a5b336b36110005c3546b1e8c0310ce06",
+    "caseHash" : "61fcbbf3d868e03571ba1ea6a4f19283349dd93824df43e19bc5f2244dc9c461",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:11.649549901Z"
+    "completedAt" : "2026-10-31T12:27:45.592711779Z"
   }, {
     "caseId" : "StarRocks.SplitTwoPhaseAggRule",
-    "caseHash" : "ddebb63ff960f7adedf5c103615b04b8921043b80cafe500f88cc25dc94abee8",
+    "caseHash" : "ae9ac54445cbb67f8e87fc2c9415e703b7b5795691c0533ce89c1003c9d15c69",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:12.534106400Z"
+    "completedAt" : "2026-10-31T12:27:45.715303956Z"
   }, {
     "caseId" : "StarRocks.UnionToValuesRule",
-    "caseHash" : "98d597aa9690aad8f4f939c736988e7e9a2f8b2c7cb9c221f23419fcc1a05f8a",
+    "caseHash" : "3e86349fe34c876e3e4b63d8ca01d66ebc1f5078fd50c0f21047b653c721fb8b",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:18.689063108Z"
+    "completedAt" : "2026-10-31T12:27:49.582194236Z"
   }, {
     "caseId" : "StarRocks.PushDownSubfieldRule",
-    "caseHash" : "d5ed686716cc86a1eb585913521a9b6217a49705e8d1f0d4a6cd753c1664e438",
+    "caseHash" : "554f98674d37fe1c1aa6515313bca892718f71fe49348bc14357b446373ed30a",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:20.233964163Z"
+    "completedAt" : "2026-10-31T12:27:50.007764402Z"
   }, {
     "caseId" : "StarRocks.ArithmeticCommutativeRule",
-    "caseHash" : "44575201ed2fbaad3751f16744ab42a792671188b7ab7f95bdc2c31fa03e8c44",
+    "caseHash" : "74e32a8ce5bc5c9c92938a1dc768cd9900092ecdfd375bde443c8e6fe9098471",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:25.673479934Z"
+    "completedAt" : "2026-10-31T12:27:55.340556539Z"
   }, {
     "caseId" : "StarRocks.ConvertToEqualForNullRule",
-    "caseHash" : "d73474a6f768716cd0346fc6298f9deb66c89df28f2374641949de1560b38c99",
+    "caseHash" : "264b6a7ba3a929ffbed8870c1a6d2a87304c4844c335feb540914f6ae7e48c69",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "4.0.14",
-    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-4520a9dab5ed1b8ae9c55623ab587e1728a3d8d3ab286a526ad17550e2f95d7d",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
     "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:27.220131202Z"
+    "completedAt" : "2026-10-31T12:27:55.636177855Z"
+  }, {
+    "caseId" : "StarRocks.SplitJoinORToUnionRule",
+    "caseHash" : "4393ace0883066e90c00ac968b01ab8e3647e3d8ca2d4c3525f98a0c472e1279",
+    "status" : "passed",
+    "reason" : "Observed 1 real target-rule changes",
+    "engineVersion" : "4.0.14",
+    "buildId" : "4.0.14-7c18dd9dded1587dad24d912dcf8e777daf919f7-c51a3f92602b4066e15cb177ec4ce23b11d9f659a9548b02853c7139996a7d06",
+    "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
+    "changes" : 1,
+    "completedAt" : "2026-10-31T12:27:58.192081156Z"
   } ]
 }

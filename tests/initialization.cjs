@@ -6,6 +6,17 @@ const assert = require('node:assert/strict');
   try {
     const base = process.env.OPTILENS_TEST_URL || 'http://127.0.0.1:8080';
     const page = await browser.newPage({ viewport: { width: 1600, height: 1050 } });
+    const nativeCatalog = await (
+      await page.request.get(base + '/api/catalog?database=starrocks')
+    ).json();
+    assert.ok(
+      nativeCatalog.initialization.sessionVariables.includes('cbo_derive_range_join_predicate'),
+    );
+    assert.ok(
+      !nativeCatalog.initialization.sessionVariables.includes(
+        'enable_cbo_derive_range_join_predicate',
+      ),
+    );
     const errors = [];
     page.on('pageerror', (error) => errors.push(error.message));
     const completed = (id) => expect(page.locator(id)).toHaveText(/^Completed/, { timeout: 40000 });

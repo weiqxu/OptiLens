@@ -2,7 +2,7 @@
   "formatVersion" : 1,
   "validatorVersion" : 1,
   "database" : "calcite",
-  "adapterHash" : "52fe858a1af605f911c93067b936521850389a4129e67d82d26c2f5c0e9f2fab",
+  "adapterHash" : "5cae4811b25d2bfc3d7d825b0584727a7ec26e24396d7302f56bcba0c97962eb",
   "results" : [ {
     "caseId" : "CoreRules.PROJECT_REDUCE_EXPRESSIONS",
     "caseHash" : "dc3c0f9d217105508435ddab5ca0ef0407f19a2133a2d15f21953fb943586250",
@@ -12,7 +12,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:03.270053770Z"
+    "completedAt" : "2026-10-31T12:22:43.693252924Z"
   }, {
     "caseId" : "CoreRules.FILTER_REDUCE_EXPRESSIONS",
     "caseHash" : "1880aacb59ab0f31f9c2ee6eee24d7476e3dd50366ee68f675457b7c5f5f9c19",
@@ -22,7 +22,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:03.270053670Z"
+    "completedAt" : "2026-10-31T12:22:43.692817624Z"
   }, {
     "caseId" : "CoreRules.FILTER_INTO_JOIN",
     "caseHash" : "a2110f57e6bc4d12e92c28e30a7f52729a9878199ebc848b9cc66d8e11a426a3",
@@ -32,7 +32,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:10.354327091Z"
+    "completedAt" : "2026-10-31T12:22:45.211643993Z"
   }, {
     "caseId" : "CoreRules.FILTER_PROJECT_TRANSPOSE",
     "caseHash" : "0b1ed055c9866af9dd612cbad52ad15c9d0032520cb6e5ac84a1408afb2cfe24",
@@ -42,7 +42,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:10.550900560Z"
+    "completedAt" : "2026-10-31T12:22:45.211569993Z"
   }, {
     "caseId" : "CoreRules.PROJECT_JOIN_TRANSPOSE",
     "caseHash" : "22d07beb3997e3dbd4889e659273900101760f62a8fe2e2ebad5887f7b834fa3",
@@ -52,7 +52,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:16.936716427Z"
+    "completedAt" : "2026-10-31T12:22:46.754022160Z"
   }, {
     "caseId" : "CoreRules.PROJECT_REMOVE",
     "caseHash" : "a4a2846f528079b13098c922639c62bf6867a8c15d587377bd449044be3d3e9c",
@@ -62,7 +62,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:16.979075867Z"
+    "completedAt" : "2026-10-31T12:22:46.729389359Z"
   }, {
     "caseId" : "CoreRules.JOIN_TO_CORRELATE",
     "caseHash" : "8cf85290d0e2da59be07a5f2aa836dea1b45177ed1f223e779862c0782c22b7f",
@@ -72,7 +72,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:22.614728138Z"
+    "completedAt" : "2026-10-31T12:22:48.196641123Z"
   }, {
     "caseId" : "CoreRules.JOIN_EXTRACT_FILTER",
     "caseHash" : "1543bc6b4ed5ca7bfb54dd415a6ddf41d8b2010e7589400cfa4ff8704ed8ee5a",
@@ -82,7 +82,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:22.613186940Z"
+    "completedAt" : "2026-10-31T12:22:48.345636430Z"
   }, {
     "caseId" : "CoreRules.JOIN_CONDITION_PUSH",
     "caseHash" : "11ecd9c85ec506dfc9dc7ef446464413bef97ff85d7befc08f673d10b2273b53",
@@ -92,7 +92,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:30.033989883Z"
+    "completedAt" : "2026-10-31T12:22:49.913795898Z"
   }, {
     "caseId" : "CoreRules.JOIN_REDUCE_EXPRESSIONS",
     "caseHash" : "4628153b851970acfa01ef96caf7cb4bd4e79f33a5778b2711dd67ef4a21abff",
@@ -102,7 +102,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:30.674616227Z"
+    "completedAt" : "2026-10-31T12:22:50.140793808Z"
   }, {
     "caseId" : "CoreRules.FILTER_TO_CALC",
     "caseHash" : "40a42e8c9d087b749f1dd9c87c0f93787c81f30ba110d8b8bfa5d9311489018a",
@@ -112,7 +112,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:37.505145938Z"
+    "completedAt" : "2026-10-31T12:22:51.430948464Z"
   }, {
     "caseId" : "CoreRules.PROJECT_TO_CALC",
     "caseHash" : "2c8d52d50fc2df5b5a468bb81cc8f4e1ae0087584f4c7f188d9ccad2e543f53a",
@@ -122,7 +122,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:38.174663440Z"
+    "completedAt" : "2026-10-31T12:22:51.632651372Z"
   }, {
     "caseId" : "CoreRules.PROJECT_FILTER_TRANSPOSE",
     "caseHash" : "72cd69d2c3e279a817124673e395198c7615aecb4909ca79ece4aea128a59559",
@@ -132,7 +132,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:42.858321811Z"
+    "completedAt" : "2026-10-31T12:22:52.852753361Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_REDUCE_FUNCTIONS",
     "caseHash" : "fe0f40082ba7fc4a0ff961f04149846aeaed018fe7f524a4ec8ccb652cf139b4",
@@ -142,7 +142,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 2,
-    "completedAt" : "2026-10-31T09:29:43.756510104Z"
+    "completedAt" : "2026-10-31T12:22:53.073432179Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_EXPAND_DISTINCT_AGGREGATES",
     "caseHash" : "276c8950e9b976b7a6302879483c4c95ffe9199dc1794bd59db85188fc17d7bd",
@@ -152,7 +152,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:49.524799334Z"
+    "completedAt" : "2026-10-31T12:22:54.319522377Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_PROJECT_MERGE",
     "caseHash" : "afbee26a2c88c07725d6b08caac39dc9d0f03492e603428fa84ec893bc5f31e0",
@@ -162,7 +162,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:50.436309065Z"
+    "completedAt" : "2026-10-31T12:22:54.598248799Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_CASE_TO_FILTER",
     "caseHash" : "8340412c3bd9ae0ea5f5208a18ddba2a71a032feb9595b254eea957869b92c8c",
@@ -172,7 +172,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:56.714578313Z"
+    "completedAt" : "2026-10-31T12:22:55.766712292Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_UNION_TRANSPOSE",
     "caseHash" : "4f8b34ecbedb5e35dfbced9058327e5ec7f19561ea6cf66b858e5d82f44647a6",
@@ -182,7 +182,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:29:57.292400514Z"
+    "completedAt" : "2026-10-31T12:22:56.167796023Z"
   }, {
     "caseId" : "CoreRules.SORT_PROJECT_TRANSPOSE",
     "caseHash" : "0b4872ef57a4d9072e6891f7c7897890b5043ce751e89fb285586d9284beb0e0",
@@ -192,7 +192,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:01.798217160Z"
+    "completedAt" : "2026-10-31T12:22:57.407759221Z"
   }, {
     "caseId" : "CoreRules.UNION_TO_DISTINCT",
     "caseHash" : "b01acc40ed38a6efad844c0a96fa088f1721522c412410dfe3c9014d22789574",
@@ -202,7 +202,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:02.532521570Z"
+    "completedAt" : "2026-10-31T12:22:57.861695757Z"
   }, {
     "caseId" : "CoreRules.INTERSECT_TO_DISTINCT",
     "caseHash" : "006063fbc33fe256468ac4dee403d85ac4831d5805fd26b56076201959973724",
@@ -212,7 +212,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:06.289233625Z"
+    "completedAt" : "2026-10-31T12:22:59.176368961Z"
   }, {
     "caseId" : "CoreRules.MINUS_TO_DISTINCT",
     "caseHash" : "909f5aff2d0690e3f34c69f3860dc941fd4cb54ab980d58bdf39593eb9651b77",
@@ -222,7 +222,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:07.169503904Z"
+    "completedAt" : "2026-10-31T12:22:59.605097695Z"
   }, {
     "caseId" : "CoreRules.FILTER_VALUES_MERGE",
     "caseHash" : "677642256384ca7f11a8eff064c0369af1cc3c097a9879a5abfe310d0900e624",
@@ -232,7 +232,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:11.106324618Z"
+    "completedAt" : "2026-10-31T12:23:00.746077624Z"
   }, {
     "caseId" : "CoreRules.PROJECT_VALUES_MERGE",
     "caseHash" : "b92a44abd1bdd433730036cfee950e8e9249983d4d89dcfa61fc522b6b1af374",
@@ -242,7 +242,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:11.832784659Z"
+    "completedAt" : "2026-10-31T12:23:01.098764967Z"
   }, {
     "caseId" : "PruneEmptyRules.SORT_FETCH_ZERO_INSTANCE",
     "caseHash" : "862a4531622f9d7d36cbc8083e634ae0200daf81e897c68efdb3f29d7519596f",
@@ -252,7 +252,7 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:15.518548837Z"
+    "completedAt" : "2026-10-31T12:23:02.135986895Z"
   }, {
     "caseId" : "SingleValuesOptimizationRules.JOIN_LEFT_INSTANCE",
     "caseHash" : "ede15b72fb81699e12ec096adb70583a27b15362a530d8f7570c1a811f9a6f32",
@@ -262,1326 +262,1336 @@
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:16.239161698Z"
+    "completedAt" : "2026-10-31T12:23:02.520728042Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_ANY_PULL_UP_CONSTANTS",
-    "caseHash" : "f69293af5c2ff60222de257d9d3b33a2cb6d3be81aa81c29d392a184c63da6a4",
+    "caseHash" : "e50c069c6201bdf7e77f649a6a3f7310006c621d992fc41cafa9cf03717fa3b0",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:19.905261079Z"
+    "completedAt" : "2026-10-31T12:23:03.657498381Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_EXPAND_DISTINCT_AGGREGATES_TO_JOIN",
-    "caseHash" : "4015afebbcf41843d442f40e256cf77c9f355e9eb297aeaa302d93dfacbb7192",
+    "caseHash" : "340eecba48ae9e61b2b290036ad3327756bc993c0352035756cfbfc1b0a6ddb4",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:21.123972838Z"
+    "completedAt" : "2026-10-31T12:23:04.190688847Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_EXPAND_WITHIN_DISTINCT",
-    "caseHash" : "ac8c92e7b3dcacdfb33810d5f27ebf66fcec2d0092413834a442defba5d66b03",
+    "caseHash" : "f4e9a466c55fbf30fdabfcb900b8cacf214e7b07339a2302aa4a231f7e32ae98",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:24.414754197Z"
+    "completedAt" : "2026-10-31T12:23:06.060697177Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_FILTER_TRANSPOSE",
-    "caseHash" : "b92aade2cbffef063a7588b11bd16668dfeaad2fc894df00c538fa14ec8ac9f1",
+    "caseHash" : "40192638062e10b1bfaecee0c3308775a8f2da84a1f02bdf65dfeca1a1fd921d",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:25.908942604Z"
+    "completedAt" : "2026-10-31T12:23:06.615023045Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_JOIN_JOIN_REMOVE",
-    "caseHash" : "a7ea5866989eb9426e031b08f2057fe5c7cc83fb7a032d3c982e0c72b238dfb4",
+    "caseHash" : "ee2509c096e93802fd1491f2dff5bd4e96649bd261d5618bb5c5b62041db5e89",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:29.652234136Z"
+    "completedAt" : "2026-10-31T12:23:07.886331701Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_JOIN_REMOVE",
-    "caseHash" : "7f108baa0aebda3755fe8d6822a360767f13abdd6dd71e4423388896ff6bf209",
+    "caseHash" : "c6c5272ba1ef7add1d72a514952f5ccab9f1dcea1ec797bcda1c1342f907d348",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:31.051842593Z"
+    "completedAt" : "2026-10-31T12:23:08.457541665Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_JOIN_TRANSPOSE_EXTENDED",
-    "caseHash" : "8d70ceb874c284c5ae3f803f6f70ceb6c922f0021b9047cb5065a7e846479097",
+    "caseHash" : "daa331b0e7c0be42d569bac4ca989b8f527eb66a65017c1235f83cd04b5b384d",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:33.981433819Z"
+    "completedAt" : "2026-10-31T12:23:09.505017382Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_MERGE",
-    "caseHash" : "895485c4561e3a016cc19d9a36d28c9d0e874b0041bb42576f70a0ab2bde425d",
+    "caseHash" : "16b388876b01d5e03635a09fad4bb8b00960972d857c566cd37712a8aae58173",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:35.335161549Z"
+    "completedAt" : "2026-10-31T12:23:09.948005332Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_PROJECT_PULL_UP_CONSTANTS",
-    "caseHash" : "a73046e906d4ea55b2d58caa695eeff986398cbb9c04e74c113e6b30da5448de",
+    "caseHash" : "3390d2f25ce8a99906819f437ab30af7fa8548bf29288b8868a6fc5bacc78bc1",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:38.563462245Z"
+    "completedAt" : "2026-10-31T12:23:10.995896749Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_REMOVE",
-    "caseHash" : "817be29313d2e3bf392d8973a71844b86d01a8e4ee0f85c75ae204d8ad499f41",
+    "caseHash" : "42f88ae6ae295b9e583d4cf35111b7d60618b645d01854da99ba0567c3a49a03",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:40.015639024Z"
+    "completedAt" : "2026-10-31T12:23:11.412786496Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_UNION_AGGREGATE",
-    "caseHash" : "8c330a986dc0b5f673433f1be7fd224eb308116461ea01a0c0d6fa9e39909b07",
+    "caseHash" : "588e154446b850db11febcc6d4bf20d550dded1e1665a9242dbd82ee6e722532",
     "status" : "passed",
     "reason" : "Observed 2 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 2,
-    "completedAt" : "2026-10-31T09:30:43.377684495Z"
+    "completedAt" : "2026-10-31T12:23:12.486124316Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_UNION_AGGREGATE_FIRST",
-    "caseHash" : "91d1f8d7e7c21087ef964033c1aca9a4d47d8e2da6f25da31bcdd8f26ff9ee94",
+    "caseHash" : "6cd55d2efd8a00b57967206a59b6e501ef23fc6ab7303bb483377ff26e383c1e",
     "status" : "passed",
     "reason" : "Observed 2 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 2,
-    "completedAt" : "2026-10-31T09:30:44.779597266Z"
+    "completedAt" : "2026-10-31T12:23:12.929492166Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_UNION_AGGREGATE_SECOND",
-    "caseHash" : "1a1484663b384a878928fa9862cc391fbe6b86163ad7ad72c26b4eaeb4222b17",
+    "caseHash" : "5adf59c1af2408fc1123ce449794a41d4433182e55420f62f23ec50b1786cadb",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:47.972216775Z"
+    "completedAt" : "2026-10-31T12:23:14.053526992Z"
   }, {
     "caseId" : "CoreRules.AGGREGATE_VALUES",
-    "caseHash" : "9bdd5f1f1e652285224435fd1679fb6496effd64bcf09b9b54d6a83583e1d24a",
+    "caseHash" : "7c2cc8ffb3c00deb6089b0ab4b66958883ad5738bf1df1afbdd3b3a61d9defef",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:49.254019664Z"
+    "completedAt" : "2026-10-31T12:23:14.622419256Z"
   }, {
     "caseId" : "CoreRules.CALC_MERGE",
-    "caseHash" : "dd0a81007ca22c572ca7bee7b461c43c5f13c491d6f5ac6287c85c50203fed69",
+    "caseHash" : "ca23e49ab052e713306a80ad8cb3e7ebf1c884d90cb4dabc5f73aeb95c4f1be8",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:54.181820846Z"
+    "completedAt" : "2026-10-31T12:23:15.771980785Z"
   }, {
     "caseId" : "CoreRules.CALC_REDUCE_DECIMALS",
-    "caseHash" : "f0042f872e6f92c08619724dc92125778ca34a30aab39cacd495270be1dc9c0e",
+    "caseHash" : "55cbd533795c252b73049f5e4bb6bce20551d74623510eaeb05715cf8ed7fb57",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:54.787355094Z"
+    "completedAt" : "2026-10-31T12:23:16.187645234Z"
   }, {
     "caseId" : "CoreRules.CALC_REDUCE_EXPRESSIONS",
-    "caseHash" : "8ca6b28e68918788a4c877af974d4c710d5ab2f5b2511e533c97ac3de25597a3",
+    "caseHash" : "376d9d29cf56127d6282f7b6ea44db78dd25ed4f068c52d662b6768fa953454a",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:30:59.822587861Z"
+    "completedAt" : "2026-10-31T12:23:17.439004284Z"
   }, {
     "caseId" : "CoreRules.CALC_REMOVE",
-    "caseHash" : "9d275ae954a8f9cb034a552c900f94960afb3875edb8ef4f166df5d921e65c48",
+    "caseHash" : "a532f048d8170263e9eb576da316fc8a9fd8c821b91d89258fa111dbc966bc2c",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:00.051718849Z"
+    "completedAt" : "2026-10-31T12:23:17.727694319Z"
   }, {
     "caseId" : "CoreRules.CALC_SPLIT",
-    "caseHash" : "5a6218ca7b205e51a030df170e0ebf70f8b42b043ae1f70f279f45d3655529ca",
+    "caseHash" : "30924cba1b15f5d356d5c69468dcc3783bf4fee2519aa369a70f4eac2353481f",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:04.154056937Z"
+    "completedAt" : "2026-10-31T12:23:18.854726755Z"
   }, {
     "caseId" : "CoreRules.CALC_TO_WINDOW",
-    "caseHash" : "14742e01704579b11c6968afa832b4e8301761ea69c2d4fc5b5d82fc6d8beddd",
+    "caseHash" : "036c280738fe4cd6682123d5077f4c9c7964b1c9a8dfb56131dce6afad52b59d",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:03.957409531Z"
+    "completedAt" : "2026-10-31T12:23:19.092513884Z"
   }, {
     "caseId" : "CoreRules.FILTER_AGGREGATE_TRANSPOSE",
-    "caseHash" : "2176319b965e33feaffb2d911ff660cac62e6321448a4f0478b930b54287d31c",
+    "caseHash" : "2594998cb08958b23ff15afe594fddeb6f33ce8df4972ec89afad0fb759f3a25",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:08.869210316Z"
+    "completedAt" : "2026-10-31T12:23:20.326439332Z"
   }, {
     "caseId" : "CoreRules.FILTER_CALC_MERGE",
-    "caseHash" : "c3f233ba60995a5481b5b163425d8d0d953c7207558fbfcc74882a6718c283a9",
+    "caseHash" : "cff87f185808f84407a80ac9ef974c9d53946f14570257466008ee3367b97787",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:08.941538454Z"
+    "completedAt" : "2026-10-31T12:23:20.481564851Z"
   }, {
     "caseId" : "CoreRules.FILTER_CORRELATE",
-    "caseHash" : "af04ca0a181a35a0b2451443a115feb01086d40ca052affafbcd900b292bd627",
+    "caseHash" : "57a5add3d737d3131b132cdae37ae4bd5650289abc471a914cc316522b48a239",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:13.330093550Z"
+    "completedAt" : "2026-10-31T12:23:21.641212890Z"
   }, {
     "caseId" : "CoreRules.FILTER_INTO_JOIN_DUMB",
-    "caseHash" : "fa2324f0cac6160d0866154804722fdbaecb059e6044c09c7e4ff43a049f614f",
+    "caseHash" : "40d5c93da6bc06ab4ac2bcb9ddb940078c3c505fb14fa7985f6a86faf107ed49",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:13.758273321Z"
+    "completedAt" : "2026-10-31T12:23:21.921266924Z"
   }, {
     "caseId" : "CoreRules.FILTER_MERGE",
-    "caseHash" : "7214cf42c74d094e0e8c9b6f1ada75f0190d92fe551e1a9850c6597fad3a56bb",
+    "caseHash" : "d22ffefc27e700b61a6aa30a129badacdde9b248feabebb6bdb5c1ca78ff9bce",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:17.482420145Z"
+    "completedAt" : "2026-10-31T12:23:23.057077761Z"
   }, {
     "caseId" : "CoreRules.FILTER_MULTI_JOIN_MERGE",
-    "caseHash" : "51aa1a29d8f90fb686d9829c01919906d372182021bd11dc977ad68d6d8ae69e",
+    "caseHash" : "e8f6d21404b3d40e98c1f4476718905a7ee02e51bea89ea1586ffa7c609b7330",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:18.265889696Z"
+    "completedAt" : "2026-10-31T12:23:23.486156012Z"
   }, {
     "caseId" : "CoreRules.FILTER_SAMPLE_TRANSPOSE",
-    "caseHash" : "c626eabeecf5646267bc4abcab98aa5927789a294abebcd43b68d6c17c2e4fa9",
+    "caseHash" : "7438838d6b18e3c0999e59b8c2f67ced27539385e09253694aaf431483674848",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:21.636004086Z"
+    "completedAt" : "2026-10-31T12:23:24.624220563Z"
   }, {
     "caseId" : "CoreRules.FILTER_SET_OP_TRANSPOSE",
-    "caseHash" : "8ded660a20bc7f86a0aec8646097d484b765d03597831c2d70f82a0752e36b62",
+    "caseHash" : "27c97804ac3f52e7d29a38d25686bde3923296023af499597201e42b660ba64a",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:22.700419278Z"
+    "completedAt" : "2026-10-31T12:23:25.156609738Z"
   }, {
     "caseId" : "CoreRules.FILTER_SUB_QUERY_TO_CORRELATE",
-    "caseHash" : "8d44e00a09688d1a59cb809a45172ec8ae9f6fd9b97d0f35c23c2226cd0a2203",
+    "caseHash" : "038c81d5c2ce31fa6aaa2e2e72f714b2ed1304966abd796ec5de9c42393bf2a1",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:27.060786682Z"
+    "completedAt" : "2026-10-31T12:23:26.466456121Z"
   }, {
     "caseId" : "CoreRules.FILTER_WINDOW_TRANSPOSE",
-    "caseHash" : "bf33143713233deff23f2dffd4b4d37f85d24164184a5cac9fe106cddf817889",
+    "caseHash" : "92c2a4119bbfd2ff604ae066aa4286c0eee2c82e2606c37cd90423cce8c00b1e",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:27.437963877Z"
+    "completedAt" : "2026-10-31T12:23:26.824769071Z"
   }, {
     "caseId" : "CoreRules.HYPER_GRAPH_OPTIMIZE",
-    "caseHash" : "6fc891858d3fcdcec34e78103d4a37c7cb54dc70a6267bf72238c82faa52c03a",
+    "caseHash" : "be9da0cfc1335a10b56574c16f3cb77930b416ea82de9b74fd29e46868f82852",
     "status" : "passed",
     "reason" : "Observed 2 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 2,
-    "completedAt" : "2026-10-31T09:31:31.546921004Z"
+    "completedAt" : "2026-10-31T12:23:28.032958240Z"
   }, {
     "caseId" : "CoreRules.INTERSECT_MERGE",
-    "caseHash" : "e51457326f34aef8a1b7f4316ef03709c66aaab33442291a9a897f319a40b523",
+    "caseHash" : "bd37089f086ecc6334b463b5c8f8db40c5623b0c87bc756443972237aae13b6a",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:31.767813802Z"
+    "completedAt" : "2026-10-31T12:23:28.319989580Z"
   }, {
     "caseId" : "CoreRules.JOIN_ADD_REDUNDANT_SEMI_JOIN",
-    "caseHash" : "149885e23cdcdccc3cd46d8f523c79e11ade811cd02c807efc40c226fee1d1ca",
+    "caseHash" : "95624d9de43b1665f1d348974d0230814576da8f6daaafe974e8eb58bbdaeee3",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:35.954247696Z"
+    "completedAt" : "2026-10-31T12:23:29.424969634Z"
   }, {
     "caseId" : "CoreRules.JOIN_ASSOCIATE",
-    "caseHash" : "c0b52619c619b018506d2da2405cc40c190eb036dcbd8eadf149c93a5ba3d423",
+    "caseHash" : "d1312c7835afc9df884860e6336fc141fdd2b145d353c2aa372709cff202e20a",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:36.815612404Z"
+    "completedAt" : "2026-10-31T12:23:29.809188088Z"
   }, {
     "caseId" : "CoreRules.JOIN_COMMUTE",
-    "caseHash" : "510ba147f8b0f413c22652ddfa9f5c336031a4669f3910d53dfe3b26698c9890",
+    "caseHash" : "8dbd31492b0171a022ddfb0bdf757da33a747e979d8ae880e42ff2f4a315168b",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:40.218598039Z"
+    "completedAt" : "2026-10-31T12:23:30.838979031Z"
   }, {
     "caseId" : "CoreRules.JOIN_COMMUTE_OUTER",
-    "caseHash" : "c632c89a7e378bdb55d6518a16d3794676e4c9c695e19ef11400ef8278e4e83f",
+    "caseHash" : "33e6cc7d5d7ae638220f4bd66371f2a2d484bf183691a88bc6eb53d5aeee802e",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:41.117939100Z"
+    "completedAt" : "2026-10-31T12:23:31.273092292Z"
   }, {
     "caseId" : "CoreRules.JOIN_DERIVE_IS_NOT_NULL_FILTER_RULE",
-    "caseHash" : "090844c3984b6426283ce1893b0cdaed91377ac2dda58beb394f510435e3e4ea",
+    "caseHash" : "290d5534150280b93db1c9fd4db8517596e7a5216fafae117941dd0b401d828b",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:44.708102026Z"
+    "completedAt" : "2026-10-31T12:23:32.454834552Z"
   }, {
     "caseId" : "CoreRules.JOIN_LEFT_UNION_TRANSPOSE",
-    "caseHash" : "2994789ef739d320ae7c5dab61cf35724feb2859f8735aed749391353e19b695",
+    "caseHash" : "0d527183703149594686241272983b2fdee5224254e2570a9ed3f8fa961d8b22",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:45.726563821Z"
+    "completedAt" : "2026-10-31T12:23:32.914773011Z"
   }, {
     "caseId" : "CoreRules.JOIN_ON_UNIQUE_TO_SEMI_JOIN",
-    "caseHash" : "dec8acd1cd9da6407b6faee373c87b51a17d185b8eb00a041c04cfcb557590c5",
+    "caseHash" : "943b48e86b3e74b158ac262a12930472e33086a7e3f923f34a9309cbaa98b840",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:49.166067497Z"
+    "completedAt" : "2026-10-31T12:23:34.147470971Z"
   }, {
     "caseId" : "CoreRules.JOIN_PROJECT_BOTH_TRANSPOSE",
-    "caseHash" : "b209aeacee8617bedc9b1c7ad4eb90d3044ba90d2039fac3834c9f72fb1ba370",
+    "caseHash" : "9f86e215d0aceac2c6d4a799b179f2cd3e9aa0cfd3a156f69fbbd24f02003405",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:49.881247096Z"
+    "completedAt" : "2026-10-31T12:23:34.607351231Z"
   }, {
     "caseId" : "CoreRules.JOIN_PROJECT_BOTH_TRANSPOSE_INCLUDE_OUTER",
-    "caseHash" : "783d1f8f720f0ab68d54350b46549bc795a210530c43674ff9602789c5cc7ca0",
+    "caseHash" : "7bfa6ba6828888574c192b9cda116ef597ec22c771100ceec0087268b244e745",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:54.019856003Z"
+    "completedAt" : "2026-10-31T12:23:35.638179764Z"
   }, {
     "caseId" : "CoreRules.JOIN_PROJECT_LEFT_TRANSPOSE",
-    "caseHash" : "a2294a9bcea184a27c0a9ba5b277d5a8bc4527c41d4de3367d33d321f3f9d369",
+    "caseHash" : "56d2848cc7093d61fd7eb10de020d125056518224109557a5e7676a0fcb60e08",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:54.767006583Z"
+    "completedAt" : "2026-10-31T12:23:36.046567317Z"
   }, {
     "caseId" : "CoreRules.JOIN_PROJECT_LEFT_TRANSPOSE_INCLUDE_OUTER",
-    "caseHash" : "51998012650bd0a81269faedeb00cc7329e01e5d2e55cbfc4af131992873b051",
+    "caseHash" : "526155ab488d82f3c2c97b182e8e908d3cec9d38e44b5e067485503a9ce0c7ee",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:31:59.698636688Z"
+    "completedAt" : "2026-10-31T12:23:37.111978455Z"
   }, {
     "caseId" : "CoreRules.JOIN_PROJECT_RIGHT_TRANSPOSE",
-    "caseHash" : "75c8909c7e3f1441122174e0c76b677cbb5f782fef3a9b7c4d0739c6d60976a4",
+    "caseHash" : "e8eb1b1680cce5688bcabf37eabf821ee30a2f3d6ef422eeefe5800474e02bd4",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:00.247284541Z"
+    "completedAt" : "2026-10-31T12:23:37.518025108Z"
   }, {
     "caseId" : "CoreRules.JOIN_PROJECT_RIGHT_TRANSPOSE_INCLUDE_OUTER",
-    "caseHash" : "f81b7c410ea44bc5e34a87e7f9d9541cf226fceed807dc7b211592930c091bbd",
+    "caseHash" : "26aaf12d1d92e5e712dcf29b7de3ce64f37677ace1958130b5030c20f0e169a3",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:05.547359126Z"
+    "completedAt" : "2026-10-31T12:23:38.551674742Z"
   }, {
     "caseId" : "CoreRules.JOIN_PUSH_TRANSITIVE_PREDICATES",
-    "caseHash" : "e99d80be98002314130ae38537f68de48aa90286eb078c1af398264a2f935e57",
+    "caseHash" : "1bbc16445c3c9317b271c0bd3bd2d7f51c9b10bb352bac63200f9a528d048342",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:06.046237757Z"
+    "completedAt" : "2026-10-31T12:23:38.982813398Z"
   }, {
     "caseId" : "CoreRules.JOIN_RIGHT_UNION_TRANSPOSE",
-    "caseHash" : "2f1fe53ec41c8b6be99c753ce7275ae46f70a31f6ba124a735b428d5cfeb29d2",
+    "caseHash" : "b91a06e3a95cb76d202e4f5e586a6837e76fed7f8a6ea280bbcd3ed99d7fee3a",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:09.950523423Z"
+    "completedAt" : "2026-10-31T12:23:40.016973140Z"
   }, {
     "caseId" : "CoreRules.JOIN_SUB_QUERY_TO_CORRELATE",
-    "caseHash" : "5e69f8bc71c09ae3ae460e7203dd7637771b360e6c6ade02ba83771b83daa255",
+    "caseHash" : "bced2c8379aa8ce5a6de3863beeb7080b0cbf8ec5cdc0a00a9d8e42c2ceb6ee9",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:10.680499490Z"
+    "completedAt" : "2026-10-31T12:23:40.599664770Z"
   }, {
     "caseId" : "CoreRules.JOIN_TO_HYPER_GRAPH",
-    "caseHash" : "57bd424f9cd647baa7817c8c9b0935ed4697b8b41acdef719298062b75585f26",
+    "caseHash" : "e25e1924ef7a8c2585f9e0741674dd4dc857fac58a0684f69eefb47684b1272a",
     "status" : "passed",
     "reason" : "Observed 2 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 2,
-    "completedAt" : "2026-10-31T09:32:14.051331646Z"
+    "completedAt" : "2026-10-31T12:23:41.541485780Z"
   }, {
     "caseId" : "CoreRules.JOIN_TO_MULTI_JOIN",
-    "caseHash" : "51488abcb6a525f27fe88a714d56cde9bef333c5008d1a0016e5bc6654f628d8",
+    "caseHash" : "7a31efd4a1e7131a8d16feb85a81ed8fea80cd3887329570182adabc3afb113b",
     "status" : "passed",
     "reason" : "Observed 2 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 2,
-    "completedAt" : "2026-10-31T09:32:15.111603207Z"
+    "completedAt" : "2026-10-31T12:23:42.217814731Z"
   }, {
     "caseId" : "CoreRules.LIMIT_MERGE",
-    "caseHash" : "643d5ad165b0dcaa5b820ef78438ae30d9c149dd6d8a444941c474bc9a1ac749",
+    "caseHash" : "ef36b915a3e230f761210edd7d5ad1f8c188df6d38f896fc4905ed1afeac260e",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:18.508067358Z"
+    "completedAt" : "2026-10-31T12:23:43.163916743Z"
   }, {
     "caseId" : "CoreRules.MINUS_MERGE",
-    "caseHash" : "db27af3d909654632a0c32d2c487c6e98cf3ba7db63ac52bbd5604e2fd03b568",
+    "caseHash" : "204ad046786b173e08aa7461ab1efdc01f2a9e4289a3a17c576db36ea23c9187",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:19.796504869Z"
+    "completedAt" : "2026-10-31T12:23:43.860053098Z"
   }, {
     "caseId" : "CoreRules.MULTI_JOIN_OPTIMIZE",
-    "caseHash" : "bea0c1eb9ec50b8db1f8349307bab1cfac6519675288612be835b91fddcfc372",
+    "caseHash" : "bc8f952ed70c994aa1172c1c9e0aa29629f2a3bc63a6b72849c3bdc9cf5f78dc",
     "status" : "passed",
     "reason" : "Observed 2 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 2,
-    "completedAt" : "2026-10-31T09:32:23.693451546Z"
+    "completedAt" : "2026-10-31T12:23:44.730357492Z"
   }, {
     "caseId" : "CoreRules.MULTI_JOIN_OPTIMIZE_BUSHY",
-    "caseHash" : "69add1899a885b2fe59c7d6534f6eee1e962164652f3ddf42917ebbe3b148e88",
+    "caseHash" : "0f2ef0e6616a92edf35e8b6ab8ccb3f2bd22c734758ac329dba353e18ea34ce1",
     "status" : "passed",
     "reason" : "Observed 2 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 2,
-    "completedAt" : "2026-10-31T09:32:24.628779444Z"
+    "completedAt" : "2026-10-31T12:23:45.324299325Z"
   }, {
     "caseId" : "CoreRules.PROJECT_AGGREGATE_MERGE",
-    "caseHash" : "0d2df991c8fd4021dc95c3fee95d1c683ae0258553cd7249d04e9dfa394abfcd",
+    "caseHash" : "5e1e39ccb732028846d8a46c95fa5ae1c966f0f31ddb7ee4dfda3c8d28d84861",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:28.959906839Z"
+    "completedAt" : "2026-10-31T12:23:46.220448325Z"
   }, {
     "caseId" : "CoreRules.PROJECT_CALC_MERGE",
-    "caseHash" : "f707847660a37c712771b9a196fbbdb2e4c2c032e4f2bc53fc203f593769f159",
+    "caseHash" : "fa6b3eb7d0442740d08ec96b58fa93b05b40cfaa95689f1b47ecd0e3f23fe4b7",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:29.864127998Z"
+    "completedAt" : "2026-10-31T12:23:46.797269553Z"
   }, {
     "caseId" : "CoreRules.PROJECT_CORRELATE_TRANSPOSE",
-    "caseHash" : "d5a88505abcfc9cfa070afcb98d185b997903235179eb8c2c13dde884e5d3bcb",
+    "caseHash" : "161fd45f974f71e5ca548008ba348804002a295a7da1d3c879c08dfb7e69ae14",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:33.318366934Z"
+    "completedAt" : "2026-10-31T12:23:47.532961718Z"
   }, {
     "caseId" : "CoreRules.PROJECT_FILTER_TRANSPOSE_WHOLE_EXPRESSIONS",
-    "caseHash" : "fbf54f71f29bd8dd988aef3f9e76d8e052d345360cbc22be06ad0cdb8b4fd473",
+    "caseHash" : "95fd3fb4135c95e43f946d762d9ef1a1ce11b07ae88b928fba7611b621c767ee",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:34.370705206Z"
+    "completedAt" : "2026-10-31T12:23:48.213301937Z"
   }, {
     "caseId" : "CoreRules.PROJECT_FILTER_TRANSPOSE_WHOLE_PROJECT_EXPRESSIONS",
-    "caseHash" : "43af65e0c19ed95a64e53d6698cd64d4f11089add2e50e4de62a80a1a9a7ca10",
+    "caseHash" : "c501d0bdc9d69e8d5ace0a6421e8707df9816b0d3d0e4ffb3da3ef7e32d45770",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:38.060015274Z"
+    "completedAt" : "2026-10-31T12:23:49.054218121Z"
   }, {
     "caseId" : "CoreRules.PROJECT_FILTER_VALUES_MERGE",
-    "caseHash" : "f7832814083eaf4171807649aaf3ee04b8b9d016eafc7a13770ce85e5746ae88",
+    "caseHash" : "feb7568729d56d354d98236b6800f2c3b7b81874ffe014027289afba6344c880",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:38.877986304Z"
+    "completedAt" : "2026-10-31T12:23:49.879963303Z"
   }, {
     "caseId" : "CoreRules.PROJECT_JOIN_JOIN_REMOVE",
-    "caseHash" : "f6df062a59f44a5c47d3d76e4825f7e1caacc7595cbcf8b909a97efe7ae9781b",
+    "caseHash" : "ffa3a3cec9671ec77c5fe5ae1c031413f3e18980eaaceb403e567fd4109ac998",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:42.524508053Z"
+    "completedAt" : "2026-10-31T12:23:50.796098195Z"
   }, {
     "caseId" : "CoreRules.PROJECT_JOIN_REMOVE",
-    "caseHash" : "043d0dc68c9a459a8d5472791e96c56dfee47b2515e24a68bc5a7b1414262605",
+    "caseHash" : "d57a2f6c33e9b642ada572ac5e40091f8519d5e3e109ff13170e01c863480944",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:43.433780806Z"
+    "completedAt" : "2026-10-31T12:23:51.596399275Z"
   }, {
     "caseId" : "CoreRules.PROJECT_MERGE",
-    "caseHash" : "dbc5c81bf41632816816286534ff97506ac75e9c2697a6effbba881997cbf3d1",
+    "caseHash" : "cf105669ad1ead53c53f713fd89328e8a05ad24e52190944bcb4c68e0e1c8f97",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:47.418085203Z"
+    "completedAt" : "2026-10-31T12:23:52.437277759Z"
   }, {
     "caseId" : "CoreRules.PROJECT_MULTI_JOIN_MERGE",
-    "caseHash" : "ff18ffb5e0435828aec3ac5ec56bd99a14529252745a49eba94bfb8cf3c61a4e",
+    "caseHash" : "114e3ab84d31fadcddb2770618596d4a12556fdc9378abff3ae8a2024fa28eac",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:48.238302190Z"
+    "completedAt" : "2026-10-31T12:23:53.087638924Z"
   }, {
     "caseId" : "CoreRules.PROJECT_OVER_SUM_TO_SUM0_RULE",
-    "caseHash" : "c36c190031f8dc0c7900ba824135a544db6ee89399ebea512a5bf7adffa4a1cd",
+    "caseHash" : "2775c0d07cdc2b658a451ecd08724becb6e6f250920a09190dd6c2416fd2515f",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:51.217080333Z"
+    "completedAt" : "2026-10-31T12:23:53.753403090Z"
   }, {
     "caseId" : "CoreRules.PROJECT_SET_OP_TRANSPOSE",
-    "caseHash" : "95dca2cf5b75f91f13634abd52465d395cb2828c6647c16cc4406c93685dd522",
+    "caseHash" : "e5d7e79229428447e146cd0ff965874f5426fdb823ad9b27448278d6d5fadf7a",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:52.569742643Z"
+    "completedAt" : "2026-10-31T12:23:54.527939667Z"
   }, {
     "caseId" : "CoreRules.PROJECT_SUB_QUERY_TO_CORRELATE",
-    "caseHash" : "b4d55858782bf69be6f291162b5bbbd3ebc290dd7e5d6736c8e1069a24b91958",
+    "caseHash" : "f5e3273d41284350ec125f107e22d7e187ef98e07cc19acdc8143e0abc0310bc",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:55.422180658Z"
+    "completedAt" : "2026-10-31T12:23:55.142831829Z"
   }, {
     "caseId" : "CoreRules.PROJECT_TO_LOGICAL_PROJECT_AND_WINDOW",
-    "caseHash" : "09baf73715856996d4bbe9668d9c6467c6c306428430d85d7170b278181fe6b3",
+    "caseHash" : "1960494bb4083023c5e4e8e28a1c69cca37edcc6d3622554c39e3e2b93588aff",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:32:56.440309108Z"
+    "completedAt" : "2026-10-31T12:23:55.840745598Z"
   }, {
     "caseId" : "CoreRules.PROJECT_TO_SEMI_JOIN",
-    "caseHash" : "9d2493bf901d4b312ef9d85e2916be4bcf9670b1d19c17897474405e18b30c36",
+    "caseHash" : "adbdecff9ad8f9ab7c6546686784788767aab2404302802d8bf3ea754216740d",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:00.328996288Z"
+    "completedAt" : "2026-10-31T12:23:56.665693061Z"
   }, {
     "caseId" : "CoreRules.PROJECT_WINDOW_TRANSPOSE",
-    "caseHash" : "3e86991c54c463ee9c0ab9f9aa77a4b24a2b63243f3b3fd1f5150a6d1dd25148",
+    "caseHash" : "36d06e3c1851e93b2d70b56ed7db0ec2b236af3b4a33156f8062bbbc196f1d77",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:01.124064560Z"
+    "completedAt" : "2026-10-31T12:23:57.205665900Z"
   }, {
     "caseId" : "CoreRules.SAMPLE_TO_FILTER",
-    "caseHash" : "171372681c35a6efd2df701f4955ef18be2ba30d9f39c60050fe00deec59b97d",
+    "caseHash" : "4adeafb5a620c0e33ffaa18948f09ce3f3addd40bc99f696bbcaa09d900138e7",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:04.805891657Z"
+    "completedAt" : "2026-10-31T12:23:58.080243662Z"
   }, {
     "caseId" : "CoreRules.SEMI_JOIN_FILTER_TRANSPOSE",
-    "caseHash" : "dc21f7a4a56bbaab2fc7e8bbed423b679aa18f9f06045b1a9dd55f3163295381",
+    "caseHash" : "11c049e92b570c2129c51b3e9b3248e3894c86a14d3f57e03e25c1f1902c0f04",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:06.361455812Z"
+    "completedAt" : "2026-10-31T12:23:58.997885628Z"
   }, {
     "caseId" : "CoreRules.SEMI_JOIN_JOIN_TRANSPOSE",
-    "caseHash" : "f6ba94d8a5c819a328b65b317f29d5122fd512047c8c3b11bd36c08f2916b23d",
+    "caseHash" : "7574f445d562d1d960edae2f70cc7f640a652674738734210068d00912e3a3d8",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:09.720772849Z"
+    "completedAt" : "2026-10-31T12:24:00.050748603Z"
   }, {
     "caseId" : "CoreRules.SEMI_JOIN_PROJECT_TRANSPOSE",
-    "caseHash" : "6a85eab6e03dc0c7cfdb0afcec75ed7b4c0761f29b40d19fdbb02d72ead78f02",
+    "caseHash" : "e23c08949a360995184ff5e9fd9acaa29b87cadab51c545ab491b5c4361bb617",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:10.966952855Z"
+    "completedAt" : "2026-10-31T12:24:01.092801678Z"
   }, {
     "caseId" : "CoreRules.SEMI_JOIN_REMOVE",
-    "caseHash" : "0b06ff70b0f2ebf89f1b7cc26cf529a07fdabc31b63d9832ac971f09e758ba67",
+    "caseHash" : "aecc752dd0f2417a3467ab78de2212e54b9acc383bc2d8c68d6c9c2a68c623a5",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:13.743713949Z"
+    "completedAt" : "2026-10-31T12:24:01.691608820Z"
   }, {
     "caseId" : "CoreRules.SORT_JOIN_COPY",
-    "caseHash" : "8dda7a86a52241132557e379f7e0a4c083e093e519c72a9c3d63cb1f4ef11f51",
+    "caseHash" : "2ff2dd6b165187743edb4bc7f1ba526254a89228d6efd80952075ff4d92a2c23",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:15.193862385Z"
+    "completedAt" : "2026-10-31T12:24:02.607927786Z"
   }, {
     "caseId" : "CoreRules.SORT_JOIN_TRANSPOSE",
-    "caseHash" : "3bfa8605eb1149419e06727ebb7aee6c0ab19f50e8f210cf46fb7055398bd462",
+    "caseHash" : "b860c84f5f7b7170f606592df819d8e48469b83e1fbaee0914efe0364b8563b9",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:18.378393711Z"
+    "completedAt" : "2026-10-31T12:24:03.212973529Z"
   }, {
     "caseId" : "CoreRules.SORT_REMOVE_CONSTANT_KEYS",
-    "caseHash" : "b1c966be5bb49fcb7f4118286657c14db34351bb81b8f37a16ef2eb30e102424",
+    "caseHash" : "a897d4f90a921b2a4060066140ddf04150a5b230c072e142968c05b8e9112601",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:19.624777884Z"
+    "completedAt" : "2026-10-31T12:24:04.122077099Z"
   }, {
     "caseId" : "CoreRules.SORT_REMOVE_REDUNDANT",
-    "caseHash" : "bffa16897f74a641bc1af86edc8a47cdbb5fdaccd604ae4197172ccbadd4439c",
+    "caseHash" : "8d357c6f87a8927ea1d0ba3b4a17129f05c938806c20542dbd84828bae6b5abe",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:22.883553203Z"
+    "completedAt" : "2026-10-31T12:24:04.726962263Z"
   }, {
     "caseId" : "CoreRules.SORT_UNION_TRANSPOSE",
-    "caseHash" : "bf61471df83a817b800f4129110e25689d9250fbb2958202f5a54fc66cac89bb",
+    "caseHash" : "1c256c43ea97c134fa37711facf9259fe0ae0ea2c5395b2c5ed35f65a07a5807",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:24.052124585Z"
+    "completedAt" : "2026-10-31T12:24:05.662425662Z"
   }, {
     "caseId" : "CoreRules.SORT_UNION_TRANSPOSE_MATCH_NULL_FETCH",
-    "caseHash" : "4ab7c3d4abbe3a182d48d4619180282645355fdbdb7d9a28c6daacebf228e50f",
+    "caseHash" : "35086beaf497e760f4f81d48eca617d0294522af1ebf74278962fa06106ef918",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:26.878625302Z"
+    "completedAt" : "2026-10-31T12:24:06.251039925Z"
   }, {
     "caseId" : "CoreRules.UNION_MERGE",
-    "caseHash" : "37177a7ddbace9c3a7702b3034976dde6be69d286ba79be0afbb875d535c2aaa",
+    "caseHash" : "ddc41e4a7b3f356f5517af9269ad23f3ff17ac4c61f0f3246a4e4abc75908a0e",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:27.797551491Z"
+    "completedAt" : "2026-10-31T12:24:07.454733752Z"
   }, {
     "caseId" : "CoreRules.UNION_PULL_UP_CONSTANTS",
-    "caseHash" : "35f3acbe47a534fc07ecca521064c987b7ec9f29b932773403b087826cfbbcb1",
+    "caseHash" : "bbc58bb8cf497aa0944b87dcc98f9732a90a8aa6a974c4bee251bfaa25f067aa",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:29.459206778Z"
+    "completedAt" : "2026-10-31T12:24:08.194629431Z"
   }, {
     "caseId" : "CoreRules.UNION_TO_VALUES",
-    "caseHash" : "f8ee84c69f2e57b16e5d8285b7fa99321c772321c73259728a7eec06b1a683db",
+    "caseHash" : "695da0923b9360ab70db616f4ea41c90bdc3092324cfcd3ae8d9796d4d207f2d",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:30.402142092Z"
+    "completedAt" : "2026-10-31T12:24:09.371938955Z"
   }, {
     "caseId" : "CoreRules.WINDOW_REDUCE_EXPRESSIONS",
-    "caseHash" : "dea9b438bf46a6909b25424dee57674e6abec306e591ef191d5c1ebb4e28751a",
+    "caseHash" : "f8bd128efb61e0c9bd43cea10a0c808452ce4b51f440c7d65a8b1dc062d6ef87",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:32.315037836Z"
+    "completedAt" : "2026-10-31T12:24:10.114881734Z"
   }, {
     "caseId" : "DateRangeRules.FILTER_INSTANCE",
-    "caseHash" : "f230584b42e6b8916afde021f94177013c554c5a39d8f8221afa55c4dd17c4c5",
+    "caseHash" : "b8e305a0048255b535f2389fba2f92c1134fd23098c82dbf646c89bdfbd38898",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:32.982431085Z"
+    "completedAt" : "2026-10-31T12:24:10.961892324Z"
   }, {
     "caseId" : "PruneEmptyRules.AGGREGATE_INSTANCE",
-    "caseHash" : "499f6e6bda69da68be604d830a0434308a49d4c3b4ef8a0c1cbb2138ee06bbb7",
+    "caseHash" : "53180b050225d32fcd2c50e0f0be14ce628f979640e36f212d77a611ff618dee",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:35.196999579Z"
+    "completedAt" : "2026-10-31T12:24:11.731859905Z"
   }, {
     "caseId" : "PruneEmptyRules.CORRELATE_LEFT_INSTANCE",
-    "caseHash" : "60761673886d164f7b954a9f6efd13b0ea0b50d00bab582447fbc46986de5e5d",
+    "caseHash" : "24b0e5fcef09021158b4b1cdfde4697225fb28ba605b61263a01f524d075f7dc",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:35.951811449Z"
+    "completedAt" : "2026-10-31T12:24:12.577251890Z"
   }, {
     "caseId" : "PruneEmptyRules.CORRELATE_RIGHT_INSTANCE",
-    "caseHash" : "1586a76a4025ec209da77a04c3acbd29fd9235f1fcaf6ffab114c10fb8b11b71",
+    "caseHash" : "c3d80c8390a9b5b0932f4e4a8a6d0fababf6dcb0f53268b1c0d6a6dadf3c4dee",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:38.130239487Z"
+    "completedAt" : "2026-10-31T12:24:13.322900362Z"
   }, {
     "caseId" : "PruneEmptyRules.FILTER_INSTANCE",
-    "caseHash" : "7e75cf6b13e0bf2136cd05d83de0e84de2beed9311aca0d4ac6eadc1694a3913",
+    "caseHash" : "f470869f4d49a2580d561a2d8ae3b904ff682fe24ea96cfc098c440f8ca5142c",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:38.685570686Z"
+    "completedAt" : "2026-10-31T12:24:14.066770734Z"
   }, {
     "caseId" : "PruneEmptyRules.INTERSECT_INSTANCE",
-    "caseHash" : "daf6269090239fc438b60cd716e48900424772d8e15ac1dd994e64293cc2bef5",
+    "caseHash" : "14ac2c92825ab214b50195b38f1623a390350eac8d9e3212f74a78abd8d75632",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:40.788000685Z"
+    "completedAt" : "2026-10-31T12:24:14.973481823Z"
   }, {
     "caseId" : "PruneEmptyRules.JOIN_LEFT_INSTANCE",
-    "caseHash" : "714a2535c3ba66c9738adfb4bf9f0120e02ca46e954a595b6b1d825f077c1596",
+    "caseHash" : "5fe505cfd03acd4da6960d9b387513af895923565db8a0d53570fecbf19cd6a3",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:41.393395308Z"
+    "completedAt" : "2026-10-31T12:24:15.889487712Z"
   }, {
     "caseId" : "PruneEmptyRules.JOIN_RIGHT_INSTANCE",
-    "caseHash" : "9bc50f9cccd7047ae13a113a390b56f3c2664a802d1845aa375a06c853f30f9b",
+    "caseHash" : "c633449f4160a18d1a4cdffbdb0a119063d1b0192e0ceacbe8202067e5bae234",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:43.318249674Z"
+    "completedAt" : "2026-10-31T12:24:17.067945726Z"
   }, {
     "caseId" : "PruneEmptyRules.MINUS_INSTANCE",
-    "caseHash" : "8d25447a7a4f6136d864910f30399d867fb16cd14d667b19ac55c070fb06c136",
+    "caseHash" : "cd8372e4188f324c249978805e535daf7eeee0253f5a8a0440bcd06535e14525",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:43.897227332Z"
+    "completedAt" : "2026-10-31T12:24:18.161429432Z"
   }, {
     "caseId" : "PruneEmptyRules.PROJECT_INSTANCE",
-    "caseHash" : "f00fed7955a15a3ee3ee374fbbe7e34e4de4ca7566f090c9e710d3e444508f56",
+    "caseHash" : "4cc7503a07dccfb13586ee577b14fb4cab3a71abc4b0be70f0eb422251c928cc",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:45.900692292Z"
+    "completedAt" : "2026-10-31T12:24:19.365568449Z"
   }, {
     "caseId" : "PruneEmptyRules.SORT_INSTANCE",
-    "caseHash" : "9d5a4551b623c5aad5b5cda98fe24778e5020095a8f6fed32671a233763c638f",
+    "caseHash" : "b507b25e91eb6f83275a58c279b45b3ff1f66a9f0063069c208674f668d5ce11",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:46.679464974Z"
+    "completedAt" : "2026-10-31T12:24:20.206132842Z"
   }, {
     "caseId" : "PruneEmptyRules.UNION_INSTANCE",
-    "caseHash" : "88ad636e214c373bbe9a05b644de5fe45cf40b8fd1eca5f0d4cab912b173f165",
+    "caseHash" : "2e892d225af9fc63e2ac0f22ae4544db5d4051eca1198743464270e260f82819",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:48.504407456Z"
+    "completedAt" : "2026-10-31T12:24:21.032021968Z"
   }, {
     "caseId" : "SingleValuesOptimizationRules.JOIN_LEFT_PROJECT_INSTANCE",
-    "caseHash" : "22740db747e4262b1e73eaa407a2c663318d7b409215092e5bacee7f32a917d0",
+    "caseHash" : "40c6f17943d2900eeeaef25ad2da0cfac36c69cffbd00fd4c8e90f9de2dc65f0",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:49.161376316Z"
+    "completedAt" : "2026-10-31T12:24:21.747411177Z"
   }, {
     "caseId" : "SingleValuesOptimizationRules.JOIN_RIGHT_INSTANCE",
-    "caseHash" : "d66a08a8597694329d20b3a5d6193705bb80328f9f5afe3d9b2198c1d5e91245",
+    "caseHash" : "1173ab22d7457287d6f87f8a31c7ce165e5a4a0b4d53536ce8f52b4f093210e8",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:50.736219177Z"
+    "completedAt" : "2026-10-31T12:24:22.571079303Z"
   }, {
     "caseId" : "SingleValuesOptimizationRules.JOIN_RIGHT_PROJECT_INSTANCE",
-    "caseHash" : "60f28df0304328f9e1dab0ceb16f3ee45a538601197ca12038c0c6f61b16aa85",
+    "caseHash" : "3040e4836d00126f24367ab8ec873e8702cf862b5ab8235bead3ca435c9ba2ce",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:51.464673549Z"
+    "completedAt" : "2026-10-31T12:24:23.312543416Z"
   }, {
     "caseId" : "CoreRules.UNION_REMOVE",
-    "caseHash" : "0fe2e7713a1027c1e31358e1cd678dee71632d668d070aec1bb76831ac3308a0",
+    "caseHash" : "f6d6ecd77b554a6e91d350e0588d5eaf14dd270dc1cd1580f8f33d14dad54357",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:52.848890718Z"
+    "completedAt" : "2026-10-31T12:24:23.964182315Z"
   }, {
     "caseId" : "CoreRules.FILTER_EXPAND_IS_NOT_DISTINCT_FROM",
-    "caseHash" : "4705204984a5a61a951c4b32de97022e7531c14422a6edb08e2e4301ed16b233",
+    "caseHash" : "999187dafbaeb7d4ab5b755bbf472886289a7ab8b69625d0cd67ed2b6d78ef1d",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:53.466256291Z"
+    "completedAt" : "2026-10-31T12:24:24.952593666Z"
   }, {
     "caseId" : "CoreRules.JOIN_PUSH_EXPRESSIONS",
-    "caseHash" : "13ba29c8f86c6ad3351c279116769a9b804259decce44d22f3c575a1d8d91207",
+    "caseHash" : "82581fb35d4eb945285c29e1bcdeea6138b1a193dbab5a61538484c5975a01d3",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:54.923740643Z"
+    "completedAt" : "2026-10-31T12:24:25.782052593Z"
   }, {
     "caseId" : "CoreRules.JOIN_TO_SEMI_JOIN",
-    "caseHash" : "40094080bfd52f04d8244a407b3c3941e5083e9e4c057c6bf16598c3c5da6118",
+    "caseHash" : "598059fbd2afe54936f804e6a82a31cf8fba51196b0d920b412690c4b1956f21",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:55.544039990Z"
+    "completedAt" : "2026-10-31T12:24:26.921373266Z"
   }, {
     "caseId" : "CoreRules.MULTI_JOIN_BOTH_PROJECT",
-    "caseHash" : "4430577f3000bb9ad5e4ca0c3878ddc6eefd4168dc5ca33332f8dd57e6cb9d88",
+    "caseHash" : "987e3865e0b0657e67b51811e01a7f4f22498261dbc2bb46097e6b4f9c48c86b",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:57.175775864Z"
+    "completedAt" : "2026-10-31T12:24:27.802806901Z"
   }, {
     "caseId" : "CoreRules.MULTI_JOIN_LEFT_PROJECT",
-    "caseHash" : "13b0ba5cc4553ebd09016b93266630ac32dc72694ab17290d7681db19e271e7b",
+    "caseHash" : "a445c87d814dd1ed4babbec2163380103b16818dafa6830e4355013a314f88da",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:57.846879059Z"
+    "completedAt" : "2026-10-31T12:24:28.637742087Z"
   }, {
     "caseId" : "CoreRules.MULTI_JOIN_RIGHT_PROJECT",
-    "caseHash" : "5be18248b23aa1d6c1207b31169dfa5971cac3b349a8195865060b948f5df9a9",
+    "caseHash" : "89f3cdf8b8b497e24973e0b93037fab85c8db484719d2131e290866d94a9da62",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:33:59.431242431Z"
+    "completedAt" : "2026-10-31T12:24:29.494848962Z"
   }, {
     "caseId" : "CoreRules.EXCHANGE_REMOVE_CONSTANT_KEYS",
-    "caseHash" : "ddff798e2747c72e01cda2a31a9e368c76170151b4affb092be2a0b4bacb6c80",
+    "caseHash" : "531fdde32cd2b6f6e977cf9b6f8f9142ec19c7f0c57a45b3f5cd3fb1f9940de4",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:00.022626883Z"
+    "completedAt" : "2026-10-31T12:24:30.279696530Z"
   }, {
     "caseId" : "CoreRules.SORT_EXCHANGE_REMOVE_CONSTANT_KEYS",
-    "caseHash" : "18405c1710c9fb3a3332fcfe0a01377e0ca2e0e520edd2d0643b9af6c05ba606",
+    "caseHash" : "a5d22899f93798b38a22d128bc43b09b62a10e19948a88a8cf90f059309711f9",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:01.580385259Z"
+    "completedAt" : "2026-10-31T12:24:31.061193798Z"
   }, {
     "caseId" : "EnumerableRules.ENUMERABLE_AGGREGATE_RULE",
-    "caseHash" : "8d73fcc3feb7b73c2902b430919f35115c301f0dedd2e24e461340a68f80ec0b",
+    "caseHash" : "b6028532b7df739ae8479e589265ce2c4e80a92e9ff73781d82d8ec16b630ea1",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:02.406843290Z"
+    "completedAt" : "2026-10-31T12:24:32.071315986Z"
   }, {
     "caseId" : "EnumerableRules.ENUMERABLE_BATCH_NESTED_LOOP_JOIN_RULE",
-    "caseHash" : "12c038f8fbd9aa7cce87256d7fd9cf4dd49c1c229af181e920f1b8cfaa3df726",
+    "caseHash" : "b106de92124876078403d0fb57042dca235dc2630a5ce9a88f059d4fe42cca36",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:03.677562035Z"
+    "completedAt" : "2026-10-31T12:24:32.777526847Z"
   }, {
     "caseId" : "EnumerableRules.ENUMERABLE_FILTER_RULE",
-    "caseHash" : "889c715ad620676b2bb24349fc6118925b84d5d3b266fb1bdec6b37a691dce6f",
+    "caseHash" : "65699a2f7606182668868b29f5a93ab4f4e28107c9b557727a99d7a1d8fcc194",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:04.299747906Z"
+    "completedAt" : "2026-10-31T12:24:33.862515142Z"
   }, {
     "caseId" : "EnumerableRules.ENUMERABLE_INTERSECT_RULE",
-    "caseHash" : "9e0026dcc9c042817ff2bc33890533e2417b0bc56afcda36fc4fc9cad1a3927a",
+    "caseHash" : "82755b8f4aba74c9d6c05b0e76994ef51beba631dd57b3a25d5a4979af8156ac",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:05.520649757Z"
+    "completedAt" : "2026-10-31T12:24:34.744087819Z"
   }, {
     "caseId" : "EnumerableRules.ENUMERABLE_JOIN_RULE",
-    "caseHash" : "7f190873df2f9e31dbde8fcb2897720f1213ff2e3898c76782cde5a72d4b7d3f",
+    "caseHash" : "996368dc03cf7795c0ca8dfcbdf5059d7eea6a0c96e398e845636ac745575dad",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:06.299756526Z"
+    "completedAt" : "2026-10-31T12:24:36.005535028Z"
   }, {
     "caseId" : "EnumerableRules.ENUMERABLE_LIMIT_RULE",
-    "caseHash" : "09a6bf9ef5f00372f970fe0da169514ec847b73c8a094ac3cd635a070dcd6642",
+    "caseHash" : "40c5f4d289152c48e8b25cea8da180df8271018ab8ddcf436e8371973f6f0319",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:07.824959170Z"
+    "completedAt" : "2026-10-31T12:24:36.836811737Z"
   }, {
     "caseId" : "EnumerableRules.ENUMERABLE_LIMIT_SORT_RULE",
-    "caseHash" : "e1ade790138e945979cf73f60b63a67307f39eeb89cf825ee79b580ae127756d",
+    "caseHash" : "550867d15c0127e33959a65bd2b46b0d12586d1b07af6fb26adc7027d3106ffb",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:08.700180164Z"
+    "completedAt" : "2026-10-31T12:24:37.922235545Z"
   }, {
     "caseId" : "EnumerableRules.ENUMERABLE_MERGE_JOIN_RULE",
-    "caseHash" : "1f3f482a12989e8f648c5654b8c84adc58c3689052fe2fdfff5794d042ab3181",
+    "caseHash" : "3d41b5802b9b43aa96a6762b3aafbd8631de6ee52585fef89ffef90343b86b7e",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:10.353058196Z"
+    "completedAt" : "2026-10-31T12:24:38.628137151Z"
   }, {
     "caseId" : "EnumerableRules.ENUMERABLE_MINUS_RULE",
-    "caseHash" : "52ee54e9ebe6e6b87a4d0d52d9ff2608f2f6e7aa0d5ab9b42e93984e7d68528b",
+    "caseHash" : "39bb8a9ab429c12aa2f9d3efb3bf74feb0a7c6774d1d57a5067ae86371bc714b",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:11.277682964Z"
+    "completedAt" : "2026-10-31T12:24:39.688441559Z"
   }, {
     "caseId" : "EnumerableRules.ENUMERABLE_PROJECT_RULE",
-    "caseHash" : "5e82b9fee18a9e45ddcd79de91cea302b5cdaae04c05449064b9c71bb1a4478f",
+    "caseHash" : "231bdc430ffc0aa19b6cdbb80d84948b45311de1d39a4816a8a4b74970799f65",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:12.883047689Z"
+    "completedAt" : "2026-10-31T12:24:40.343612064Z"
   }, {
     "caseId" : "EnumerableRules.ENUMERABLE_SORTED_AGGREGATE_RULE",
-    "caseHash" : "09f7d57bc01b577eb97b54352117a77b987d4d3affae3fca90cde83afa17f2f4",
+    "caseHash" : "d637cf23574ab468dc9f07fdfe24f7804863265aa6e2196a5e6139bb93f67a63",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:13.830969662Z"
+    "completedAt" : "2026-10-31T12:24:41.457313073Z"
   }, {
     "caseId" : "EnumerableRules.ENUMERABLE_SORT_RULE",
-    "caseHash" : "ceaa7acf78589bc248734e18958519f87de5b2384157d461153329b1454ea5b4",
+    "caseHash" : "de524d6a0c98c11852304c8a3263f0cd9312e19d6e3a9552965bbccd5cab98ad",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:15.184287007Z"
+    "completedAt" : "2026-10-31T12:24:41.988714777Z"
   }, {
     "caseId" : "EnumerableRules.ENUMERABLE_UNION_RULE",
-    "caseHash" : "27912d03330c86734bff9086392fd72fc1fa47f6622892204abbdf43cc4d8c15",
+    "caseHash" : "441b598f45d7cc2d764f9ad88dc0dc1b79c9c5c2af6a98dce95b893ae534b4d2",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:16.243858085Z"
+    "completedAt" : "2026-10-31T12:24:43.450395489Z"
   }, {
     "caseId" : "EnumerableRules.ENUMERABLE_VALUES_RULE",
-    "caseHash" : "3b777f1dcfe2752b5357a1c026853a57d6520ed57d296d7e190ed034903bc133",
+    "caseHash" : "096437c428e88d54f57e72b611519c6e89dc82ecbd30b091ca664e05f9b9321b",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:17.663869689Z"
+    "completedAt" : "2026-10-31T12:24:44.106574793Z"
   }, {
     "caseId" : "Bindables.BINDABLE_AGGREGATE_RULE",
-    "caseHash" : "980cad5b83657a6b7e047968cf946d3bc6e6e099adc38da173eca881753717ed",
+    "caseHash" : "e69d7203c426de30e9ac24c92c408acd467ebb11c489a5433f327afecaafc9a9",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:18.922980393Z"
+    "completedAt" : "2026-10-31T12:24:45.721909979Z"
   }, {
     "caseId" : "Bindables.BINDABLE_FILTER_RULE",
-    "caseHash" : "1a8cd13a5ac0dc9acae79fe20442576ce7861dc1e495a52bbb97f826b3accc49",
+    "caseHash" : "af91fc458379b0cf4b77cdebbbefb9d082c9eb235cbdfccea0b8404e459445fd",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:20.142435532Z"
+    "completedAt" : "2026-10-31T12:24:46.301319574Z"
   }, {
     "caseId" : "Bindables.BINDABLE_JOIN_RULE",
-    "caseHash" : "8372c90f41a0290e903446304be6109f937a542803e4e8d86245fe4ae5a0f808",
+    "caseHash" : "4070f541c645db4188131fb5cacb6018875c044cac4fcc8d87072b9fd8a13341",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:21.855095467Z"
+    "completedAt" : "2026-10-31T12:24:47.615938962Z"
   }, {
     "caseId" : "Bindables.BINDABLE_PROJECT_RULE",
-    "caseHash" : "7bc6dca2afa0c55ac3824aaa5343afa826f7df22499030c5481cc75b2cd5af01",
+    "caseHash" : "74ad8e3dbed8dac2997947e88ac91a91aa80c91b828a47c13d2616091711221c",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:22.948408671Z"
+    "completedAt" : "2026-10-31T12:24:48.068610258Z"
   }, {
     "caseId" : "Bindables.BINDABLE_SETOP_RULE",
-    "caseHash" : "f82f0394aaf50f900232c2d007038aa9066add36edeb34b541dda046c0510800",
+    "caseHash" : "7d2539b75a27336e8cc236d2a192bd6e557f40e2fe85aa535ccca2224e7934c1",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:24.333047032Z"
+    "completedAt" : "2026-10-31T12:24:49.408275647Z"
   }, {
     "caseId" : "Bindables.BINDABLE_SET_OP_RULE",
-    "caseHash" : "4c2e9217b6993baa0ffea558719e06ee0c3bdea9786eb409f98ad144fb4f3e89",
+    "caseHash" : "c0200f6ed5a8c082d1c307955fc005685431486915e7a510a20a82b5a3562e9a",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:25.407129089Z"
+    "completedAt" : "2026-10-31T12:24:49.912034543Z"
   }, {
     "caseId" : "Bindables.BINDABLE_SORT_RULE",
-    "caseHash" : "efa210a40f202a1f8c9f3d6a9302f1e2b0601b8f9a76610b686161b7e0a96de5",
+    "caseHash" : "e41dfa30255bdda1157d0689225019691221d0c2d997b76f82d32134ee04929d",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:26.836407365Z"
+    "completedAt" : "2026-10-31T12:24:51.149425732Z"
   }, {
     "caseId" : "Bindables.BINDABLE_VALUES_RULE",
-    "caseHash" : "f1defacf20d3a7b5f05a69cbb26f844e88afad6420e67f77b98cfc2da7b67a89",
+    "caseHash" : "da1eba0e268792edd1c55f297390d848b6e923999a631b219856d927a793178d",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:27.936687857Z"
+    "completedAt" : "2026-10-31T12:24:51.804163126Z"
   }, {
     "caseId" : "Bindables.FROM_NONE_RULE",
-    "caseHash" : "d5722f44810575c4e6af1a22e8c3b77303372035781484dffaf055b04d342d0a",
+    "caseHash" : "54a891a3bf6d82dc42bc3bf6708ce2c14d04fc08875f7d4eaa3bf86189f1d0ea",
     "status" : "passed",
     "reason" : "Observed 1 real target-rule changes",
     "engineVersion" : "1.39.0",
     "buildId" : "calcite-1.39.0",
     "sourceCommit" : null,
     "changes" : 1,
-    "completedAt" : "2026-10-31T09:34:29.009677654Z"
+    "completedAt" : "2026-10-31T12:24:53.275484880Z"
+  }, {
+    "caseId" : "PruneEmptyRules.EMPTY_TABLE_INSTANCE",
+    "caseHash" : "b197f8c87be92d23ce29e09dacf584114c46ddc2e803a116b9f2c18a123217eb",
+    "status" : "passed",
+    "reason" : "Observed 1 real target-rule changes",
+    "engineVersion" : "1.39.0",
+    "buildId" : "calcite-1.39.0",
+    "sourceCommit" : null,
+    "changes" : 1,
+    "completedAt" : "2026-10-31T12:24:53.782652803Z"
   } ]
 }

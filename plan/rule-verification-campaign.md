@@ -106,7 +106,7 @@ that an optimizer lacks the capability. Different rule IDs can be aliases, rule
 families or phase-specific implementations. Compare reviewed transformation
 capabilities rather than raw rule counts.
 
-Calcite's six enabled rules without witnesses need distinct prerequisites:
+Calcite's five enabled rules without witnesses need distinct prerequisites:
 
 - `AGGREGATE_JOIN_TRANSPOSE`: a query/metadata combination that changes the
   default variant, separately from the already verified extended variant.
@@ -117,8 +117,9 @@ Calcite's six enabled rules without witnesses need distinct prerequisites:
   equivalent copy is not a transformation witness.
 - `SORT_REMOVE`: collation traits and a planner phase demonstrating redundant sort
   removal; mere absence of ordering in a fixture is insufficient.
-- `EMPTY_TABLE_INSTANCE`: explicit zero-row metadata. Schema-only tables do not
-  imply empty tables.
+`EMPTY_TABLE_INSTANCE` is now covered through explicitly declared maximum-row-count
+metadata, documented in the prerequisite follow-up. Schema-only tables still do
+not imply empty tables.
 
 Other Calcite gaps include real adapter tables for scan pushdown/physical scan,
 registered materializations/star schemas, streaming metadata, MEASURE/spatial
@@ -152,12 +153,12 @@ stage/event references to the Assistant.
 
 | Engine | Passing cases | Distinct verified rule IDs | Catalog entries | Remaining |
 | --- | ---: | ---: | ---: | --- |
-| Calcite 1.39.0 | 158 | 158 | 222 | 6 need a case; 58 need configuration/prerequisites and a case |
-| StarRocks 4.0.14 | 90 | 90 | 282 | 169 need a case; 3 need configuration; 20 are enum references |
+| Calcite 1.39.0 | 159 | 159 | 222 | 5 need a case; 58 need configuration/prerequisites and a case |
+| StarRocks 4.0.14 | 91 | 91 | 282 | 168 need a case; 3 need configuration; 20 are enum references |
 | Trafodion Lite | 20 | 19 | 66 | 47 need a case and its native prerequisites |
-| Total | 268 | 267 | 570 | 303 entries remain unverified |
+| Total | 270 | 269 | 570 | 301 entries remain unverified |
 
-This adds 42 distinct witnessed rule IDs over the initial 225. Catalog totals
+This adds 44 distinct witnessed rule IDs over the initial 225. Catalog totals
 exclude Calcite's five UI rule groups; aliases and phase-specific rules remain
 visible, so these numbers are not comparable optimizer-capability scores.
 `verification/worklist-baseline.json` preserves the starting triage and
@@ -177,7 +178,7 @@ java -cp target/optilens.jar dev.optilens.CaseVerifier \
 Inspect failures before replacing bundled `examples/reports/*.json`. Rebuild the
 application after copying reports, then export the latest worklist using the
 same runtime environment. Reports expire when cases, verifier, execution classes
-or installed engine builds change. The final campaign used 222 passing Java
+or installed engine builds change. The final campaign used 225 passing Java
 checks, 14 frontend unit checks, formatting checks and browser regression checks;
 these application checks are separate from native target-rule coverage.
 
@@ -190,3 +191,9 @@ It supplies real prerequisites for `PruneEmptyRules.EMPTY_TABLE_INSTANCE` and
 in input, Lab handoff and records. Control tests ensure setup alone performs no
 hidden rewrite. Bundled verification reports and the latest worklist are refreshed
 only after common-verifier execution on the updated adapters.
+
+The explicit-prerequisite follow-up passed all 270 cases on the final fixed build:
+159 Calcite, 91 StarRocks and 20 Trafodion cases. Three cases timed out during an
+earlier concurrent pass; all passed in the final engine-by-engine pass under the
+unchanged worker timeout and memory limits. The final reports retain actual
+executions rather than amended expectations or transplanted proof identities.

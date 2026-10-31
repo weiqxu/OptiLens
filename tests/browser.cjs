@@ -36,7 +36,8 @@ const path = require('node:path');
     await expect(page.locator('#status')).toContainText('SQL must contain 1-10000 characters');
     await page.selectOption('#examples', 'join');
     await expect(page.locator('#database')).toHaveValue('calcite');
-    assert.equal(await page.locator('#database option').count(), 2);
+    const catalog = await (await page.request.get(new URL('/api/catalog', page.url()).href)).json();
+    assert.equal(await page.locator('#database option').count(), catalog.databases.length);
     assert.ok((await page.locator('#rule-options input').count()) > 200);
     await expect(page.locator('#rule-count')).toContainText('Selected 5');
     await page.fill('#rule-search', 'PROJECT_REDUCE_EXPRESSIONS');
@@ -44,7 +45,12 @@ const path = require('node:path');
     await expect(page.locator('#rule-count')).toContainText('Selected 5');
     await page.fill('#rule-search', '');
     await page.selectOption('#rule-category', 'Enumerable physical rules');
-    await expect(page.locator('.rule-row:visible input').first()).toBeDisabled();
+    await expect(
+      page.locator('input[value="EnumerableRules.ENUMERABLE_TABLE_MODIFICATION_RULE"]'),
+    ).toBeDisabled();
+    await expect(
+      page.locator('input[value="EnumerableRules.ENUMERABLE_VALUES_RULE"]'),
+    ).toBeEnabled();
     await page.selectOption('#rule-category', '');
     await page.click('#run');
     await expect(page.locator('#status')).toHaveText(/^Completed/, { timeout: 40000 });
