@@ -9,8 +9,8 @@ import org.junit.jupiter.api.Test;
 class ExampleCasesTest {
   @Test
   void migratedCasesHaveValidInputsAndPreserveLibraryCounts() {
-    assertTrue(ExampleCases.all("calcite").size() >= 158);
-    assertEquals(90, ExampleCases.all("starrocks").size());
+    assertTrue(ExampleCases.all("calcite").size() >= 159);
+    assertEquals(91, ExampleCases.all("starrocks").size());
     assertEquals(20, ExampleCases.all("trafodion").size());
     for (String db : List.of("calcite", "starrocks", "trafodion")) {
       var ids = new HashSet<String>();

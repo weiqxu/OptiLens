@@ -167,6 +167,7 @@ public final class ExampleVerification {
               "Rules",
               "Records",
               "Input",
+              "DemoInitialization",
               "Model",
               "Engines",
               "Jobs",

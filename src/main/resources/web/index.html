@@ -95,6 +95,12 @@
         <details class="schema-details">
           <summary>Execution program and settings</summary>
           <ol id="rule-program" class="small"></ol>
+          <label for="initialization">Prerequisite initialization (JSON)</label>
+          <textarea id="initialization" rows="5" spellcheck="false">{}</textarea>
+          <p class="small muted">
+            Explicit demo metadata and allowlisted session variables, applied before plan
+            construction. They are not target-rule transformations.
+          </p>
           <label for="match-limit">Match limit per stage</label>
           <input id="match-limit" type="number" min="1" max="100" value="100" />
           <p>

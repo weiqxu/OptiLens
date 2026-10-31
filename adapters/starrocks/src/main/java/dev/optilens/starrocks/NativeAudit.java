@@ -97,7 +97,7 @@ public final class NativeAudit {
                   input.schema(),
                   program,
                   "starrocks",
-                  new Options(false, 2),
+                  new Options(false, 2, DemoInitialization.get(input)),
                   input.inputMode(),
                   input.plan(),
                   null);
@@ -213,7 +213,7 @@ public final class NativeAudit {
               input.schema(),
               program,
               "starrocks",
-              new Options(false, 2),
+              new Options(false, 2, DemoInitialization.get(input)),
               input.inputMode(),
               input.plan(),
               null);

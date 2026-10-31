@@ -166,6 +166,8 @@ function choose(rule) {
     }),
   );
   const options = example.input.options;
+  $('example-initialization-section').hidden = !options?.initialization;
+  text('example-initialization', JSON.stringify(options?.initialization || {}, null, 2));
   text(
     'example-settings',
     catalog.executionMode === 'native-search' && manual

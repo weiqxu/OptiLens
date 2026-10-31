@@ -17,7 +17,8 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test:example-verification": "node tests/example-verification.cjs",
-    "test:offline-rules": "node tests/offline-rules.cjs"
+    "test:offline-rules": "node tests/offline-rules.cjs",
+    "test:initialization": "node tests/initialization.cjs"
   },
   "devDependencies": {
     "@playwright/test": "1.51.1",

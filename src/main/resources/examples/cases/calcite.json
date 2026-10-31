@@ -9902,5 +9902,39 @@
       "minimumChanges" : 1
     },
     "choices" : [ ]
+  }, {
+    "id" : "PruneEmptyRules.EMPTY_TABLE_INSTANCE",
+    "targetRule" : "PruneEmptyRules.EMPTY_TABLE_INSTANCE",
+    "title" : "Prune a table declared empty in demo metadata",
+    "note" : "Initialization explicitly declares maximum row count zero. The initial scan is preserved; only the target rule converts it to empty Values. This is a supplied demo constraint, not a measured row-count estimate.",
+    "engineVersion" : "1.39.0",
+    "input" : {
+      "sql" : "SELECT id FROM empty_demo",
+      "schema" : [ {
+        "name" : "empty_demo",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        } ]
+      } ],
+      "rules" : [ "PruneEmptyRules.EMPTY_TABLE_INSTANCE" ],
+      "database" : "calcite",
+      "options" : {
+        "matchLimit" : 10,
+        "expandSubqueries" : false,
+        "initialization" : {
+          "tableMaxRowCounts" : {
+            "empty_demo" : 0
+          }
+        }
+      }
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
   } ]
 }

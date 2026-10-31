@@ -123,6 +123,60 @@ public final class NativeChecks {
     require(
         reordered.valid() && reordered.fields().get("project").get(0).contains("city"),
         "Validation changed manual projection field order");
+    var initialized =
+        ExampleCases.all("starrocks").stream()
+            .filter(c -> c.id().equals("StarRocks.SplitJoinORToUnionRule"))
+            .findFirst()
+            .orElseThrow()
+            .input();
+    boolean defaultOrJoin =
+        new NativeSession(initialized.schema())
+            .connection
+            .getSessionVariable()
+            .isEnabledRewriteOrToUnionAllJoin();
+    require(
+        new NativeSession(initialized)
+            .connection
+            .getSessionVariable()
+            .isEnabledRewriteOrToUnionAllJoin(),
+        "Declared OR join setting was not initialized");
+    var disabled =
+        new Request(
+            initialized.sql(),
+            initialized.schema(),
+            initialized.rules(),
+            "starrocks",
+            new Options(
+                false,
+                2,
+                new Initialization(null, Map.of("enable_rewrite_or_to_union_all_join", false))),
+            initialized.inputMode(),
+            initialized.plan(),
+            null);
+    require(
+        optimizer.optimize(disabled).stages().get(0).events().isEmpty(),
+        "The OR join rule fired despite its explicit disabled prerequisite");
+    var setupOnly =
+        new Request(
+            null,
+            initialized.schema(),
+            List.of(),
+            "starrocks",
+            initialized.options(),
+            "plan",
+            initialized.plan(),
+            null);
+    var unmodified = optimizer.optimize(setupOnly);
+    require(
+        unmodified.initial().equals(unmodified.finalPlan()) && unmodified.stages().isEmpty(),
+        "Session initialization performed a hidden optimization");
+    require(
+        new NativeSession(initialized.schema())
+                .connection
+                .getSessionVariable()
+                .isEnabledRewriteOrToUnionAllJoin()
+            == defaultOrJoin,
+        "A prerequisite leaked to another request");
     int count = 0;
     for (var example : StarRocks.examples()) {
       var evidence = optimizer.optimize(example.input());

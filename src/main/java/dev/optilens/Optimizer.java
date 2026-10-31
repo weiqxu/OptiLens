@@ -36,24 +36,7 @@ public final class Optimizer {
     for (var table : request.schema())
       schema.add(
           table.name(),
-          new AbstractTable() {
-            @Override
-            public RelDataType getRowType(RelDataTypeFactory f) {
-              var b = f.builder();
-              for (var c : table.columns()) {
-                var type = SqlTypeName.valueOf(c.type());
-                RelDataType t =
-                    type == SqlTypeName.DECIMAL
-                        ? f.createSqlType(type, 18, 2)
-                        : type == SqlTypeName.VARCHAR
-                            ? f.createSqlType(type, 255)
-                            : f.createSqlType(type);
-                b.add(
-                    c.name(), f.createTypeWithNullability(t, !Boolean.FALSE.equals(c.nullable())));
-              }
-              return b.build();
-            }
-          });
+          new SchemaTable(table, DemoInitialization.maxRowCount(request, table.name())));
     return Frameworks.newConfigBuilder()
         .defaultSchema(schema)
         .context(context())
@@ -61,6 +44,41 @@ public final class Optimizer {
         .sqlToRelConverterConfig(
             SqlToRelConverter.config().withTrimUnusedFields(false).withExpand(expand))
         .build();
+  }
+
+  private static final class SchemaTable extends AbstractTable {
+    private final Table table;
+    private final Double maxRows;
+
+    SchemaTable(Table table, Double maxRows) {
+      this.table = table;
+      this.maxRows = maxRows;
+    }
+
+    @Override
+    public <C> C unwrap(Class<C> type) {
+      if (maxRows != null
+          && type == org.apache.calcite.rel.metadata.BuiltInMetadata.MaxRowCount.Handler.class) {
+        org.apache.calcite.rel.metadata.BuiltInMetadata.MaxRowCount.Handler handler =
+            (rel, mq) -> maxRows;
+        return type.cast(handler);
+      }
+      return super.unwrap(type);
+    }
+
+    @Override
+    public RelDataType getRowType(RelDataTypeFactory f) {
+      var b = f.builder();
+      for (var c : table.columns()) {
+        var type = SqlTypeName.valueOf(c.type());
+        RelDataType t =
+            type == SqlTypeName.DECIMAL
+                ? f.createSqlType(type, 18, 2)
+                : type == SqlTypeName.VARCHAR ? f.createSqlType(type, 255) : f.createSqlType(type);
+        b.add(c.name(), f.createTypeWithNullability(t, !Boolean.FALSE.equals(c.nullable())));
+      }
+      return b.build();
+    }
   }
 
   public Run optimize(Request request) throws Exception {
@@ -280,7 +298,8 @@ public final class Optimizer {
                     + "). Individual rewrites during parsing, validation, and conversion are not traced.",
             "Rule events show local expressions; stage boundaries show complete plans. Final candidate selection and rejection reasons are not collected.",
             "Planner connection time zone: UTC. Date range rewrites use this fixed setting.",
-            "Only table schemas are declared, with no real data or statistics. Queries are not executed, and performance or cost benefits are not measured.",
+            "Only schemas and explicitly declared demo metadata are provided; no real data or measured statistics are loaded. Queries are not executed, and performance or cost benefits are not measured.",
+            DemoInitialization.describe(request),
             "Physical stages observe a search with only the selected native rule. Generated candidates may not be adopted and may contain unresolved trait converters; no complete executable physical plan is claimed."),
         PlanExport.export(current, config));
   }

@@ -58,6 +58,7 @@ public final class Input {
       require(
           r.options().matchLimit() >= 1 && r.options().matchLimit() <= 100,
           "Match limit must be between 1 and 100");
+    DemoInitialization.validate(r);
     var seen = new HashSet<String>();
     for (String id : r.rules()) {
       boolean repeatedNativeStep = "trafodion".equals(r.database()) && "plan".equals(r.inputMode());

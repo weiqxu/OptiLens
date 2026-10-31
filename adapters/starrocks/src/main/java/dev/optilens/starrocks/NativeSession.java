@@ -9,6 +9,7 @@ import com.starrocks.sql.optimizer.*;
 import com.starrocks.sql.optimizer.base.*;
 import com.starrocks.sql.optimizer.task.TaskContext;
 import com.starrocks.thrift.TStorageType;
+import dev.optilens.DemoInitialization;
 import dev.optilens.Model;
 import java.util.*;
 
@@ -20,6 +21,14 @@ final class NativeSession {
   final Map<String, OlapTable> tables = new LinkedHashMap<>();
 
   NativeSession(List<Model.Table> schema) {
+    this(schema, null);
+  }
+
+  NativeSession(Model.Request request) {
+    this(request.schema(), DemoInitialization.get(request));
+  }
+
+  private NativeSession(List<Model.Table> schema, Model.Initialization initialization) {
     FeConstants.runningUnitTest = true;
     // Unpruned schema-only scans do not establish that a real table is empty.
     FeConstants.enablePruneEmptyOutputScan = false;
@@ -28,6 +37,20 @@ final class NativeSession {
     connection.setCurrentUserIdentity(UserIdentity.ROOT);
     connection.setQueryId(UUID.randomUUID());
     connection.setDatabase("optilens");
+    if (initialization != null && initialization.sessionVariables() != null)
+      initialization
+          .sessionVariables()
+          .forEach(
+              (name, value) -> {
+                switch (name) {
+                  case "enable_rewrite_or_to_union_all_join" ->
+                      connection.getSessionVariable().setEnabledRewriteOrToUnionAllJoin(value);
+                  case "enable_cbo_derive_range_join_predicate" ->
+                      connection.getSessionVariable().setCboDeriveRangeJoinPredicate(value);
+                  default ->
+                      throw new IllegalArgumentException("Unsupported session variable: " + name);
+                }
+              });
     Database db = new Database(99000, "optilens");
     long id = 100000;
     for (var spec : schema) {

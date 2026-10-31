@@ -1002,6 +1002,11 @@ function renderProgram() {
   );
   $('lab-scope').value = state().scopeNodeId || '';
   $('lab-limit').value = state().options?.matchLimit ?? 10;
+  $('lab-initialization').textContent = JSON.stringify(
+    state().options?.initialization || {},
+    null,
+    2,
+  );
 }
 function render() {
   if (!history) return;

@@ -180,3 +180,13 @@ same runtime environment. Reports expire when cases, verifier, execution classes
 or installed engine builds change. The final campaign used 222 passing Java
 checks, 14 frontend unit checks, formatting checks and browser regression checks;
 these application checks are separate from native target-rule coverage.
+
+## Explicit prerequisite follow-up
+
+[Demo initialization](demo-initialization.md) adds per-request maximum-row-count
+metadata for Calcite and allowlisted native session variables for StarRocks.
+It supplies real prerequisites for `PruneEmptyRules.EMPTY_TABLE_INSTANCE` and
+`StarRocks.SplitJoinORToUnionRule`. Setup is displayed separately and retained
+in input, Lab handoff and records. Control tests ensure setup alone performs no
+hidden rewrite. Bundled verification reports and the latest worklist are refreshed
+only after common-verifier execution on the updated adapters.

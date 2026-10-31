@@ -23,7 +23,7 @@ final class NativeOptimizer {
 
   PlanValidation validate(Request request) {
     try {
-      var session = new NativeSession(request.schema());
+      var session = new NativeSession(request);
       var compiler = new NativePlans(session);
       var root = compiler.build(request);
       var fields = new LinkedHashMap<String, List<String>>();
@@ -52,7 +52,7 @@ final class NativeOptimizer {
   }
 
   Run optimize(Request request) {
-    var session = new NativeSession(request.schema());
+    var session = new NativeSession(request);
     var compiler = new NativePlans(session);
     var root = compiler.build(request);
     var path = new ArrayList<Integer>();
@@ -128,6 +128,7 @@ final class NativeOptimizer {
             "Rules run as a bounded, ordered experiment. This is not the complete cost-based optimizer; the first returned alternative is used.",
             "Individual rules assume native planner phases. A recorded change does not certify query-result equivalence or performance.",
             "Tables contain schema metadata only. Statistics, populated materialized views, external catalogs and storage services are not simulated.",
+            DemoInitialization.describe(request),
             "SQL parsing and logical-plan translation use StarRocks itself and may normalize expressions before the initial snapshot."),
         editable);
   }

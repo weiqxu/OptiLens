@@ -10,7 +10,15 @@ public final class Model {
 
   public record Table(String name, List<Column> columns) {}
 
-  public record Options(Boolean expandSubqueries, Integer matchLimit) {}
+  public record Initialization(
+      Map<String, Double> tableMaxRowCounts, Map<String, Boolean> sessionVariables) {}
+
+  public record Options(
+      Boolean expandSubqueries, Integer matchLimit, Initialization initialization) {
+    public Options(Boolean expandSubqueries, Integer matchLimit) {
+      this(expandSubqueries, matchLimit, null);
+    }
+  }
 
   public record Position(double x, double y) {}
 

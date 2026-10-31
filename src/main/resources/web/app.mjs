@@ -83,8 +83,15 @@ async function applyRequest(input) {
     'Loaded the SQL and schema from this record. Run again to collect new local evidence.',
   );
 }
+function initializationInput() {
+  const value = JSON.parse($('initialization').value);
+  return value && !Array.isArray(value) && typeof value === 'object' && !Object.keys(value).length
+    ? null
+    : value;
+}
 function selectRules(input) {
   ruleOrder = [...input.rules];
+  $('initialization').value = JSON.stringify(input.options?.initialization || {}, null, 2);
   $('match-limit').value = input.options?.matchLimit ?? 100;
   $('expand-subqueries').checked = input.options?.expandSubqueries !== false;
   $('database').value = input.database || 'calcite';
@@ -376,6 +383,7 @@ $('run').addEventListener('click', async () => {
     const options = {
       matchLimit: Number($('match-limit').value),
       expandSubqueries: $('expand-subqueries').checked,
+      initialization: initializationInput(),
     };
     const job = await api('/api/runs', {
       method: 'POST',
@@ -403,6 +411,7 @@ function inputChanged() {
       'Inputs changed. The previous result is still shown below. Select Run optimization to generate a new result.',
     );
 }
+$('initialization').addEventListener('input', inputChanged);
 $('match-limit').addEventListener('input', inputChanged);
 $('expand-subqueries').addEventListener('change', inputChanged);
 $('sql').addEventListener('input', inputChanged);
@@ -589,6 +598,12 @@ if (catalog)
       } catch {
         schema = $('schema').value;
       }
+      let initialization;
+      try {
+        initialization = initializationInput();
+      } catch {
+        initialization = $('initialization').value;
+      }
       const sameEngine = current?.result.input.database === catalog.database;
       return {
         page: 'query-lab',
@@ -603,6 +618,7 @@ if (catalog)
           options: {
             matchLimit: Number($('match-limit').value),
             expandSubqueries: $('expand-subqueries').checked,
+            initialization,
           },
         },
         stamp: assistantRevision,

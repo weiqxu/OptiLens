@@ -24,6 +24,7 @@ public final class Engines {
     if (database.equals("trafodion")) {
       var result = new LinkedHashMap<String, Object>(Trafodion.catalog());
       result.put("databases", databases());
+      result.put("initialization", DemoInitialization.capabilities(database));
       return result;
     }
     return Map.of(
@@ -44,7 +45,9 @@ public final class Engines {
             ? Map.of("available", true, "message", "Bundled Calcite runtime")
             : StarRocks.runtime(),
         "maxSelected",
-        Rules.MAX_SELECTED);
+        Rules.MAX_SELECTED,
+        "initialization",
+        DemoInitialization.capabilities(database));
   }
 
   public static Map<String, Object> examples(String database) {
@@ -63,11 +66,16 @@ public final class Engines {
 
   public static Map<String, Object> planCapabilities(String database) {
     validateDatabase(database);
-    if (database.equals("trafodion")) return Trafodion.capabilities();
+    if (database.equals("trafodion")) {
+      var result = new LinkedHashMap<String, Object>(Trafodion.capabilities());
+      result.put("initialization", DemoInitialization.capabilities(database));
+      return result;
+    }
     var result =
         new LinkedHashMap<String, Object>(
             database.equals("calcite") ? Plans.capabilities() : StarRocks.capabilities());
     result.put("database", database);
+    result.put("initialization", DemoInitialization.capabilities(database));
     result.put("inputModes", List.of("sql", "plan"));
     return result;
   }
