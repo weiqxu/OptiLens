@@ -81,6 +81,19 @@ public final class Rules {
       "https://github.com/apache/calcite/blob/calcite-1.39.0/core/src/main/java/";
   public static final String SCOPE =
       "The catalog covers Calcite 1.39.0 CoreRules, PruneEmptyRules, DateRangeRules, SingleValuesOptimizationRules, MeasureRules, SpatialRules, MaterializedViewRules, StreamRules, EnumerableRules, Bindables, and JdbcRules. It includes public rule constants, lists, and JDBC rule types, excluding additional adapters, custom rules, and the full set of runtime-configured variants.";
+  private static final java.util.Set<String> COMPILE_ONLY_CONVERSIONS = conversionRules();
+
+  private static java.util.Set<String> conversionRules() {
+    try (var in = Rules.class.getResourceAsStream("/calcite-conversion-rules.json")) {
+      Input.require(in != null, "Missing compile-only conversion policy");
+      var result = new java.util.HashSet<String>();
+      for (var id : Json.MAPPER.readTree(in).path("rules")) result.add(id.asText());
+      return java.util.Set.copyOf(result);
+    } catch (java.io.IOException e) {
+      throw new IllegalStateException(e);
+    }
+  }
+
   private static final List<Definition> CATALOG = catalog();
 
   private static List<Definition> catalog() {
@@ -195,13 +208,16 @@ public final class Rules {
         || id.equals("CoreRules.PROJECT_TABLE_SCAN")
         || id.equals("CoreRules.PROJECT_INTERPRETER_TABLE_SCAN"))
       unavailable = "Requires a table adapter supporting filter or projection pushdown";
+    if (COMPILE_ONLY_CONVERSIONS.contains(id)) unavailable = "";
     result.add(
         new Definition(
             new RuleCard(
                 id,
                 id,
                 rule.toString(),
-                "Triggering depends on Calcite operator matching and semantic conditions. A runnable rule may not match the current SQL.",
+                COMPILE_ONLY_CONVERSIONS.contains(id)
+                    ? "Compile-only physical conversion. Unresolved trait converters may remain; no executable plan is claimed."
+                    : "Triggering depends on Calcite operator matching and semantic conditions. A runnable rule may not match the current SQL.",
                 List.of(rule.toString()),
                 source(rule.getClass()),
                 category,

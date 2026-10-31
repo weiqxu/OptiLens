@@ -47,3 +47,13 @@ adapter. All 88 existing cases passed the common isolated-worker verifier with
 real target changes. The bundled report replaces the earlier skipped evidence;
 remaining StarRocks entries are not promoted. Runtime files stay in the local
 cache, outside version control.
+
+## Stage 3 result
+
+Added 23 native Calcite physical conversion witnesses (158 total Calcite cases),
+all passed in isolated workers. Logical stages use Hep; physical stages register
+only the selected rule in the node's owning Volcano planner. Physical candidate
+events are observable even when the planner retains the logical root. These are
+compile-only candidate proofs, not executable-plan or cost-improvement claims.
+The allowlist is explicit; conversions lacking a genuine witness remain disabled.
+The two Bindables set-op IDs are aliases, not two different transformations.

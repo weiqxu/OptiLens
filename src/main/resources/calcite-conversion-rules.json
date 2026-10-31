@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "mode": "compile-only-physical-candidates",
+  "rules": [
+    "Bindables.BINDABLE_AGGREGATE_RULE",
+    "Bindables.BINDABLE_FILTER_RULE",
+    "Bindables.BINDABLE_JOIN_RULE",
+    "Bindables.BINDABLE_PROJECT_RULE",
+    "Bindables.BINDABLE_SETOP_RULE",
+    "Bindables.BINDABLE_SET_OP_RULE",
+    "Bindables.BINDABLE_SORT_RULE",
+    "Bindables.BINDABLE_VALUES_RULE",
+    "Bindables.FROM_NONE_RULE",
+    "EnumerableRules.ENUMERABLE_AGGREGATE_RULE",
+    "EnumerableRules.ENUMERABLE_BATCH_NESTED_LOOP_JOIN_RULE",
+    "EnumerableRules.ENUMERABLE_FILTER_RULE",
+    "EnumerableRules.ENUMERABLE_INTERSECT_RULE",
+    "EnumerableRules.ENUMERABLE_JOIN_RULE",
+    "EnumerableRules.ENUMERABLE_LIMIT_RULE",
+    "EnumerableRules.ENUMERABLE_LIMIT_SORT_RULE",
+    "EnumerableRules.ENUMERABLE_MERGE_JOIN_RULE",
+    "EnumerableRules.ENUMERABLE_MINUS_RULE",
+    "EnumerableRules.ENUMERABLE_PROJECT_RULE",
+    "EnumerableRules.ENUMERABLE_SORTED_AGGREGATE_RULE",
+    "EnumerableRules.ENUMERABLE_SORT_RULE",
+    "EnumerableRules.ENUMERABLE_UNION_RULE",
+    "EnumerableRules.ENUMERABLE_VALUES_RULE"
+  ]
+}

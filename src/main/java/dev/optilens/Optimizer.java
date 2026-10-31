@@ -116,6 +116,30 @@ public final class Optimizer {
     return inputs.equals(root.getInputs()) ? root : root.copy(root.getTraitSet(), inputs);
   }
 
+  private static final class SwitchingListener implements RelOptListener {
+    RelOptListener current;
+
+    public void ruleAttempted(RuleAttemptedEvent e) {
+      if (current != null) current.ruleAttempted(e);
+    }
+
+    public void ruleProductionSucceeded(RuleProductionEvent e) {
+      if (current != null) current.ruleProductionSucceeded(e);
+    }
+
+    public void relEquivalenceFound(RelEquivalenceEvent e) {
+      if (current != null) current.relEquivalenceFound(e);
+    }
+
+    public void relDiscarded(RelDiscardedEvent e) {
+      if (current != null) current.relDiscarded(e);
+    }
+
+    public void relChosen(RelChosenEvent e) {
+      if (current != null) current.relChosen(e);
+    }
+  }
+
   private Run execute(
       Request request,
       RelNode current,
@@ -135,17 +159,35 @@ public final class Optimizer {
     Snapshot initial = Snapshots.capture(current, "full-plan");
     List<Stage> stages = new ArrayList<>();
     int[] total = {0};
+    var recorders = new IdentityHashMap<org.apache.calcite.plan.RelOptPlanner, SwitchingListener>();
     for (String ruleId : request.rules()) {
       var d = Rules.get(ruleId);
       var card = d.card();
       var before = Snapshots.capture(current, "full-plan");
       var program = new HepProgramBuilder().addMatchLimit(matchLimit);
       d.rules().forEach(program::addRuleInstance);
-      var planner = new HepPlanner(program.build(), context);
+      boolean physical =
+          card.category().equals("Enumerable physical rules")
+              || card.category().equals("Bindable physical rules");
+      org.apache.calcite.plan.RelOptPlanner planner;
+      if (physical) {
+        Input.require(
+            target.getCluster().getPlanner()
+                instanceof org.apache.calcite.plan.volcano.VolcanoPlanner,
+            "Physical conversion requires the owning Volcano planner");
+        var volcano =
+            (org.apache.calcite.plan.volcano.VolcanoPlanner) target.getCluster().getPlanner();
+        volcano.clear();
+        volcano.setNoneConventionHasInfiniteCost(false);
+        volcano.setTopDownOpt(false);
+        volcano.setRuleDescExclusionFilter(null);
+        d.rules().forEach(volcano::addRule);
+        planner = volcano;
+      } else planner = new HepPlanner(program.build(), context);
       planner.setExecutor(new RexExecutorImpl(DataContexts.EMPTY));
       List<Attempt> attempts = new ArrayList<>();
       List<Event> events = new ArrayList<>();
-      planner.addListener(
+      RelOptListener recorder =
           new RelOptListener() {
             public void ruleAttempted(RuleAttemptedEvent e) {
               if (!e.isBefore()) return;
@@ -177,6 +219,8 @@ public final class Optimizer {
                       call.getRule().toString(),
                       Snapshots.capture(call.rels[0], "local-expression"),
                       Snapshots.capture(e.getRel(), "local-expression")));
+              if (physical && events.size() >= matchLimit)
+                planner.setRuleDescExclusionFilter(java.util.regex.Pattern.compile(".*"));
             }
 
             public void relEquivalenceFound(RelEquivalenceEvent e) {}
@@ -184,7 +228,14 @@ public final class Optimizer {
             public void relDiscarded(RelDiscardedEvent e) {}
 
             public void relChosen(RelChosenEvent e) {}
-          });
+          };
+      var switching = recorders.get(planner);
+      if (switching == null) {
+        switching = new SwitchingListener();
+        recorders.put(planner, switching);
+        planner.addListener(switching);
+      }
+      switching.current = recorder;
       String scopeBefore = String.valueOf(Snapshots.unwrap(target).getId());
       RelNode previous = target;
       planner.setRoot(target);
@@ -219,7 +270,7 @@ public final class Optimizer {
         Snapshots.capture(current, "full-plan"),
         List.copyOf(stages),
         List.of(
-            "A controlled HepPlanner experiment in stages, not the default Calcite optimization pipeline. Each stage has a limit of "
+            "A controlled rule experiment in stages: HepPlanner for logical rules and the owning Volcano planner for physical conversions; not the default Calcite optimization pipeline. Each stage has a limit of "
                 + matchLimit
                 + " matches.",
             request.inputMode().equals("plan")
@@ -229,7 +280,8 @@ public final class Optimizer {
                     + "). Individual rewrites during parsing, validation, and conversion are not traced.",
             "Rule events show local expressions; stage boundaries show complete plans. Final candidate selection and rejection reasons are not collected.",
             "Planner connection time zone: UTC. Date range rewrites use this fixed setting.",
-            "Only table schemas are declared, with no real data or statistics. Queries are not executed, and performance or cost benefits are not measured."),
+            "Only table schemas are declared, with no real data or statistics. Queries are not executed, and performance or cost benefits are not measured.",
+            "Physical stages observe a search with only the selected native rule. Generated candidates may not be adopted and may contain unresolved trait converters; no complete executable physical plan is claimed."),
         PlanExport.export(current, config));
   }
 }

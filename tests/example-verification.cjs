@@ -12,11 +12,18 @@ const assert = require('node:assert/strict');
     const report = await (
       await page.request.get(base + '/api/examples/verification?database=calcite')
     ).json();
-    assert.equal(report.cases.filter((c) => c.status === 'verified').length, 135);
+    assert.equal(
+      report.cases.filter((c) => c.status === 'verified').length,
+      library.examples.length,
+    );
     await page.goto(base + '/rules?database=calcite');
-    await expect(page.locator('#catalog-status')).toContainText('135 verified examples');
+    await expect(page.locator('#catalog-status')).toContainText(
+      `${library.coverage.filter((c) => c.status === 'verified').length} verified examples`,
+    );
     await page.check('#examples-only');
-    await expect(page.locator('.rule-item:visible')).toHaveCount(135);
+    await expect(page.locator('.rule-item:visible')).toHaveCount(
+      library.coverage.filter((c) => c.status === 'verified').length,
+    );
 
     let status = 'unverified';
     await page.route('**/api/rule-examples?database=calcite', (route) =>

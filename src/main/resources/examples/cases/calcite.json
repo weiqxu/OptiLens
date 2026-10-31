@@ -8522,5 +8522,1385 @@
       "minimumChanges" : 1
     },
     "choices" : [ ]
+  }, {
+    "id" : "EnumerableRules.ENUMERABLE_AGGREGATE_RULE",
+    "targetRule" : "EnumerableRules.ENUMERABLE_AGGREGATE_RULE",
+    "title" : "ENUMERABLE_AGGREGATE_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT customer_id, SUM(amount) FROM orders GROUP BY customer_id",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "EnumerableRules.ENUMERABLE_VALUES_RULE", "EnumerableRules.ENUMERABLE_AGGREGATE_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "EnumerableRules.ENUMERABLE_BATCH_NESTED_LOOP_JOIN_RULE",
+    "targetRule" : "EnumerableRules.ENUMERABLE_BATCH_NESTED_LOOP_JOIN_RULE",
+    "title" : "ENUMERABLE_BATCH_NESTED_LOOP_JOIN_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT c.name FROM customers c JOIN orders o ON c.id = o.customer_id WHERE o.amount > 100",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "EnumerableRules.ENUMERABLE_VALUES_RULE", "EnumerableRules.ENUMERABLE_BATCH_NESTED_LOOP_JOIN_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "EnumerableRules.ENUMERABLE_FILTER_RULE",
+    "targetRule" : "EnumerableRules.ENUMERABLE_FILTER_RULE",
+    "title" : "ENUMERABLE_FILTER_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT name FROM customers WHERE id > 10 * 20",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "EnumerableRules.ENUMERABLE_VALUES_RULE", "EnumerableRules.ENUMERABLE_FILTER_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "EnumerableRules.ENUMERABLE_INTERSECT_RULE",
+    "targetRule" : "EnumerableRules.ENUMERABLE_INTERSECT_RULE",
+    "title" : "ENUMERABLE_INTERSECT_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT name FROM customers INTERSECT SELECT city FROM customers",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "EnumerableRules.ENUMERABLE_VALUES_RULE", "EnumerableRules.ENUMERABLE_INTERSECT_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "EnumerableRules.ENUMERABLE_JOIN_RULE",
+    "targetRule" : "EnumerableRules.ENUMERABLE_JOIN_RULE",
+    "title" : "ENUMERABLE_JOIN_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT c.name FROM customers c JOIN orders o ON c.id = o.customer_id WHERE o.amount > 100",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "EnumerableRules.ENUMERABLE_VALUES_RULE", "EnumerableRules.ENUMERABLE_JOIN_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "EnumerableRules.ENUMERABLE_LIMIT_RULE",
+    "targetRule" : "EnumerableRules.ENUMERABLE_LIMIT_RULE",
+    "title" : "ENUMERABLE_LIMIT_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT * FROM customers FETCH NEXT 0 ROWS ONLY",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "EnumerableRules.ENUMERABLE_VALUES_RULE", "EnumerableRules.ENUMERABLE_LIMIT_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "EnumerableRules.ENUMERABLE_LIMIT_SORT_RULE",
+    "targetRule" : "EnumerableRules.ENUMERABLE_LIMIT_SORT_RULE",
+    "title" : "ENUMERABLE_LIMIT_SORT_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT * FROM customers FETCH NEXT 0 ROWS ONLY",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "EnumerableRules.ENUMERABLE_VALUES_RULE", "EnumerableRules.ENUMERABLE_LIMIT_SORT_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "EnumerableRules.ENUMERABLE_MERGE_JOIN_RULE",
+    "targetRule" : "EnumerableRules.ENUMERABLE_MERGE_JOIN_RULE",
+    "title" : "ENUMERABLE_MERGE_JOIN_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT c.name FROM customers c JOIN orders o ON c.id = o.customer_id WHERE o.amount > 100",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "EnumerableRules.ENUMERABLE_VALUES_RULE", "EnumerableRules.ENUMERABLE_MERGE_JOIN_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "EnumerableRules.ENUMERABLE_MINUS_RULE",
+    "targetRule" : "EnumerableRules.ENUMERABLE_MINUS_RULE",
+    "title" : "ENUMERABLE_MINUS_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT name FROM customers EXCEPT SELECT city FROM customers",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "EnumerableRules.ENUMERABLE_VALUES_RULE", "EnumerableRules.ENUMERABLE_MINUS_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "EnumerableRules.ENUMERABLE_PROJECT_RULE",
+    "targetRule" : "EnumerableRules.ENUMERABLE_PROJECT_RULE",
+    "title" : "ENUMERABLE_PROJECT_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT name, 10 * 20 AS threshold FROM customers",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "EnumerableRules.ENUMERABLE_VALUES_RULE", "EnumerableRules.ENUMERABLE_PROJECT_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "EnumerableRules.ENUMERABLE_SORTED_AGGREGATE_RULE",
+    "targetRule" : "EnumerableRules.ENUMERABLE_SORTED_AGGREGATE_RULE",
+    "title" : "ENUMERABLE_SORTED_AGGREGATE_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT customer_id, AVG(amount) AS average_amount FROM orders GROUP BY customer_id",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "EnumerableRules.ENUMERABLE_VALUES_RULE", "EnumerableRules.ENUMERABLE_SORTED_AGGREGATE_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "EnumerableRules.ENUMERABLE_SORT_RULE",
+    "targetRule" : "EnumerableRules.ENUMERABLE_SORT_RULE",
+    "title" : "ENUMERABLE_SORT_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT name FROM customers ORDER BY name",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "EnumerableRules.ENUMERABLE_VALUES_RULE", "EnumerableRules.ENUMERABLE_SORT_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "EnumerableRules.ENUMERABLE_UNION_RULE",
+    "targetRule" : "EnumerableRules.ENUMERABLE_UNION_RULE",
+    "title" : "ENUMERABLE_UNION_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT customer_id, SUM(amount) FROM (SELECT customer_id, amount FROM orders UNION ALL SELECT customer_id, amount FROM orders) t GROUP BY customer_id",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "EnumerableRules.ENUMERABLE_VALUES_RULE", "EnumerableRules.ENUMERABLE_UNION_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "EnumerableRules.ENUMERABLE_VALUES_RULE",
+    "targetRule" : "EnumerableRules.ENUMERABLE_VALUES_RULE",
+    "title" : "ENUMERABLE_VALUES_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT * FROM (VALUES (1), (2), (3)) AS t(id) WHERE id > 1",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "EnumerableRules.ENUMERABLE_VALUES_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Bindables.BINDABLE_AGGREGATE_RULE",
+    "targetRule" : "Bindables.BINDABLE_AGGREGATE_RULE",
+    "title" : "BINDABLE_AGGREGATE_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT customer_id, SUM(amount) FROM orders GROUP BY customer_id",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Bindables.BINDABLE_VALUES_RULE", "Bindables.BINDABLE_AGGREGATE_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Bindables.BINDABLE_FILTER_RULE",
+    "targetRule" : "Bindables.BINDABLE_FILTER_RULE",
+    "title" : "BINDABLE_FILTER_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT name FROM customers WHERE id > 10 * 20",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Bindables.BINDABLE_VALUES_RULE", "Bindables.BINDABLE_FILTER_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Bindables.BINDABLE_JOIN_RULE",
+    "targetRule" : "Bindables.BINDABLE_JOIN_RULE",
+    "title" : "BINDABLE_JOIN_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT c.name FROM customers c JOIN orders o ON c.id = o.customer_id WHERE o.amount > 100",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Bindables.BINDABLE_VALUES_RULE", "Bindables.BINDABLE_JOIN_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Bindables.BINDABLE_PROJECT_RULE",
+    "targetRule" : "Bindables.BINDABLE_PROJECT_RULE",
+    "title" : "BINDABLE_PROJECT_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT name, 10 * 20 AS threshold FROM customers",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Bindables.BINDABLE_VALUES_RULE", "Bindables.BINDABLE_PROJECT_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Bindables.BINDABLE_SETOP_RULE",
+    "targetRule" : "Bindables.BINDABLE_SETOP_RULE",
+    "title" : "BINDABLE_SETOP_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT customer_id, SUM(amount) FROM (SELECT customer_id, amount FROM orders UNION ALL SELECT customer_id, amount FROM orders) t GROUP BY customer_id",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Bindables.BINDABLE_VALUES_RULE", "Bindables.BINDABLE_SETOP_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Bindables.BINDABLE_SET_OP_RULE",
+    "targetRule" : "Bindables.BINDABLE_SET_OP_RULE",
+    "title" : "BINDABLE_SET_OP_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT customer_id, SUM(amount) FROM (SELECT customer_id, amount FROM orders UNION ALL SELECT customer_id, amount FROM orders) t GROUP BY customer_id",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Bindables.BINDABLE_VALUES_RULE", "Bindables.BINDABLE_SET_OP_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Bindables.BINDABLE_SORT_RULE",
+    "targetRule" : "Bindables.BINDABLE_SORT_RULE",
+    "title" : "BINDABLE_SORT_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT name FROM customers ORDER BY name",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Bindables.BINDABLE_VALUES_RULE", "Bindables.BINDABLE_SORT_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Bindables.BINDABLE_VALUES_RULE",
+    "targetRule" : "Bindables.BINDABLE_VALUES_RULE",
+    "title" : "BINDABLE_VALUES_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT * FROM (VALUES (1), (2), (3)) AS t(id) WHERE id > 1",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Bindables.BINDABLE_VALUES_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "Bindables.FROM_NONE_RULE",
+    "targetRule" : "Bindables.FROM_NONE_RULE",
+    "title" : "FROM_NONE_RULE physical candidate",
+    "note" : "Controlled native Calcite conversion. Unresolved trait converters may remain; this does not demonstrate an executable plan or measured performance.",
+    "engineVersion" : "1.39.0",
+    "sourceCommit" : null,
+    "input" : {
+      "sql" : "SELECT name, 10 * 20 AS threshold FROM customers",
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : true
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : true
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : true
+        }, {
+          "name" : "amount",
+          "type" : "DECIMAL",
+          "nullable" : true
+        }, {
+          "name" : "created_at",
+          "type" : "TIMESTAMP",
+          "nullable" : true
+        } ]
+      } ],
+      "rules" : [ "Bindables.BINDABLE_VALUES_RULE", "Bindables.FROM_NONE_RULE" ],
+      "database" : "calcite",
+      "options" : {
+        "expandSubqueries" : true,
+        "matchLimit" : 1
+      },
+      "inputMode" : "sql",
+      "plan" : null,
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 1,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
   } ]
 }

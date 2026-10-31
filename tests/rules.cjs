@@ -45,7 +45,7 @@ const path = require('node:path');
     assert.ok(library.examples.length >= 126);
     await page.uncheck('#examples-only');
     await page.selectOption('#explorer-category', 'Enumerable physical rules');
-    await page.locator('.rule-item:visible').first().click();
+    await page.locator('[data-rule="EnumerableRules.ENUMERABLE_TABLE_MODIFICATION_RULE"]').click();
     await expect(page.locator('#no-example')).toBeVisible();
     await expect(page.locator('#open-lab')).toBeHidden();
     await expect(page.locator('#example-section')).toBeHidden();
