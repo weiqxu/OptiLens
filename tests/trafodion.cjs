@@ -25,6 +25,23 @@ const assert = require('node:assert/strict');
       /github\.com\/weiqxu\/Trafodion-Lite\/blob\/.*#L/,
     );
     await expect(page.locator('#example-settings')).toContainText('Full native SQL optimization');
+    await page.goto(base + '/rules?database=trafodion&rule=Trafodion.PhysicalTupleListRule');
+    await expect(page.locator('#example-status')).toContainText('no candidate selected', {
+      timeout: 40000,
+    });
+    await expect(page.locator('#example-status')).toContainText('native candidate');
+    await expect(page.locator('#example-settings')).toContainText('Native manual rule experiment');
+    const pendingUrl = await page.locator('#download-example').getAttribute('href');
+    const pending = await (await page.request.get(base + pendingUrl)).json();
+    assert.equal(pending.stages.length, 0, 'Rule Explorer previews must not choose a candidate');
+    assert.ok(pending.nativeTrace.candidates.length > 0);
+    await page.selectOption('#example-view', 'candidate:0:full');
+    await expect(page.locator('#example-scope')).toContainText('Unselected native candidate');
+    assert.ok(await page.locator('#example-after svg').count());
+    await page.selectOption('#example-view', 'candidate:0:local');
+    await expect(page.locator('#example-raw-after')).not.toHaveText('');
+    await page.selectOption('#example-view', 'stage');
+    await expect(page.locator('#example-scope')).toContainText('No candidate has been selected');
     await page.goto(base + '/plan-lab?database=trafodion');
     await expect(page.locator('#lab-database')).toHaveValue('trafodion');
     await expect(page.locator('#lab-run')).toBeEnabled();

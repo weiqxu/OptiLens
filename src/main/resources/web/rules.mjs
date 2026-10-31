@@ -168,9 +168,11 @@ function choose(rule) {
   const options = example.input.options;
   text(
     'example-settings',
-    catalog.executionMode === 'native-search'
-      ? `Full native SQL optimization. Selected rules filter observations. Up to ${Math.min(80, options?.matchLimit ?? 100)} candidate events are recorded across the search; no user query is executed.`
-      : `Match limit per stage: ${options?.matchLimit ?? 100}. Input: ${manual ? 'hand-built logical plan; SQL conversion is bypassed' : `SQL; subquery expansion ${options?.expandSubqueries === false ? 'disabled, preserving subqueries for the target rule' : 'enabled'}`}. Planner time zone: UTC. A bounded demonstration does not imply a fixed point or a globally optimal plan.`,
+    catalog.executionMode === 'native-search' && manual
+      ? 'Native manual rule experiment. Only the current target rule generates candidates; no candidate is selected automatically. Open Plan lab to choose and replay. No query is executed.'
+      : catalog.executionMode === 'native-search'
+        ? `Full native SQL optimization. Selected rules filter observations. Up to ${Math.min(80, options?.matchLimit ?? 100)} candidate events are recorded across the search; no user query is executed.`
+        : `Match limit per stage: ${options?.matchLimit ?? 100}. Input: ${manual ? 'hand-built logical plan; SQL conversion is bypassed' : `SQL; subquery expansion ${options?.expandSubqueries === false ? 'disabled, preserving subqueries for the target rule' : 'enabled'}`}. Planner time zone: UTC. A bounded demonstration does not imply a fixed point or a globally optimal plan.`,
   );
   $('rerun-example').disabled = true;
   if (!catalog.runtime.available || !rule.runnable) {
@@ -314,10 +316,16 @@ async function showExample(example, token) {
     $('example-view').replaceChildren(
       new Option(
         catalog.executionMode === 'native-search'
-          ? 'Complete plan · native search boundaries'
+          ? stage.pending
+            ? 'Current input · no candidate selected'
+            : 'Complete plan · native search boundaries'
           : 'Complete plan · stage boundary',
         'stage',
       ),
+      ...(stage.candidates || []).flatMap((candidate, index) => [
+        new Option(`Candidate ${index + 1} · full plan preview`, `candidate:${index}:full`),
+        new Option(`Candidate ${index + 1} · local conversion`, `candidate:${index}:local`),
+      ]),
       ...stage.events.map(
         (event, index) => new Option(`Local event ${index + 1} · ${event.rule}`, String(index)),
       ),
@@ -325,9 +333,11 @@ async function showExample(example, token) {
     $('download-example').href = `/api/runs/${job.id}/download`;
     $('example-result').hidden = false;
     setStatus(
-      stage.events.length
-        ? `Completed · ${counted(stage.events.length, catalog.executionMode === 'native-search' ? 'candidate' : 'transformation')} · ${counted(stage.attempts.length, 'attempt')} · ${job.result.engine} ${job.result.engineVersion}`
-        : 'Completed without a recorded transformation. Inspect the plans and attempts; no rewrite is claimed.',
+      stage.pending
+        ? `Completed · ${counted(stage.candidates.length, 'native candidate')} · no candidate selected. Preview candidates in View; open Plan lab to choose and continue.`
+        : stage.events.length
+          ? `Completed · ${counted(stage.events.length, catalog.executionMode === 'native-search' ? 'candidate' : 'transformation')} · ${counted(stage.attempts.length, 'attempt')} · ${job.result.engine} ${job.result.engineVersion}`
+          : 'Completed without a recorded transformation. Inspect the plans and attempts; no rewrite is claimed.',
     );
     $('example-limitations').replaceChildren(
       ...job.result.limitations.map((value) => {
@@ -345,18 +355,42 @@ async function showExample(example, token) {
   }
 }
 function targetStage() {
-  return job.result.stages.find((stage) => stage.id === selected.id);
+  const stage = job.result.stages.find((stage) => stage.id === selected.id);
+  if (stage) return stage;
+  const trace = job.result.nativeTrace;
+  if (trace && !trace.complete && job.result.input.rules[trace.stepIndex] === selected.id)
+    return {
+      pending: true,
+      before: job.result.finalPlan,
+      after: job.result.finalPlan,
+      events: [],
+      attempts: [],
+      candidates: trace.candidates,
+    };
+  throw Error('No target stage or pending rule experiment was returned.');
 }
 function renderPlans(fit = false) {
   if (!job) return;
   const stage = targetStage(),
     value = $('example-view').value;
-  const pair = value === 'stage' ? stage : stage.events[Number(value)];
+  const candidateView = value.startsWith('candidate:');
+  const candidate = candidateView ? stage.candidates[Number(value.split(':')[1])] : null;
+  const pair = candidate
+    ? value.endsWith(':local')
+      ? candidate
+      : { before: stage.before, after: candidate.preview }
+    : value === 'stage'
+      ? stage
+      : stage.events[Number(value)];
   text(
     'example-scope',
-    value === 'stage'
-      ? `Complete plans immediately before and after ${selected.id}. ${job.result.stages.length - 1} preparation stages precede the target; their transformations are excluded from this comparison. Local events are available in the View menu.`
-      : 'Local expressions from one rule invocation. This event does not represent the entire query plan or prove final candidate selection.',
+    stage.pending
+      ? candidateView
+        ? `Unselected native candidate preview · ${candidate.compatible ? 'Output compatible' : 'Incompatible outputs'} · Candidate generation does not prove adoption or lower cost. The original input remains unchanged.`
+        : 'Current prepared input. No candidate has been selected; choose a candidate preview in View.'
+      : value === 'stage'
+        ? `Complete plans immediately before and after ${selected.id}. ${job.result.stages.length - 1} preparation stages precede the target; their transformations are excluded from this comparison. Local events are available in the View menu.`
+        : 'Local expressions from one rule invocation. This event does not represent the entire query plan or prove final candidate selection.',
   );
   const diff = diffPlans(pair.before, pair.after);
   if (fit)
@@ -367,7 +401,7 @@ function renderPlans(fit = false) {
       );
   assistantSelectedResult = null;
   const inspect = (node, mark, side) => {
-    assistantSelectedResult = { kind: 'result', side, nodeId: node.id };
+    assistantSelectedResult = stage.pending ? null : { kind: 'result', side, nodeId: node.id };
     text(
       'example-node-content',
       JSON.stringify({ side, difference: mark || 'No marked difference', ...node }, null, 2),
@@ -519,7 +553,7 @@ if (catalog)
         validationMessage: $('example-status').textContent,
         runId: job?.id || null,
         stage: job ? job.result.stages.findIndex((s) => s.id === selected.id) : -1,
-        event: job && $('example-view').value !== 'stage' ? Number($('example-view').value) : -1,
+        event: job && /^\d+$/.test($('example-view').value) ? Number($('example-view').value) : -1,
       };
     },
     async apply() {

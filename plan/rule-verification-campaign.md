@@ -139,3 +139,44 @@ Lite environment. Inspect each retained rule probe and its pinned implementation
 A native error is an unresolved fixture/environment issue until investigated,
 not an unsupported-transformation claim. Keep candidate generation, plan adoption
 and cost selection as separate evidence.
+
+## Candidate browsing
+
+Rule Explorer handles pending native manual experiments separately from completed
+stages. Its View menu exposes full-plan candidate previews and local conversions;
+the default view retains the prepared input. It never chooses a candidate. Open
+Plan Lab to choose and replay. Preview nodes are not advertised as persisted
+stage/event references to the Assistant.
+
+## Current campaign summary
+
+| Engine | Passing cases | Distinct verified rule IDs | Catalog entries | Remaining |
+| --- | ---: | ---: | ---: | --- |
+| Calcite 1.39.0 | 158 | 158 | 222 | 6 need a case; 58 need configuration/prerequisites and a case |
+| StarRocks 4.0.14 | 90 | 90 | 282 | 169 need a case; 3 need configuration; 20 are enum references |
+| Trafodion Lite | 20 | 19 | 66 | 47 need a case and its native prerequisites |
+| Total | 268 | 267 | 570 | 303 entries remain unverified |
+
+This adds 42 distinct witnessed rule IDs over the initial 225. Catalog totals
+exclude Calcite's five UI rule groups; aliases and phase-specific rules remain
+visible, so these numbers are not comparable optimizer-capability scores.
+`verification/worklist-baseline.json` preserves the starting triage and
+`verification/worklist-latest.json` contains the final installed-runtime triage.
+Both paths are under `src/main/resources/`.
+
+Reproduce the authoritative reports on the same installed native builds:
+
+```sh
+mvn package
+OPTILENS_STARROCKS_HOME=/path/to/starrocks-runtime \
+OPTILENS_TRAFODION_HOME=/path/to/trafodion-runtime \
+java -cp target/optilens.jar dev.optilens.CaseVerifier \
+  --database all --require-runtime --output target/campaign-reports
+```
+
+Inspect failures before replacing bundled `examples/reports/*.json`. Rebuild the
+application after copying reports, then export the latest worklist using the
+same runtime environment. Reports expire when cases, verifier, execution classes
+or installed engine builds change. The final campaign used 222 passing Java
+checks, 14 frontend unit checks, formatting checks and browser regression checks;
+these application checks are separate from native target-rule coverage.

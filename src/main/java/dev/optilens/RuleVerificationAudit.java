@@ -74,6 +74,11 @@ public final class RuleVerificationAudit {
                           || name.contains("subquery"))
                   ? 1
                   : 2;
+      var probe = probe(database, rule.id());
+      if (probe != null && !verification.equals("verified") && !reference)
+        actions.add(
+            "Inspect the historical native probe and construct a new witness for its prerequisites;"
+                + " no-match, errors and no observable change do not establish missing support.");
       var item = new LinkedHashMap<String, Object>();
       item.put("id", rule.id());
       item.put("category", rule.category());
@@ -89,6 +94,7 @@ public final class RuleVerificationAudit {
       item.put("reason", evidence == null ? "No report available." : evidence.reason());
       item.put("source", rule.source());
       item.put("sourceReview", "Indexed; semantic prerequisite review not implied");
+      if (probe != null) item.put("probeEvidence", probe);
       entries.add(item);
       counts.merge(state, 1, Integer::sum);
     }
@@ -103,6 +109,45 @@ public final class RuleVerificationAudit {
         counts,
         "entries",
         entries);
+  }
+
+  private static final Map<String, Map<String, Object>> PROBES = loadProbes();
+
+  private static Map<String, Map<String, Object>> loadProbes() {
+    var results = new HashMap<String, Map<String, Object>>();
+    for (var db : List.of("starrocks", "trafodion")) {
+      String resource = "/verification/" + db + "-campaign-audit.json";
+      try (var stream = RuleVerificationAudit.class.getResourceAsStream(resource)) {
+        if (stream == null) continue;
+        var report = Json.MAPPER.readTree(stream);
+        for (var entry : report.path("entries")) {
+          var details = new LinkedHashMap<String, Object>();
+          for (String key :
+              List.of(
+                  "status",
+                  "reason",
+                  "attemptedFixtures",
+                  "matchingFixtures",
+                  "manualAttempts",
+                  "candidateObservations",
+                  "errorSamples",
+                  "noCandidateFixtures")) if (entry.has(key)) details.put(key, entry.get(key));
+          results.put(
+              entry.path("id").asText(),
+              Map.of(
+                  "authority", "Historical diagnostic only; never grants verification",
+                  "resource", resource,
+                  "details", details));
+        }
+      } catch (java.io.IOException e) {
+        throw new IllegalStateException("Invalid campaign diagnostics: " + resource, e);
+      }
+    }
+    return Map.copyOf(results);
+  }
+
+  private static Map<String, Object> probe(String database, String id) {
+    return database.equals("calcite") ? null : PROBES.get(id);
   }
 
   public static Map<String, Object> all() {
