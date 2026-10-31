@@ -81,3 +81,61 @@ Omit filters to probe the whole corpus/catalog. No-candidate results and errors
 are scoped to these inputs and environment, not proof that an engine lacks a
 transformation. SQL rules are observed within full search; manual rules run
 independently. Candidate generation does not certify compatibility or adoption.
+
+## Stage 5 result
+
+The complete StarRocks implementation audit used 277 fixtures across all 262
+registered implementation classes, retaining 88 witnessed, 104 no-observable-
+change, 58 no-match, 9 environment-or-fixture and 3 configuration outcomes. The
+20 unmapped enum references are tracked separately. This historical audit is in
+`src/main/resources/verification/starrocks-campaign-audit.json`; regenerate with
+`adapters/starrocks/audit.sh`. It does not replace current common-verifier reports.
+
+Targeted manual predicates add `ArithmeticCommutativeRule` and
+`ConvertToEqualForNullRule`, for 90 cases. The arithmetic input preserves an
+addition inside a comparison; the join input preserves equality OR both sides
+IS NULL. SQL normalization can otherwise remove these patterns before tracing.
+The audit's earlier no-change status is scoped to its original fixture corpus.
+
+## Remaining work and interpretation
+
+Every catalog entry remains browsable even without a verified example. The latest
+ledger attaches native diagnostic outcomes independently of current verification;
+an old audit cannot upgrade a rule, invalidate a newer successful case, or prove
+that an optimizer lacks the capability. Different rule IDs can be aliases, rule
+families or phase-specific implementations. Compare reviewed transformation
+capabilities rather than raw rule counts.
+
+Calcite's six enabled rules without witnesses need distinct prerequisites:
+
+- `AGGREGATE_JOIN_TRANSPOSE`: a query/metadata combination that changes the
+  default variant, separately from the already verified extended variant.
+- `COERCE_INPUTS`: a native child row type requiring coercion; the manual builder
+  rejects ill-typed set inputs before tracing. Do not bypass that validation.
+- `FILTER_TABLE_FUNCTION_TRANSPOSE`: an actual table function with column mapping.
+- `MATCH`: a MATCH_RECOGNIZE input for which the rule changes structure; an
+  equivalent copy is not a transformation witness.
+- `SORT_REMOVE`: collation traits and a planner phase demonstrating redundant sort
+  removal; mere absence of ordering in a fixture is insufficient.
+- `EMPTY_TABLE_INSTANCE`: explicit zero-row metadata. Schema-only tables do not
+  imply empty tables.
+
+Other Calcite gaps include real adapter tables for scan pushdown/physical scan,
+registered materializations/star schemas, streaming metadata, MEASURE/spatial
+inputs, JDBC conventions and physical prerequisites. Table modifications remain
+outside the read-only query product. Do not invent rows/statistics or executable
+physical plans to promote these rules.
+
+Remaining StarRocks rules include external connector scans, materialized views,
+statistics/constraints, session-gated rewrites and phase-specific physical trees.
+Some scalar patterns are normalized before SQL tracing. Use well-typed manual
+expressions where possible; do not manufacture invalid input to exercise casts.
+Three parameterized rewrite classes need explicit configuration; 20 enum-only
+entries need mapping to real implementations before an execution test exists.
+
+Remaining Trafodion rules need additional native phases, required physical
+properties, specialized plan shapes or metadata/services unavailable in this
+Lite environment. Inspect each retained rule probe and its pinned implementation.
+A native error is an unresolved fixture/environment issue until investigated,
+not an unsupported-transformation claim. Keep candidate generation, plan adoption
+and cost selection as separate evidence.

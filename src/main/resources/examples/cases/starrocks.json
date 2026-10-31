@@ -7759,5 +7759,221 @@
       "minimumChanges" : 1
     },
     "choices" : [ ]
+  }, {
+    "id" : "StarRocks.ArithmeticCommutativeRule",
+    "targetRule" : "StarRocks.ArithmeticCommutativeRule",
+    "title" : "ArithmeticCommutativeRule · arithmetic-+",
+    "note" : "A structured manual predicate preserves the target pattern before native rewriting. Only a real target-rule event grants verification; no result-equivalence or performance claim is made.",
+    "engineVersion" : "4.0.14",
+    "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
+    "input" : {
+      "sql" : null,
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : null
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : null
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : null
+        }, {
+          "name" : "amount",
+          "type" : "DOUBLE",
+          "nullable" : null
+        } ]
+      } ],
+      "rules" : [ "StarRocks.ArithmeticCommutativeRule" ],
+      "database" : "starrocks",
+      "options" : {
+        "expandSubqueries" : false,
+        "matchLimit" : 2
+      },
+      "inputMode" : "plan",
+      "plan" : {
+        "planVersion" : 1,
+        "rootId" : "n2",
+        "nodes" : [ {
+          "id" : "n1",
+          "op" : "TableScan",
+          "inputs" : [ ],
+          "attributes" : {
+            "table" : "orders"
+          }
+        }, {
+          "id" : "n2",
+          "op" : "Filter",
+          "inputs" : [ "n1" ],
+          "attributes" : {
+            "condition" : {
+              "kind" : "call",
+              "op" : ">",
+              "args" : [ {
+                "kind" : "call",
+                "op" : "+",
+                "args" : [ {
+                  "kind" : "ref",
+                  "input" : 0,
+                  "index" : 0
+                }, {
+                  "kind" : "literal",
+                  "type" : "INTEGER",
+                  "value" : 2,
+                  "nullable" : false
+                } ]
+              }, {
+                "kind" : "literal",
+                "type" : "INTEGER",
+                "value" : 10,
+                "nullable" : false
+              } ]
+            }
+          }
+        } ],
+        "layout" : null
+      },
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
+  }, {
+    "id" : "StarRocks.ConvertToEqualForNullRule",
+    "targetRule" : "StarRocks.ConvertToEqualForNullRule",
+    "title" : "ConvertToEqualForNullRule · null-safe-join",
+    "note" : "A structured manual predicate preserves the target pattern before native rewriting. Only a real target-rule event grants verification; no result-equivalence or performance claim is made.",
+    "engineVersion" : "4.0.14",
+    "sourceCommit" : "7c18dd9dded1587dad24d912dcf8e777daf919f7",
+    "input" : {
+      "sql" : null,
+      "schema" : [ {
+        "name" : "customers",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "name",
+          "type" : "VARCHAR",
+          "nullable" : null
+        }, {
+          "name" : "city",
+          "type" : "VARCHAR",
+          "nullable" : null
+        } ]
+      }, {
+        "name" : "orders",
+        "columns" : [ {
+          "name" : "id",
+          "type" : "INTEGER",
+          "nullable" : false
+        }, {
+          "name" : "customer_id",
+          "type" : "INTEGER",
+          "nullable" : null
+        }, {
+          "name" : "amount",
+          "type" : "DOUBLE",
+          "nullable" : null
+        } ]
+      } ],
+      "rules" : [ "StarRocks.ConvertToEqualForNullRule" ],
+      "database" : "starrocks",
+      "options" : {
+        "expandSubqueries" : false,
+        "matchLimit" : 2
+      },
+      "inputMode" : "plan",
+      "plan" : {
+        "planVersion" : 1,
+        "rootId" : "n3",
+        "nodes" : [ {
+          "id" : "n1",
+          "op" : "TableScan",
+          "inputs" : [ ],
+          "attributes" : {
+            "table" : "orders"
+          }
+        }, {
+          "id" : "n2",
+          "op" : "TableScan",
+          "inputs" : [ ],
+          "attributes" : {
+            "table" : "orders"
+          }
+        }, {
+          "id" : "n3",
+          "op" : "Join",
+          "inputs" : [ "n1", "n2" ],
+          "attributes" : {
+            "joinType" : "INNER",
+            "condition" : {
+              "kind" : "call",
+              "op" : "OR",
+              "args" : [ {
+                "kind" : "call",
+                "op" : "=",
+                "args" : [ {
+                  "kind" : "ref",
+                  "input" : 0,
+                  "index" : 1
+                }, {
+                  "kind" : "ref",
+                  "input" : 1,
+                  "index" : 1
+                } ]
+              }, {
+                "kind" : "call",
+                "op" : "AND",
+                "args" : [ {
+                  "kind" : "call",
+                  "op" : "IS NULL",
+                  "args" : [ {
+                    "kind" : "ref",
+                    "input" : 0,
+                    "index" : 1
+                  } ]
+                }, {
+                  "kind" : "call",
+                  "op" : "IS NULL",
+                  "args" : [ {
+                    "kind" : "ref",
+                    "input" : 1,
+                    "index" : 1
+                  } ]
+                } ]
+              } ]
+            }
+          }
+        } ],
+        "layout" : null
+      },
+      "scopeNodeId" : null
+    },
+    "expectation" : {
+      "kind" : "target-change",
+      "stageIndex" : 0,
+      "minimumChanges" : 1
+    },
+    "choices" : [ ]
   } ]
 }
