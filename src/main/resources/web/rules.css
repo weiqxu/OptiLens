@@ -384,3 +384,48 @@
 #illustration-content .graph-scroll {
   max-height: 350px;
 }
+
+.verification-gap {
+  margin: 18px 0;
+  padding: 18px;
+  border: 1px solid #e8d7ad;
+  border-radius: 8px;
+  background: #fffaf0;
+  overflow-wrap: anywhere;
+}
+.verification-gap h3 {
+  margin: 0 0 14px;
+  font-size: 16px;
+}
+.verification-gap h4 {
+  margin: 0 0 8px;
+  font-size: 13px;
+}
+.verification-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+.verification-gap ul,
+.verification-gap ol {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.verification-gap li + li {
+  margin-top: 8px;
+}
+#verification-diagnostic-content {
+  max-height: 320px;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+}
+@media (max-width: 700px) {
+  .verification-columns {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}

@@ -45,6 +45,8 @@ class RuleBrowserTest {
             .orElseThrow();
     var detail = Json.MAPPER.valueToTree(RuleBrowser.detail("starrocks", entry.id()));
     assertEquals("Unmapped enum entry", detail.path("entryKind").asText());
+    assertFalse(detail.path("verification").path("reasons").isEmpty());
+    assertFalse(detail.path("verification").path("nextActions").isEmpty());
     assertFalse(detail.path("rule").path("runnable").asBoolean());
     var nativeDetail =
         Json.MAPPER.valueToTree(RuleBrowser.detail("trafodion", "Trafodion.JoinCommutativityRule"));

@@ -49,6 +49,12 @@ public final class RuleBrowser {
         "Pinned source excerpts are available without an optimizer runtime. Indexed references are not a complete semantic dependency graph.");
     result.put("upstreamTests", upstreamTests(database, rule));
     result.put("illustration", illustration(id));
+    result.put(
+        "verification",
+        RuleVerificationGuidance.describe(
+            database,
+            rule,
+            Boolean.TRUE.equals(((Map<?, ?>) catalog.get("runtime")).get("available"))));
     return result;
   }
 

@@ -146,7 +146,7 @@ public final class RuleVerificationAudit {
     return Map.copyOf(results);
   }
 
-  private static Map<String, Object> probe(String database, String id) {
+  static Map<String, Object> probe(String database, String id) {
     return database.equals("calcite") ? null : PROBES.get(id);
   }
 

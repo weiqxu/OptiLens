@@ -109,6 +109,30 @@
                 <p id="detail-execution" class="small muted"></p>
               </div>
             </section>
+            <section
+              id="verification-gap"
+              class="verification-gap"
+              aria-labelledby="verification-title"
+              hidden
+            >
+              <h3 id="verification-title">Why this rule is not Verified</h3>
+              <div class="verification-columns">
+                <div>
+                  <h4>Current reasons</h4>
+                  <ul id="verification-reasons"></ul>
+                </div>
+                <div>
+                  <h4>Next steps</h4>
+                  <ol id="verification-actions"></ol>
+                </div>
+              </div>
+              <p id="verification-note" class="small muted"></p>
+              <details id="verification-diagnostics" hidden>
+                <summary>Historical diagnostics · not a new run</summary>
+                <p id="verification-diagnostic-note" class="small muted"></p>
+                <pre id="verification-diagnostic-content"></pre>
+              </details>
+            </section>
             <details id="source-section" class="evidence" open>
               <summary>Pinned source · available without a runtime</summary>
               <p id="source-status" class="small muted" role="status">

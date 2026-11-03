@@ -125,6 +125,7 @@ function choose(rule) {
         ? 'This rule is eligible for an experiment. Matching prerequisites still apply.'
         : rule.unavailableReason,
   );
+  resetVerification(rule);
   loadDetails(rule, token);
   text('detail-description', rule.description);
   text('detail-conditions', rule.conditions);
@@ -184,6 +185,54 @@ function choose(rule) {
   setStatus('Preparing the example…');
   startTimer = setTimeout(() => showExample(example, token), 200);
 }
+function fillVerificationList(id, values) {
+  $(id).replaceChildren(
+    ...values.map((value) => {
+      const li = document.createElement('li');
+      li.textContent = value;
+      return li;
+    }),
+  );
+}
+function resetVerification(rule) {
+  $('verification-gap').hidden = verified(rule.id);
+  $('verification-gap').setAttribute('aria-busy', 'true');
+  fillVerificationList('verification-reasons', ['Loading current verification details…']);
+  fillVerificationList('verification-actions', []);
+  text('verification-note', '');
+  $('verification-diagnostics').hidden = true;
+  $('verification-diagnostics').open = false;
+  text('verification-diagnostic-content', '');
+  text('verification-diagnostic-note', '');
+}
+function renderVerification(rule, guidance) {
+  $('verification-gap').setAttribute('aria-busy', 'false');
+  $('verification-gap').hidden = verified(rule.id) && guidance?.status === 'verified';
+  if ($('verification-gap').hidden) return;
+  const reasons = guidance?.reasons?.length
+    ? guidance.reasons
+    : [
+        coverage.get(rule.id)?.reason ||
+          'No current verified target-rule change is recorded for this rule.',
+      ];
+  const actions = guidance?.nextActions?.length
+    ? guidance.nextActions
+    : [
+        'Reload the catalog and inspect the current case verification report before rerunning the common verifier.',
+      ];
+  fillVerificationList('verification-reasons', reasons);
+  fillVerificationList('verification-actions', actions);
+  text(
+    'verification-note',
+    guidance?.note ||
+      'Missing verification does not prove that the database lacks this transformation.',
+  );
+  $('verification-diagnostics').hidden = !guidance?.diagnostics;
+  if (guidance?.diagnostics) {
+    text('verification-diagnostic-note', guidance.diagnostics.authority);
+    text('verification-diagnostic-content', JSON.stringify(guidance.diagnostics, null, 2));
+  }
+}
 async function loadDetails(rule, token) {
   ++sourceRevision;
   sourceFiles = [];
@@ -202,6 +251,7 @@ async function loadDetails(rule, token) {
       `/api/rules/${encodeURIComponent(rule.id)}?database=${catalog.database}`,
     );
     if (token !== revision) return;
+    renderVerification(rule, detail.verification);
     sourceFiles = detail.sources;
     text('detail-entry', `${detail.entryKind} · ${rule.category}`);
     $('source-file').replaceChildren(
@@ -248,8 +298,19 @@ async function loadDetails(rule, token) {
         drawPlan($('illustration-' + side), pattern[side], new Map(), side, () => {}, 0.65);
     }
   } catch (error) {
-    if (token === revision)
+    if (token === revision) {
       text('source-status', 'Unable to load source details: ' + error.message);
+      renderVerification(rule, {
+        status: coverage.get(rule.id)?.status || 'unverified',
+        reasons: [
+          coverage.get(rule.id)?.reason || 'Current verification details could not be loaded.',
+          'Details request failed: ' + error.message,
+        ],
+        nextActions: [
+          'Retry selecting this rule or reload the page. Consult the case verification report; a details failure is not a rule execution result.',
+        ],
+      });
+    }
   }
 }
 async function showSource(start) {

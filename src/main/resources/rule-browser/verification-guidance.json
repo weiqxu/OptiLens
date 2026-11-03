@@ -1,0 +1,366 @@
+{
+  "formatVersion": 1,
+  "note": "Prerequisites to investigate, not proof of rejection for the current input. Historical samples are identified separately.",
+  "rules": {
+    "CoreRules.AGGREGATE_JOIN_TRANSPOSE": {
+      "reasons": [
+        "The default transpose variant needs a witness distinct from the extended variant already covered."
+      ],
+      "nextActions": [
+        "Construct a query and metadata combination that changes the default variant; an equivalent copy is not a positive witness."
+      ]
+    },
+    "CoreRules.COERCE_INPUTS": {
+      "reasons": [
+        "Input construction can reject incompatible row types before this coercion rule can observe them."
+      ],
+      "nextActions": [
+        "Provide a valid native input phase requiring coercion; keep manual-plan type validation intact."
+      ]
+    },
+    "CoreRules.FILTER_TABLE_FUNCTION_TRANSPOSE": {
+      "reasons": [
+        "This rule needs a registered table function and its relevant mapping or convention."
+      ],
+      "nextActions": [
+        "Register the function, output types and column mappings, and create a typed matching fixture."
+      ]
+    },
+    "EnumerableRules.ENUMERABLE_TABLE_FUNCTION_SCAN_RULE": {
+      "reasons": [
+        "This rule needs a registered table function and its relevant mapping or convention."
+      ],
+      "nextActions": [
+        "Register the function, output types and column mappings, and create a typed matching fixture."
+      ]
+    },
+    "CoreRules.MATCH": {
+      "reasons": [
+        "The current fixture set has no verified changing MATCH_RECOGNIZE witness for this entry."
+      ],
+      "nextActions": [
+        "Construct a native MATCH_RECOGNIZE input in the required phase and require a structural change, not a copied equivalent expression."
+      ]
+    },
+    "EnumerableRules.ENUMERABLE_MATCH_RULE": {
+      "reasons": [
+        "The current fixture set has no verified changing MATCH_RECOGNIZE witness for this entry."
+      ],
+      "nextActions": [
+        "Construct a native MATCH_RECOGNIZE input in the required phase and require a structural change, not a copied equivalent expression."
+      ]
+    },
+    "Bindables.BINDABLE_MATCH_RULE": {
+      "reasons": [
+        "The current fixture set has no verified changing MATCH_RECOGNIZE witness for this entry."
+      ],
+      "nextActions": [
+        "Construct a native MATCH_RECOGNIZE input in the required phase and require a structural change, not a copied equivalent expression."
+      ]
+    },
+    "CoreRules.SORT_REMOVE": {
+      "reasons": [
+        "A redundant sort requires appropriate collation metadata and planner traits."
+      ],
+      "nextActions": [
+        "Initialize the ordering traits and demonstrate a genuinely redundant sort in the relevant native phase."
+      ]
+    },
+    "CoreRules.AGGREGATE_PROJECT_STAR_TABLE": {
+      "reasons": [
+        "A registered star schema and matching materialized relation are required."
+      ],
+      "nextActions": [
+        "Initialize star tables and materializations with explicit metadata, then build an aggregate that matches them."
+      ]
+    },
+    "CoreRules.AGGREGATE_STAR_TABLE": {
+      "reasons": [
+        "A registered star schema and matching materialized relation are required."
+      ],
+      "nextActions": [
+        "Initialize star tables and materializations with explicit metadata, then build an aggregate that matches them."
+      ]
+    },
+    "CoreRules.FILTER_SCAN": {
+      "reasons": [
+        "Schema-only AbstractTable declarations do not implement the required scan/pushdown adapter interfaces."
+      ],
+      "nextActions": [
+        "Provide a native table adapter with the required interfaces and explicitly declared capabilities before constructing the demonstration."
+      ]
+    },
+    "CoreRules.FILTER_INTERPRETER_SCAN": {
+      "reasons": [
+        "Schema-only AbstractTable declarations do not implement the required scan/pushdown adapter interfaces."
+      ],
+      "nextActions": [
+        "Provide a native table adapter with the required interfaces and explicitly declared capabilities before constructing the demonstration."
+      ]
+    },
+    "CoreRules.PROJECT_TABLE_SCAN": {
+      "reasons": [
+        "Schema-only AbstractTable declarations do not implement the required scan/pushdown adapter interfaces."
+      ],
+      "nextActions": [
+        "Provide a native table adapter with the required interfaces and explicitly declared capabilities before constructing the demonstration."
+      ]
+    },
+    "CoreRules.PROJECT_INTERPRETER_TABLE_SCAN": {
+      "reasons": [
+        "Schema-only AbstractTable declarations do not implement the required scan/pushdown adapter interfaces."
+      ],
+      "nextActions": [
+        "Provide a native table adapter with the required interfaces and explicitly declared capabilities before constructing the demonstration."
+      ]
+    },
+    "EnumerableRules.ENUMERABLE_TABLE_SCAN_RULE": {
+      "reasons": [
+        "Schema-only AbstractTable declarations do not implement the required scan/pushdown adapter interfaces."
+      ],
+      "nextActions": [
+        "Provide a native table adapter with the required interfaces and explicitly declared capabilities before constructing the demonstration."
+      ]
+    },
+    "Bindables.BINDABLE_TABLE_SCAN_RULE": {
+      "reasons": [
+        "Schema-only AbstractTable declarations do not implement the required scan/pushdown adapter interfaces."
+      ],
+      "nextActions": [
+        "Provide a native table adapter with the required interfaces and explicitly declared capabilities before constructing the demonstration."
+      ]
+    },
+    "PruneEmptyRules.EMPTY_TABLE_INSTANCE": {
+      "reasons": [
+        "An empty table must be explicitly declared; schema-only tables are not assumed empty."
+      ],
+      "nextActions": [
+        "Set options.initialization.tableMaxRowCounts for the schema table to zero, then verify only the empty-table target rule."
+      ]
+    },
+    "EnumerableRules.ENUMERABLE_TABLE_MODIFICATION_RULE": {
+      "reasons": [
+        "This is a table-modification entry outside the current read-only query demonstration scope."
+      ],
+      "nextActions": [
+        "Classify it separately from query rewrites; decide whether to extend compile-only input support before adding a positive case."
+      ]
+    },
+    "JdbcRules.JdbcTableModificationRule": {
+      "reasons": [
+        "This is a table-modification entry outside the current read-only query demonstration scope."
+      ],
+      "nextActions": [
+        "Classify it separately from query rewrites; decide whether to extend compile-only input support before adding a positive case."
+      ]
+    },
+    "StarRocks.ReplaceScalarOperatorRule": {
+      "reasons": [
+        "This rewrite requires a scalar-to-column translation map."
+      ],
+      "nextActions": [
+        "Initialize an explicit scalar-to-column map and an expression fixture using that mapping."
+      ]
+    },
+    "StarRocks.ReplaceSubqueryRewriteRule": {
+      "reasons": [
+        "This rewrite requires subquery placeholders and an OptExprBuilder."
+      ],
+      "nextActions": [
+        "Initialize the placeholder mapping and native expression builder in a bounded fixture configuration."
+      ]
+    },
+    "StarRocks.TextMatchBasedRewriteRule": {
+      "reasons": [
+        "The rule requires a statement, connection/MV transformer context and materialized-view setup."
+      ],
+      "nextActions": [
+        "Register matching materialized views and initialize the native statement and MV context before configuring this rule."
+      ]
+    },
+    "StarRocks.LimitImplementationRule": {
+      "reasons": [
+        "Historical samples supplied INIT/LOCAL limits to an implementation phase that requires a GLOBAL limit."
+      ],
+      "nextActions": [
+        "Prepare an actual GLOBAL limit in the correct native phase and record that preparation separately; changing a display label is insufficient."
+      ]
+    },
+    "StarRocks.DistributionPruneRule": {
+      "reasons": [
+        "Historical samples lacked selected partition IDs."
+      ],
+      "nextActions": [
+        "Initialize partition/tablet selection metadata and the required selection phase; do not treat missing metadata as an empty real table."
+      ]
+    },
+    "StarRocks.SemiReorderRule": {
+      "reasons": [
+        "Historical samples lacked the join projection required by this rule."
+      ],
+      "nextActions": [
+        "Construct the native join projection and required output columns before testing semi-join reordering."
+      ]
+    },
+    "StarRocks.CastToEmptyRule": {
+      "reasons": [
+        "Some historical samples passed physical operators into logic intended for a logical phase."
+      ],
+      "nextActions": [
+        "Use a logical-phase fixture or an explicitly supported physical implementation; do not cast physical nodes into logical operators."
+      ]
+    },
+    "StarRocks.CombinationRule": {
+      "reasons": [
+        "Some historical samples passed physical operators into logic intended for a logical phase."
+      ],
+      "nextActions": [
+        "Use a logical-phase fixture or an explicitly supported physical implementation; do not cast physical nodes into logical operators."
+      ]
+    },
+    "StarRocks.ExistentialApply2JoinRule": {
+      "reasons": [
+        "Some historical samples passed physical operators into logic intended for a logical phase."
+      ],
+      "nextActions": [
+        "Use a logical-phase fixture or an explicitly supported physical implementation; do not cast physical nodes into logical operators."
+      ]
+    },
+    "StarRocks.SimplifyCaseWhenPredicateRule": {
+      "reasons": [
+        "Some historical samples passed physical operators into logic intended for a logical phase."
+      ],
+      "nextActions": [
+        "Use a logical-phase fixture or an explicitly supported physical implementation; do not cast physical nodes into logical operators."
+      ]
+    },
+    "StarRocks.CboTablePruneRule": {
+      "reasons": [
+        "A historical sample supplied a scalar call where the native check expected a column reference."
+      ],
+      "nextActions": [
+        "Build the required column-reference expressions and table/constraint metadata, then rerun a phase-compatible fixture."
+      ]
+    },
+    "StarRocks.ApplyExceptionRule": {
+      "reasons": [
+        "Historical guard cases raised unsupported-subquery errors."
+      ],
+      "nextActions": [
+        "Review whether this entry is an exception/validation guard rather than a positive rewrite; retain expected-error controls separately from transformation coverage."
+      ]
+    },
+    "StarRocks.DeriveRangeJoinPredicateRule": {
+      "reasons": [
+        "The session switch alone does not supply column statistics or range predicates."
+      ],
+      "nextActions": [
+        "Extend fixture initialization with typed column min/max statistics, then use the supported cbo_derive_range_join_predicate switch with the required range-join expression. The switch alone is insufficient."
+      ]
+    },
+    "StarRocks.MarkParentRequiredDistributionRule": {
+      "reasons": [
+        "This rule can update required-distribution properties without changing the textual operator tree."
+      ],
+      "nextActions": [
+        "Capture actual relevant distribution properties before and after execution; do not use visit flags or plan text alone as transformation evidence."
+      ]
+    },
+    "Trafodion.IndexJoinRule1": {
+      "reasons": [
+        "Index-join rules require native index metadata and eligible scan/index alternatives."
+      ],
+      "nextActions": [
+        "Initialize index descriptors and a matching scan/predicate, retaining the declared metadata in the reproducible fixture."
+      ]
+    },
+    "Trafodion.IndexJoinRule2": {
+      "reasons": [
+        "Index-join rules require native index metadata and eligible scan/index alternatives."
+      ],
+      "nextActions": [
+        "Initialize index descriptors and a matching scan/predicate, retaining the declared metadata in the reproducible fixture."
+      ]
+    },
+    "Trafodion.MVQRRule": {
+      "reasons": [
+        "Materialized-view matching and rewrite prerequisites are not supplied by ordinary schema-only plans."
+      ],
+      "nextActions": [
+        "Initialize matching materialized views and native rewrite configuration; document the matching/preparation phase separately."
+      ]
+    },
+    "Trafodion.MVQRScanRule": {
+      "reasons": [
+        "Materialized-view matching and rewrite prerequisites are not supplied by ordinary schema-only plans."
+      ],
+      "nextActions": [
+        "Initialize matching materialized views and native rewrite configuration; document the matching/preparation phase separately."
+      ]
+    },
+    "Trafodion.GroupByMVQRRule": {
+      "reasons": [
+        "Materialized-view matching and rewrite prerequisites are not supplied by ordinary schema-only plans."
+      ],
+      "nextActions": [
+        "Initialize matching materialized views and native rewrite configuration; document the matching/preparation phase separately."
+      ]
+    },
+    "Trafodion.GroupByTernarySplitRule": {
+      "reasons": [
+        "The native rule has a QueryAnalysis/dontSurfTheWave gate and specialized aggregate/partition prerequisites."
+      ],
+      "nextActions": [
+        "Initialize the actual analysis and partition requirements; inspect the pinned topMatch conditions rather than enabling unrelated search rules."
+      ]
+    },
+    "Trafodion.HbaseDeleteRule": {
+      "reasons": [
+        "This entry targets write or cursor operations absent from the current query demo inputs."
+      ],
+      "nextActions": [
+        "Classify it separately from query transformations; review compile-only scope and storage/catalog prerequisites before adding an input model."
+      ]
+    },
+    "Trafodion.HbaseUpdateRule": {
+      "reasons": [
+        "This entry targets write or cursor operations absent from the current query demo inputs."
+      ],
+      "nextActions": [
+        "Classify it separately from query transformations; review compile-only scope and storage/catalog prerequisites before adding an input model."
+      ]
+    },
+    "Trafodion.HiveInsertRule": {
+      "reasons": [
+        "This entry targets write or cursor operations absent from the current query demo inputs."
+      ],
+      "nextActions": [
+        "Classify it separately from query transformations; review compile-only scope and storage/catalog prerequisites before adding an input model."
+      ]
+    },
+    "Trafodion.HbaseInsertRule": {
+      "reasons": [
+        "This entry targets write or cursor operations absent from the current query demo inputs."
+      ],
+      "nextActions": [
+        "Classify it separately from query transformations; review compile-only scope and storage/catalog prerequisites before adding an input model."
+      ]
+    },
+    "Trafodion.HbaseDeleteCursorRule": {
+      "reasons": [
+        "This entry targets write or cursor operations absent from the current query demo inputs."
+      ],
+      "nextActions": [
+        "Classify it separately from query transformations; review compile-only scope and storage/catalog prerequisites before adding an input model."
+      ]
+    },
+    "Trafodion.HbaseUpdateCursorRule": {
+      "reasons": [
+        "This entry targets write or cursor operations absent from the current query demo inputs."
+      ],
+      "nextActions": [
+        "Classify it separately from query transformations; review compile-only scope and storage/catalog prerequisites before adding an input model."
+      ]
+    }
+  }
+}
